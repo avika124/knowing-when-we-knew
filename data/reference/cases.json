@@ -1,0 +1,641 @@
+[
+  {
+    "drug": "rosiglitazone",
+    "brand": "Avandia",
+    "drug_terms": [
+      "rosiglitazone",
+      "avandia",
+      "avandamet",
+      "avandaryl"
+    ],
+    "event": "acute_mi",
+    "action_date": "2007-05-21",
+    "action": "FDA safety alert on myocardial ischaemia risk (same day as Nissen & Wolski, NEJM)",
+    "later_action_date": "2007-11-14",
+    "later_action": "Boxed warning for myocardial ischaemia",
+    "tier": "core",
+    "evidence": "trial",
+    "approval_year": 1999,
+    "batch": 0
+  },
+  {
+    "drug": "rofecoxib",
+    "brand": "Vioxx",
+    "drug_terms": [
+      "rofecoxib",
+      "vioxx"
+    ],
+    "event": "acute_mi",
+    "action_date": "2004-09-30",
+    "action": "Worldwide market withdrawal",
+    "tier": "core",
+    "evidence": "trial",
+    "approval_year": 1999,
+    "batch": 0
+  },
+  {
+    "drug": "cerivastatin",
+    "brand": "Baycol",
+    "drug_terms": [
+      "cerivastatin",
+      "baycol",
+      "lipobay"
+    ],
+    "event": "rhabdomyolysis",
+    "action_date": "2001-08-08",
+    "action": "Market withdrawal",
+    "tier": "core",
+    "evidence": "reports",
+    "approval_year": 1997,
+    "batch": 0
+  },
+  {
+    "drug": "tegaserod",
+    "brand": "Zelnorm",
+    "drug_terms": [
+      "tegaserod",
+      "zelnorm",
+      "zelmac"
+    ],
+    "event": "ischaemic_cv_event",
+    "action_date": "2007-03-30",
+    "action": "FDA public health advisory; marketing suspended",
+    "tier": "stretch",
+    "evidence": "trial",
+    "approval_year": 2002,
+    "batch": 0
+  },
+  {
+    "drug": "pergolide",
+    "brand": "Permax",
+    "drug_terms": [
+      "pergolide",
+      "permax"
+    ],
+    "event": "cardiac_valve_disease",
+    "action_date": "2007-03-29",
+    "action": "FDA public health advisory; market withdrawal",
+    "tier": "stretch",
+    "evidence": "trial",
+    "approval_year": 1988,
+    "batch": 0
+  },
+  {
+    "drug": "exenatide",
+    "brand": "Byetta",
+    "drug_terms": [
+      "exenatide",
+      "byetta"
+    ],
+    "event": "pancreatitis",
+    "action_date": "2007-10-16",
+    "action": "FDA alert on postmarketing reports of acute pancreatitis",
+    "tier": "stretch",
+    "evidence": "reports",
+    "approval_year": 2005,
+    "batch": 0
+  },
+  {
+    "drug": "varenicline",
+    "brand": "Chantix",
+    "drug_terms": [
+      "varenicline",
+      "chantix",
+      "champix"
+    ],
+    "event": "suicidality",
+    "action_date": "2007-11-20",
+    "action": "FDA early communication on suicidal thoughts and behaviour",
+    "later_action_date": "2009-07-01",
+    "later_action": "Boxed warning for neuropsychiatric events",
+    "tier": "stretch",
+    "evidence": "reports",
+    "approval_year": 2006,
+    "batch": 0
+  },
+  {
+    "drug": "sitagliptin",
+    "brand": "Januvia",
+    "drug_terms": [
+      "sitagliptin",
+      "januvia",
+      "janumet"
+    ],
+    "event": "pancreatitis",
+    "action_date": "2009-09-25",
+    "action": "FDA alert on postmarketing reports of acute pancreatitis",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2006,
+    "batch": 1
+  },
+  {
+    "drug": "dronedarone",
+    "brand": "Multaq",
+    "drug_terms": [
+      "dronedarone",
+      "multaq"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2011-01-14",
+    "action": "FDA safety communication on severe liver injury",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2009,
+    "batch": 1
+  },
+  {
+    "drug": "dabigatran",
+    "brand": "Pradaxa",
+    "drug_terms": [
+      "dabigatran",
+      "pradaxa"
+    ],
+    "event": "haemorrhage",
+    "action_date": "2011-12-07",
+    "action": "FDA safety review of post-marketing reports of serious bleeding",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2010,
+    "batch": 1
+  },
+  {
+    "drug": "fingolimod",
+    "brand": "Gilenya",
+    "drug_terms": [
+      "fingolimod",
+      "gilenya"
+    ],
+    "event": "bradyarrhythmia",
+    "action_date": "2011-12-20",
+    "action": "FDA safety review after a death following the first dose",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2010,
+    "batch": 1
+  },
+  {
+    "drug": "dalfampridine",
+    "brand": "Ampyra",
+    "drug_terms": [
+      "dalfampridine",
+      "ampyra",
+      "fampridine",
+      "fampyra"
+    ],
+    "event": "seizure",
+    "action_date": "2012-07-23",
+    "action": "FDA safety communication on seizure risk",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2010,
+    "batch": 1
+  },
+  {
+    "drug": "telaprevir",
+    "brand": "Incivek",
+    "drug_terms": [
+      "telaprevir",
+      "incivek",
+      "incivo"
+    ],
+    "event": "severe_cutaneous_reaction",
+    "action_date": "2012-12-19",
+    "action": "Boxed warning for serious skin reactions",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2011,
+    "batch": 1
+  },
+  {
+    "drug": "ezogabine",
+    "brand": "Potiga",
+    "drug_terms": [
+      "ezogabine",
+      "potiga",
+      "retigabine",
+      "trobalt"
+    ],
+    "event": "pigmentation",
+    "action_date": "2013-04-26",
+    "action": "FDA warning on retinal abnormalities and skin discoloration",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2011,
+    "batch": 1
+  },
+  {
+    "drug": "ponatinib",
+    "brand": "Iclusig",
+    "drug_terms": [
+      "ponatinib",
+      "iclusig"
+    ],
+    "event": "vascular_occlusion",
+    "action_date": "2013-10-11",
+    "action": "FDA investigation of serious blood clots and vessel narrowing",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2012,
+    "batch": 1
+  },
+  {
+    "drug": "saxagliptin",
+    "brand": "Onglyza",
+    "drug_terms": [
+      "saxagliptin",
+      "onglyza",
+      "kombiglyze"
+    ],
+    "event": "heart_failure",
+    "action_date": "2014-02-11",
+    "action": "FDA review of heart failure risk after the SAVOR trial",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2009,
+    "batch": 1
+  },
+  {
+    "drug": "canagliflozin",
+    "brand": "Invokana",
+    "drug_terms": [
+      "canagliflozin",
+      "invokana",
+      "invokamet"
+    ],
+    "event": "ketoacidosis",
+    "action_date": "2015-05-15",
+    "action": "FDA warning on ketoacidosis with SGLT2 inhibitors",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2013,
+    "batch": 1
+  },
+  {
+    "drug": "dolutegravir",
+    "brand": "Tivicay",
+    "drug_terms": [
+      "dolutegravir",
+      "tivicay",
+      "triumeq"
+    ],
+    "event": "neural_tube_defect",
+    "action_date": "2018-05-18",
+    "action": "FDA evaluation of neural tube birth defects",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2013,
+    "batch": 1
+  },
+  {
+    "drug": "canagliflozin",
+    "brand": "Invokana",
+    "drug_terms": [
+      "canagliflozin",
+      "invokana",
+      "invokamet"
+    ],
+    "event": "fournier_gangrene",
+    "action_date": "2018-08-29",
+    "action": "FDA warning on Fournier's gangrene with SGLT2 inhibitors",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2013,
+    "batch": 1
+  },
+  {
+    "drug": "tofacitinib",
+    "brand": "Xeljanz",
+    "drug_terms": [
+      "tofacitinib",
+      "xeljanz"
+    ],
+    "event": "venous_thromboembolism",
+    "action_date": "2019-02-25",
+    "action": "FDA announcement of blood clots and death in a safety trial",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2012,
+    "batch": 1
+  },
+  {
+    "drug": "telithromycin",
+    "brand": "Ketek",
+    "drug_terms": [
+      "telithromycin",
+      "ketek"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2006-01-20",
+    "action": "FDA public health advisory after published case reports of liver toxicity",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2004,
+    "batch": 2
+  },
+  {
+    "drug": "exenatide",
+    "brand": "Byetta",
+    "drug_terms": [
+      "exenatide",
+      "byetta"
+    ],
+    "event": "acute_renal_failure",
+    "action_date": "2009-11-02",
+    "action": "FDA label revision after 78 reports of altered kidney function",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2005,
+    "batch": 2
+  },
+  {
+    "drug": "varenicline",
+    "brand": "Chantix",
+    "drug_terms": [
+      "varenicline",
+      "chantix",
+      "champix"
+    ],
+    "event": "ischaemic_cv_event",
+    "action_date": "2011-06-16",
+    "action": "FDA communication on cardiovascular events in a randomized trial",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2006,
+    "batch": 2
+  },
+  {
+    "drug": "asenapine",
+    "brand": "Saphris",
+    "drug_terms": [
+      "asenapine",
+      "saphris",
+      "sycrest"
+    ],
+    "event": "hypersensitivity",
+    "action_date": "2011-09-01",
+    "action": "FDA communication on 52 reports of serious allergic reactions",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2009,
+    "batch": 2
+  },
+  {
+    "drug": "dasatinib",
+    "brand": "Sprycel",
+    "drug_terms": [
+      "dasatinib",
+      "sprycel"
+    ],
+    "event": "pulmonary_hypertension",
+    "action_date": "2011-10-11",
+    "action": "FDA communication on pulmonary arterial hypertension",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2006,
+    "batch": 2
+  },
+  {
+    "drug": "aliskiren",
+    "brand": "Tekturna",
+    "drug_terms": [
+      "aliskiren",
+      "tekturna",
+      "rasilez",
+      "valturna",
+      "tekamlo"
+    ],
+    "event": "renal_or_hyperkalaemia",
+    "action_date": "2012-04-20",
+    "action": "New warning and contraindication after the ALTITUDE trial",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2007,
+    "batch": 2
+  },
+  {
+    "drug": "peginesatide",
+    "brand": "Omontys",
+    "drug_terms": [
+      "peginesatide",
+      "omontys"
+    ],
+    "event": "hypersensitivity",
+    "action_date": "2013-02-23",
+    "action": "Recall of all lots after reports of fatal anaphylaxis",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2012,
+    "batch": 2
+  },
+  {
+    "drug": "tolvaptan",
+    "brand": "Samsca",
+    "drug_terms": [
+      "tolvaptan",
+      "samsca",
+      "jinarc",
+      "jynarque"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2013-04-30",
+    "action": "FDA limits use after liver injury in trials (manufacturer letter 2013-01-22)",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2009,
+    "batch": 2
+  },
+  {
+    "drug": "regadenoson",
+    "brand": "Lexiscan",
+    "drug_terms": [
+      "regadenoson",
+      "lexiscan",
+      "rapiscan"
+    ],
+    "event": "acute_mi",
+    "action_date": "2013-11-20",
+    "action": "FDA warning on heart attack and death after reviewing reports",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2008,
+    "batch": 2
+  },
+  {
+    "drug": "dimethyl fumarate",
+    "brand": "Tecfidera",
+    "drug_terms": [
+      "dimethyl fumarate",
+      "tecfidera"
+    ],
+    "event": "pml",
+    "action_date": "2014-11-25",
+    "action": "FDA warning after a fatal case of PML",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2013,
+    "batch": 2
+  },
+  {
+    "drug": "varenicline",
+    "brand": "Chantix",
+    "drug_terms": [
+      "varenicline",
+      "chantix",
+      "champix"
+    ],
+    "event": "seizure",
+    "action_date": "2015-03-09",
+    "action": "FDA label update after 64 reports of seizures",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2006,
+    "batch": 2
+  },
+  {
+    "drug": "sofosbuvir",
+    "brand": "Sovaldi",
+    "drug_terms": [
+      "sofosbuvir",
+      "sovaldi",
+      "harvoni",
+      "epclusa"
+    ],
+    "event": "bradyarrhythmia",
+    "action_date": "2015-03-24",
+    "action": "FDA warning on symptomatic bradycardia with amiodarone",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2013,
+    "batch": 2
+  },
+  {
+    "drug": "ferumoxytol",
+    "brand": "Feraheme",
+    "drug_terms": [
+      "ferumoxytol",
+      "feraheme",
+      "rienso"
+    ],
+    "event": "hypersensitivity",
+    "action_date": "2015-03-30",
+    "action": "Boxed warning for fatal allergic reactions",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2009,
+    "batch": 2
+  },
+  {
+    "drug": "sitagliptin",
+    "brand": "Januvia",
+    "drug_terms": [
+      "sitagliptin",
+      "januvia",
+      "janumet"
+    ],
+    "event": "arthralgia",
+    "action_date": "2015-08-28",
+    "action": "FDA warning on severe joint pain with DPP-4 inhibitors",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2006,
+    "batch": 2
+  },
+  {
+    "drug": "ombitasvir",
+    "brand": "Viekira Pak",
+    "drug_terms": [
+      "ombitasvir",
+      "viekira",
+      "technivie",
+      "paritaprevir"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2015-10-22",
+    "action": "FDA warning on serious liver injury after 26 reports",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2014,
+    "batch": 2
+  },
+  {
+    "drug": "canagliflozin",
+    "brand": "Invokana",
+    "drug_terms": [
+      "canagliflozin",
+      "invokana",
+      "invokamet"
+    ],
+    "event": "amputation",
+    "action_date": "2016-05-18",
+    "action": "FDA communication on amputations in interim trial results",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2013,
+    "batch": 2
+  },
+  {
+    "drug": "canagliflozin",
+    "brand": "Invokana",
+    "drug_terms": [
+      "canagliflozin",
+      "invokana",
+      "invokamet"
+    ],
+    "event": "acute_renal_failure",
+    "action_date": "2016-06-14",
+    "action": "FDA strengthens kidney warning after 101 reports",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2013,
+    "batch": 2
+  },
+  {
+    "drug": "obeticholic acid",
+    "brand": "Ocaliva",
+    "drug_terms": [
+      "obeticholic acid",
+      "ocaliva"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2017-09-21",
+    "action": "FDA warning on serious liver injury after 11 reports",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2016,
+    "batch": 2
+  },
+  {
+    "drug": "febuxostat",
+    "brand": "Uloric",
+    "drug_terms": [
+      "febuxostat",
+      "uloric",
+      "adenuric"
+    ],
+    "event": "cardiac_death",
+    "action_date": "2017-11-15",
+    "action": "FDA evaluation of heart-related death in the CARES trial",
+    "tier": "post2004",
+    "evidence": "trial",
+    "approval_year": 2009,
+    "batch": 2
+  },
+  {
+    "drug": "glecaprevir",
+    "brand": "Mavyret",
+    "drug_terms": [
+      "glecaprevir",
+      "mavyret",
+      "maviret",
+      "pibrentasvir"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2019-08-28",
+    "action": "FDA warning on liver failure after 63 reports",
+    "tier": "post2004",
+    "evidence": "reports",
+    "approval_year": 2017,
+    "batch": 2
+  }
+]

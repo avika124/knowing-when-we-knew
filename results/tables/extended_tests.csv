@@ -1,0 +1,27 @@
+scope,claim,first,second,test,p_value
+second batch,"1: reports vs trial, BCPNN conventional, quarterly",5 of 15,2 of 5,Fisher exact,1.0
+second batch,"2: HMM level vs BCPNN, standing alarm, monthly matched, report-driven",2 of 15,2 of 15,McNemar exact (0 vs 0 discordant),1.0
+second batch,"2: HMM level vs BCPNN, lead time where both alarm, report-driven",median gap +3.0 months,"5 earlier, 0 later",sign test,0.0625
+second batch,"2: HMM level vs BCPNN, standing alarm, monthly matched, all evidence",2 of 20,3 of 20,McNemar exact (0 vs 1 discordant),1.0
+second batch,"2: HMM level vs BCPNN, lead time where both alarm, all evidence",median gap +1.5 months,"6 earlier, 1 later",sign test,0.125
+second batch,"2: HMM level vs PRR, standing alarm, monthly matched, report-driven",2 of 15,2 of 15,McNemar exact (0 vs 0 discordant),1.0
+second batch,"2: HMM level vs PRR, lead time where both alarm, report-driven",median gap +0.0 months,"1 earlier, 0 later",sign test,1.0
+second batch,"2: HMM level vs PRR, standing alarm, monthly matched, all evidence",2 of 20,3 of 20,McNemar exact (0 vs 1 discordant),1.0
+second batch,"2: HMM level vs PRR, lead time where both alarm, all evidence",median gap +0.0 months,"2 earlier, 1 later",sign test,1.0
+second batch,"2: HMM level vs GPS, standing alarm, monthly matched, report-driven",2 of 15,2 of 15,McNemar exact (0 vs 0 discordant),1.0
+second batch,"2: HMM level vs GPS, lead time where both alarm, report-driven",median gap +1.0 months,"3 earlier, 0 later",sign test,0.25
+second batch,"2: HMM level vs GPS, standing alarm, monthly matched, all evidence",2 of 20,3 of 20,McNemar exact (0 vs 1 discordant),1.0
+second batch,"2: HMM level vs GPS, lead time where both alarm, all evidence",median gap +0.4 months,"4 earlier, 1 later",sign test,0.375
+all cases,"1: reports vs trial, BCPNN conventional, quarterly",13 of 25,5 of 14,Fisher exact,0.5043
+all cases,"2: HMM level vs BCPNN, standing alarm, monthly matched, report-driven",9 of 25,7 of 25,McNemar exact (2 vs 0 discordant),0.5
+all cases,"2: HMM level vs BCPNN, lead time where both alarm, report-driven",median gap +3.0 months,"14 earlier, 0 later",sign test,0.0001
+all cases,"2: HMM level vs BCPNN, standing alarm, monthly matched, all evidence",11 of 39,10 of 39,McNemar exact (2 vs 1 discordant),1.0
+all cases,"2: HMM level vs BCPNN, lead time where both alarm, all evidence",median gap +2.0 months,"20 earlier, 2 later",sign test,0.0001
+all cases,"2: HMM level vs PRR, standing alarm, monthly matched, report-driven",9 of 25,7 of 25,McNemar exact (2 vs 0 discordant),0.5
+all cases,"2: HMM level vs PRR, lead time where both alarm, report-driven",median gap +0.0 months,"6 earlier, 0 later",sign test,0.0312
+all cases,"2: HMM level vs PRR, standing alarm, monthly matched, all evidence",11 of 39,10 of 39,McNemar exact (2 vs 1 discordant),1.0
+all cases,"2: HMM level vs PRR, lead time where both alarm, all evidence",median gap +0.0 months,"10 earlier, 2 later",sign test,0.0386
+all cases,"2: HMM level vs GPS, standing alarm, monthly matched, report-driven",9 of 25,7 of 25,McNemar exact (2 vs 0 discordant),0.5
+all cases,"2: HMM level vs GPS, lead time where both alarm, report-driven",median gap +2.0 months,"12 earlier, 0 later",sign test,0.0005
+all cases,"2: HMM level vs GPS, standing alarm, monthly matched, all evidence",11 of 39,10 of 39,McNemar exact (2 vs 1 discordant),1.0
+all cases,"2: HMM level vs GPS, lead time where both alarm, all evidence",median gap +1.0 months,"17 earlier, 2 later",sign test,0.0007

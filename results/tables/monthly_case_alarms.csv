@@ -1,0 +1,106 @@
+pair_id,drug,event,action_date,method,operating_point,alarm_period,alarm_date,lead_months,before_action,standing_at_action,at_window_start,evaluable,tier,evidence,batch
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,PRR,conventional,2004-03,2004-04-01,37.6,True,False,False,True,core,trial,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,PRR,matched,2009-04,2009-05-01,-23.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,PRR,conventional,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,PRR,matched,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,PRR,conventional,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,PRR,matched,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,PRR,conventional,2010-06,2010-07-01,-39.1,False,False,False,True,stretch,trial,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,PRR,matched,,,,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,PRR,conventional,2004-01,2004-02-01,37.8,True,True,True,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,PRR,matched,2004-01,2004-02-01,37.8,True,True,True,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,PRR,conventional,2005-10,2005-11-01,23.5,True,False,False,True,stretch,reports,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,PRR,matched,2005-11,2005-12-01,22.5,True,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,PRR,conventional,2007-11,2007-12-01,-0.4,False,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,PRR,matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,ROR,conventional,2004-02,2004-03-01,38.6,True,False,False,True,core,trial,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,ROR,matched,2009-03,2009-04-01,-22.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,ROR,conventional,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,ROR,matched,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,ROR,conventional,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,ROR,matched,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,ROR,conventional,2007-10,2007-11-01,-7.1,False,False,False,True,stretch,trial,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,ROR,matched,,,,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,ROR,conventional,2004-01,2004-02-01,37.8,True,True,True,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,ROR,matched,2004-01,2004-02-01,37.8,True,True,True,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,ROR,conventional,2005-10,2005-11-01,23.5,True,False,False,True,stretch,reports,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,ROR,matched,2005-11,2005-12-01,22.5,True,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,ROR,conventional,2007-10,2007-11-01,0.6,True,True,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,ROR,matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,BCPNN,conventional,2004-03,2004-04-01,37.6,True,False,False,True,core,trial,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,BCPNN,matched,2009-03,2009-04-01,-22.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,BCPNN,conventional,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,BCPNN,matched,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,BCPNN,conventional,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,BCPNN,matched,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,BCPNN,conventional,2007-10,2007-11-01,-7.1,False,False,False,True,stretch,trial,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,BCPNN,matched,,,,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,BCPNN,conventional,2004-01,2004-02-01,37.8,True,True,True,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,BCPNN,matched,2004-03,2004-04-01,35.9,True,True,False,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,BCPNN,conventional,2005-10,2005-11-01,23.5,True,False,False,True,stretch,reports,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,BCPNN,matched,2005-11,2005-12-01,22.5,True,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,BCPNN,conventional,2007-10,2007-11-01,0.6,True,True,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,BCPNN,matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,GPS,conventional,2009-01,2009-02-01,-20.4,False,False,False,True,core,trial,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,GPS,matched,2009-03,2009-04-01,-22.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,GPS,conventional,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,GPS,matched,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,GPS,conventional,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,GPS,matched,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,GPS,conventional,,,,False,False,False,True,stretch,trial,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,GPS,matched,,,,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,GPS,conventional,2004-02,2004-03-01,36.9,True,True,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,GPS,matched,2004-02,2004-03-01,36.9,True,True,False,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,GPS,conventional,2005-11,2005-12-01,22.5,True,False,False,True,stretch,reports,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,GPS,matched,2005-11,2005-12-01,22.5,True,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,GPS,conventional,2007-11,2007-12-01,-0.4,False,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,GPS,matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (prior),conventional,2004-04,2004-05-01,36.6,True,False,False,True,core,trial,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (prior),matched,2007-11,2007-12-01,-6.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (prior),conventional,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (prior),matched,2004-03,2004-04-01,6.0,True,True,False,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,HMM (prior),conventional,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,HMM (prior),matched,,,,False,False,False,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (prior),conventional,2007-05,2007-06-01,-2.1,False,False,False,True,stretch,trial,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (prior),matched,2007-10,2007-11-01,-7.1,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (prior),conventional,2004-03,2004-04-01,35.9,True,True,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (prior),matched,2005-02,2005-03-01,24.9,True,True,False,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (prior),conventional,2005-10,2005-11-01,23.5,True,True,False,True,stretch,reports,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (prior),matched,2008-02,2008-03-01,-4.5,False,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (prior),conventional,2007-09,2007-10-01,1.6,True,True,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (prior),matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (Baum-Welch),conventional,2004-03,2004-04-01,37.6,True,False,False,True,core,trial,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (Baum-Welch),matched,2008-02,2008-03-01,-9.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (Baum-Welch),conventional,2004-01,2004-02-01,8.0,True,True,True,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (Baum-Welch),matched,2004-04,2004-05-01,5.0,True,True,False,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,HMM (Baum-Welch),conventional,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,HMM (Baum-Welch),matched,,,,False,False,False,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (Baum-Welch),conventional,2007-05,2007-06-01,-2.1,False,False,False,True,stretch,trial,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (Baum-Welch),matched,2007-10,2007-11-01,-7.1,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (Baum-Welch),conventional,2004-01,2004-02-01,37.8,True,True,True,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (Baum-Welch),matched,2004-10,2004-11-01,28.8,True,True,False,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (Baum-Welch),conventional,2005-09,2005-10-01,24.5,True,False,False,True,stretch,reports,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (Baum-Welch),matched,2008-03,2008-04-01,-5.5,False,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (Baum-Welch),conventional,2007-10,2007-11-01,0.6,True,True,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (Baum-Welch),matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,CUSUM,matched,2007-10,2007-11-01,-5.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,CUSUM,matched,2004-03,2004-04-01,6.0,True,True,False,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,CUSUM,matched,,,,False,False,False,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,CUSUM,matched,2007-10,2007-11-01,-7.1,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,CUSUM,matched,2005-01,2005-02-01,25.8,True,True,False,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,CUSUM,matched,2008-02,2008-03-01,-4.5,False,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,CUSUM,matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,"HMM (prior, level)",matched,2007-09,2007-10-01,-4.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,"HMM (prior, level)",matched,2004-02,2004-03-01,7.0,True,True,False,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,"HMM (prior, level)",matched,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,"HMM (prior, level)",matched,2007-09,2007-10-01,-6.1,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,"HMM (prior, level)",matched,2004-03,2004-04-01,35.9,True,True,False,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,"HMM (prior, level)",matched,2005-11,2005-12-01,22.5,True,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,"HMM (prior, level)",matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,"HMM (Baum-Welch, level)",matched,2008-05,2008-06-01,-12.4,False,False,False,True,core,trial,0
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,"HMM (Baum-Welch, level)",matched,2004-02,2004-03-01,7.0,True,True,False,True,core,trial,0
+cerivastatin__rhabdomyolysis,cerivastatin,rhabdomyolysis,2001-08-08,"HMM (Baum-Welch, level)",matched,2004-01,2004-02-01,-29.8,False,False,True,False,core,reports,0
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,"HMM (Baum-Welch, level)",matched,2007-09,2007-10-01,-6.1,False,False,False,True,stretch,trial,0
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,"HMM (Baum-Welch, level)",matched,2004-01,2004-02-01,37.8,True,True,True,True,stretch,trial,0
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,"HMM (Baum-Welch, level)",matched,2005-11,2005-12-01,22.5,True,False,False,True,stretch,reports,0
+varenicline__suicidality,varenicline,suicidality,2007-11-20,"HMM (Baum-Welch, level)",matched,2007-12,2008-01-01,-1.4,False,False,False,True,stretch,reports,0

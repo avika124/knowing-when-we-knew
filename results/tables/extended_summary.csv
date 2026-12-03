@@ -1,0 +1,136 @@
+operating_point,method,cases,alarm_before_action,standing_at_action,evidence,cases_from
+conventional,PRR,39,21,16,all,all
+matched,PRR,39,11,9,all,all
+conventional,ROR,39,21,18,all,all
+matched,ROR,39,11,9,all,all
+conventional,BCPNN,39,21,18,all,all
+matched,BCPNN,39,10,8,all,all
+conventional,GPS,39,16,14,all,all
+matched,GPS,39,11,9,all,all
+conventional,HMM (prior),39,25,24,all,all
+matched,HMM (prior),39,6,6,all,all
+conventional,HMM (Baum-Welch),39,25,19,all,all
+matched,HMM (Baum-Welch),39,5,5,all,all
+matched,CUSUM,39,5,5,all,all
+matched,"HMM (prior, level)",39,10,8,all,all
+matched,"HMM (Baum-Welch, level)",39,12,9,all,all
+conventional,PRR,14,7,5,trial,all
+matched,PRR,14,3,3,trial,all
+conventional,PRR,25,14,11,reports,all
+matched,PRR,25,8,6,reports,all
+conventional,ROR,14,7,5,trial,all
+matched,ROR,14,3,3,trial,all
+conventional,ROR,25,14,13,reports,all
+matched,ROR,25,8,6,reports,all
+conventional,BCPNN,14,7,5,trial,all
+matched,BCPNN,14,3,3,trial,all
+conventional,BCPNN,25,14,13,reports,all
+matched,BCPNN,25,7,5,reports,all
+conventional,GPS,14,5,4,trial,all
+matched,GPS,14,3,3,trial,all
+conventional,GPS,25,11,10,reports,all
+matched,GPS,25,8,6,reports,all
+conventional,HMM (prior),14,8,8,trial,all
+matched,HMM (prior),14,2,2,trial,all
+conventional,HMM (prior),25,17,16,reports,all
+matched,HMM (prior),25,4,4,reports,all
+conventional,HMM (Baum-Welch),14,8,6,trial,all
+matched,HMM (Baum-Welch),14,1,1,trial,all
+conventional,HMM (Baum-Welch),25,17,13,reports,all
+matched,HMM (Baum-Welch),25,4,4,reports,all
+matched,CUSUM,14,2,2,trial,all
+matched,CUSUM,25,3,3,reports,all
+matched,"HMM (prior, level)",14,1,1,trial,all
+matched,"HMM (prior, level)",25,9,7,reports,all
+matched,"HMM (Baum-Welch, level)",14,2,2,trial,all
+matched,"HMM (Baum-Welch, level)",25,10,7,reports,all
+conventional,PRR,19,12,11,all,first
+matched,PRR,19,7,6,all,first
+conventional,ROR,19,12,11,all,first
+matched,ROR,19,7,6,all,first
+conventional,BCPNN,19,12,11,all,first
+matched,BCPNN,19,7,6,all,first
+conventional,GPS,19,10,10,all,first
+matched,GPS,19,7,6,all,first
+conventional,HMM (prior),19,12,12,all,first
+matched,HMM (prior),19,4,4,all,first
+conventional,HMM (Baum-Welch),19,13,12,all,first
+matched,HMM (Baum-Welch),19,4,4,all,first
+matched,CUSUM,19,3,3,all,first
+matched,"HMM (prior, level)",19,7,6,all,first
+matched,"HMM (Baum-Welch, level)",19,8,7,all,first
+conventional,PRR,9,4,3,trial,first
+matched,PRR,9,2,2,trial,first
+conventional,PRR,10,8,8,reports,first
+matched,PRR,10,5,4,reports,first
+conventional,ROR,9,4,3,trial,first
+matched,ROR,9,2,2,trial,first
+conventional,ROR,10,8,8,reports,first
+matched,ROR,10,5,4,reports,first
+conventional,BCPNN,9,4,3,trial,first
+matched,BCPNN,9,2,2,trial,first
+conventional,BCPNN,10,8,8,reports,first
+matched,BCPNN,10,5,4,reports,first
+conventional,GPS,9,3,3,trial,first
+matched,GPS,9,2,2,trial,first
+conventional,GPS,10,7,7,reports,first
+matched,GPS,10,5,4,reports,first
+conventional,HMM (prior),9,4,4,trial,first
+matched,HMM (prior),9,1,1,trial,first
+conventional,HMM (prior),10,8,8,reports,first
+matched,HMM (prior),10,3,3,reports,first
+conventional,HMM (Baum-Welch),9,5,4,trial,first
+matched,HMM (Baum-Welch),9,1,1,trial,first
+conventional,HMM (Baum-Welch),10,8,8,reports,first
+matched,HMM (Baum-Welch),10,3,3,reports,first
+matched,CUSUM,9,1,1,trial,first
+matched,CUSUM,10,2,2,reports,first
+matched,"HMM (prior, level)",9,1,1,trial,first
+matched,"HMM (prior, level)",10,6,5,reports,first
+matched,"HMM (Baum-Welch, level)",9,2,2,trial,first
+matched,"HMM (Baum-Welch, level)",10,6,5,reports,first
+conventional,PRR,20,9,5,all,second
+matched,PRR,20,4,3,all,second
+conventional,ROR,20,9,7,all,second
+matched,ROR,20,4,3,all,second
+conventional,BCPNN,20,9,7,all,second
+matched,BCPNN,20,3,2,all,second
+conventional,GPS,20,6,4,all,second
+matched,GPS,20,4,3,all,second
+conventional,HMM (prior),20,13,12,all,second
+matched,HMM (prior),20,2,2,all,second
+conventional,HMM (Baum-Welch),20,12,7,all,second
+matched,HMM (Baum-Welch),20,1,1,all,second
+matched,CUSUM,20,2,2,all,second
+matched,"HMM (prior, level)",20,3,2,all,second
+matched,"HMM (Baum-Welch, level)",20,4,2,all,second
+conventional,PRR,15,6,3,reports,second
+matched,PRR,15,3,2,reports,second
+conventional,PRR,5,3,2,trial,second
+matched,PRR,5,1,1,trial,second
+conventional,ROR,15,6,5,reports,second
+matched,ROR,15,3,2,reports,second
+conventional,ROR,5,3,2,trial,second
+matched,ROR,5,1,1,trial,second
+conventional,BCPNN,15,6,5,reports,second
+matched,BCPNN,15,2,1,reports,second
+conventional,BCPNN,5,3,2,trial,second
+matched,BCPNN,5,1,1,trial,second
+conventional,GPS,15,4,3,reports,second
+matched,GPS,15,3,2,reports,second
+conventional,GPS,5,2,1,trial,second
+matched,GPS,5,1,1,trial,second
+conventional,HMM (prior),15,9,8,reports,second
+matched,HMM (prior),15,1,1,reports,second
+conventional,HMM (prior),5,4,4,trial,second
+matched,HMM (prior),5,1,1,trial,second
+conventional,HMM (Baum-Welch),15,9,5,reports,second
+matched,HMM (Baum-Welch),15,1,1,reports,second
+conventional,HMM (Baum-Welch),5,3,2,trial,second
+matched,HMM (Baum-Welch),5,0,0,trial,second
+matched,CUSUM,15,1,1,reports,second
+matched,CUSUM,5,1,1,trial,second
+matched,"HMM (prior, level)",15,3,2,reports,second
+matched,"HMM (prior, level)",5,0,0,trial,second
+matched,"HMM (Baum-Welch, level)",15,4,2,reports,second
+matched,"HMM (Baum-Welch, level)",5,0,0,trial,second

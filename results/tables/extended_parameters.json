@@ -1,0 +1,104 @@
+{
+  "monthly": {
+    "window": [
+      "2004-01",
+      "2010-12"
+    ],
+    "n_pairs": {
+      "tune_neg": 94,
+      "tune_pos": 69,
+      "test_neg": 93,
+      "test_pos": 78
+    },
+    "evaluable_cases": 6,
+    "baum_welch": {
+      "pi_risky": 0.24800030654781455,
+      "p_safe_to_risky": 0.00418393332356111,
+      "p_risky_to_safe": 0.0,
+      "rho_safe": 0.9853672503143251,
+      "rho_risky": 3.2767476850693655,
+      "k_safe": 2.220962095989429,
+      "k_risky": 3.6087626355510207
+    },
+    "baum_welch_iterations": 12,
+    "matched_thresholds": {
+      "PRR": 2.6181973397262532,
+      "ROR": 2.654394012468581,
+      "BCPNN": 1.247569135433147,
+      "GPS": 2.452794107555569,
+      "HMM (prior)": 29.5694446210876,
+      "HMM (Baum-Welch)": 30.61973515145755,
+      "CUSUM": 31.775637460590957,
+      "HMM (prior, level)": 1.1624655840640743,
+      "HMM (Baum-Welch, level)": 1.018059921447419
+    }
+  },
+  "extended": {
+    "window": [
+      "2004Q1",
+      "2019Q4"
+    ],
+    "n_pairs": {
+      "tune_neg": 98,
+      "tune_pos": 71,
+      "test_neg": 116,
+      "test_pos": 86
+    },
+    "evaluable_cases": 39,
+    "baum_welch": {
+      "pi_risky": 0.2553827395905526,
+      "p_safe_to_risky": 0.0048017889483464955,
+      "p_risky_to_safe": 0.0,
+      "rho_safe": 1.0670759492968973,
+      "rho_risky": 3.6893211133927086,
+      "k_safe": 2.3482794836254457,
+      "k_risky": 2.9178193824878558
+    },
+    "baum_welch_iterations": 9,
+    "matched_thresholds": {
+      "PRR": 3.296764313287217,
+      "ROR": 3.462213321490992,
+      "BCPNN": 1.639686164631061,
+      "GPS": 3.2185584054132237,
+      "HMM (prior)": 57.70573535119181,
+      "HMM (Baum-Welch)": 53.08780333718642,
+      "CUSUM": 58.78619206564559,
+      "HMM (prior, level)": 1.4512769092973847,
+      "HMM (Baum-Welch, level)": 1.018059921447419
+    }
+  },
+  "extended_monthly": {
+    "window": [
+      "2004-01",
+      "2019-12"
+    ],
+    "n_pairs": {
+      "tune_neg": 98,
+      "tune_pos": 71,
+      "test_neg": 116,
+      "test_pos": 86
+    },
+    "evaluable_cases": 39,
+    "baum_welch": {
+      "pi_risky": 0.23230175290584235,
+      "p_safe_to_risky": 0.0018033272538832414,
+      "p_risky_to_safe": 0.0,
+      "rho_safe": 1.1048784023119074,
+      "rho_risky": 3.6586930959480517,
+      "k_safe": 2.2491068451459357,
+      "k_risky": 2.282169791216754
+    },
+    "baum_welch_iterations": 9,
+    "matched_thresholds": {
+      "PRR": 3.319278443370197,
+      "ROR": 3.49416794432223,
+      "BCPNN": 1.6541228359517224,
+      "GPS": 3.260027667462452,
+      "HMM (prior)": 80.55306655333375,
+      "HMM (Baum-Welch)": 69.64294037255057,
+      "CUSUM": 82.28584115688086,
+      "HMM (prior, level)": 1.5234797406057126,
+      "HMM (Baum-Welch, level)": 1.1263641684099108
+    }
+  }
+}

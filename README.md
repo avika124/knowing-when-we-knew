@@ -1,0 +1,69 @@
+# Knowing When We Knew
+
+When did FDA adverse event reports first show a drug safety problem? This repo treats that as sequential inference. Each drug and event pair gets a two state hidden Markov model over its report counts, and the filtered belief is the alarm. It is compared with the screening methods regulators use, in a replay of FDA reports from 2004 to 2019 against 39 dated FDA safety actions.
+
+The HMM, Baum Welch learning and value iteration are written from scratch. This was a final project for CS 5100, Foundations of Artificial Intelligence, at Northeastern in Fall 2026. The paper is [`report/report.pdf`](report/report.pdf).
+
+## Results
+
+**Real cases.** 39 FDA actions, replayed month by month. Each method sees only the reports that had arrived by each date. Thresholds are matched so that 10% of negative controls ever alarm.
+
+| | HMM | BCPNN |
+|---|---|---|
+| Alarm standing when the FDA acted | 11 | 10 |
+| Alarmed first, in the 24 cases where both alarmed | 20 | 2 |
+
+**Planted signals.** Extra reports were added from a random onset to 187 real negative control streams, 935 streams per effect size.
+
+| Planted rise in the ratio | HMM detects | BCPNN detects | HMM alarms sooner by |
+|---|---|---|---|
+| +4 | 68% | 44% | 2.2 quarters |
+| +9 | 92% | 80% | 3.5 quarters |
+
+In both tables HMM is the learned model tuned by baseline level. In the second, a signal never detected counts as detected at the end of the window.
+
+![Planted signals](results/figures/injection.png)
+
+What this shows:
+
+1. The HMM does not catch more real cases. That was the primary test, fixed before a second batch of 20 cases was downloaded, and it came out null.
+2. It alarms sooner. Where both methods alarm, the HMM is first in 20 of 24 cases, by a median of two months. This was a planned secondary outcome. The second batch alone went the same way, 6 against 1, but is not significant by itself.
+3. Tuning the belief threshold on negative controls fails. Confounded controls pile up evidence without limit, so a 10% false alarm rate needed log odds of 23 to 26. Tuning the baseline level works.
+4. A planted doubling is found in about one stream in ten by every method, because thresholds that survive confounded controls need a ratio near 3.
+
+Two patterns from the first 19 cases did not hold up in the second 20. The paper reports both.
+
+## How it works
+
+1. **Data.** Quarterly and monthly report counts from the openFDA drug adverse event API, 2004 onward.
+2. **Model.** Two hidden states, safe and risky, with a one way switch. The joint count is negative binomial around the count expected at the background rate. Forward filtering in log space, Baum Welch and Viterbi.
+3. **Alarm.** A belief threshold, or a baseline level: the largest baseline at which the pair would still be flagged. Value iteration on the belief MDP shows the cost trade off any belief threshold implies.
+4. **Baselines.** PRR, ROR, BCPNN and GPS, recomputed each period on the database as it then stood, plus CUSUM.
+5. **Ground truth.** The OMOP reference set, 388 pairs split by drug into tuning and test halves and then swapped, and the 39 FDA actions. The tests for the second batch were written down before its counts were downloaded, in [`data/reference/ANALYSIS_PLAN.md`](data/reference/ANALYSIS_PLAN.md).
+
+## Run
+
+```bash
+pip install -e ".[dev]"
+pytest
+python scripts/run_experiment.py     # primary replay, 2004 to 2010
+python scripts/run_extended.py       # 2004 to 2019, and monthly steps
+python scripts/run_simulation.py     # signals with a known onset
+python scripts/run_injection.py      # signals planted in real controls
+python scripts/run_crossfit.py       # cross fitted error rates
+python scripts/run_sensitivity.py    # robustness checks
+python report/make_figures.py        # figures for the paper
+```
+
+The counts are committed in `data/processed`. `scripts/fetch_data.py` downloads them again from openFDA in about 30 minutes with no key. It gets the current openFDA release, so new counts may differ from the committed ones.
+
+## Limitations
+
+1. The cases are not a random sample of FDA actions. Several share a drug, and the exact tests treat them as independent.
+2. The learned parameters and matched thresholds were fit on tuning controls over the whole window. Only the scores are free of hindsight.
+3. openFDA starts in 2004, so older signals are cut off.
+4. Drugs are matched by name and events by hand picked term lists. Whether the FDA cited reports or a trial is a reading of its announcements.
+
+## Data
+
+Report counts are from openFDA. The OMOP reference set is from the OHDSI MethodEvaluation package.

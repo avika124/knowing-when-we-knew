@@ -1,0 +1,16 @@
+method,operating_point,rule,far_tune_neg,far_test_neg,far_test_neg_low,far_test_neg_high,sens_test_pos,sens_test_pos_low,sens_test_pos_high
+PRR,conventional,"PRR >= 2, chi-square >= 4, cases >= 3",0.2872,0.3978,0.2935,0.4945,0.5641,0.4615,0.6589
+PRR,matched,prr_lower >= 2.618,0.0957,0.0538,0.013,0.1,0.359,0.2571,0.4658
+ROR,conventional,lower 95% bound > 1,0.383,0.5161,0.4022,0.6237,0.7051,0.6125,0.8001
+ROR,matched,ror_lower >= 2.654,0.0957,0.0645,0.0215,0.1137,0.359,0.2571,0.4658
+BCPNN,conventional,IC025 > 0,0.3404,0.4516,0.3407,0.5581,0.6795,0.575,0.7838
+BCPNN,matched,ic025 >= 1.248,0.0957,0.0538,0.0114,0.0978,0.3333,0.2297,0.44
+GPS,conventional,EB05 >= 2,0.1596,0.1398,0.0568,0.2283,0.4487,0.3333,0.5526
+GPS,matched,eb05 >= 2.453,0.0957,0.0645,0.0192,0.125,0.359,0.2532,0.4658
+HMM (prior),conventional,belief >= 0.5,0.5106,0.6237,0.5157,0.7191,0.7564,0.6667,0.8421
+HMM (prior),matched,hmm_prior_logodds >= 29.57,0.0957,0.0108,0.0,0.0345,0.2949,0.1807,0.4097
+HMM (Baum-Welch),conventional,belief >= 0.5,0.4681,0.6022,0.4896,0.7097,0.7051,0.6076,0.8
+HMM (Baum-Welch),matched,hmm_bw_logodds >= 30.62,0.0957,0.0108,0.0,0.0345,0.2949,0.1807,0.4097
+CUSUM,matched,cusum >= 31.78,0.0957,0.0108,0.0,0.0345,0.2949,0.1807,0.4097
+"HMM (prior, level)",matched,hmm_prior_level >= 1.162,0.0957,0.043,0.0102,0.0825,0.2564,0.1647,0.35
+"HMM (Baum-Welch, level)",matched,hmm_bw_level >= 1.018,0.0957,0.0753,0.0225,0.1348,0.2821,0.186,0.3836
