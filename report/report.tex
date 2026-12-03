@@ -40,17 +40,18 @@ Regulators screen spontaneous adverse event reports with static scores that desc
 \end{abstract}
 
 \begin{links}
+    \renewcommand{\link}[2]{\par\textbf{#1:} \url{#2}}
     \link{Code}{https://github.com/avika124/knowing-when-we-knew}
 \end{links}
 
 \section{Introduction}
 
 Drugs are approved on trials of a few thousand patients. Rare harms surface later, and the main early-warning system is spontaneous reporting: clinicians, patients and manufacturers send reports of suspected adverse reactions to the FDA Adverse Event Reporting System (FAERS). Analysts mine these reports for drug--event pairs that are reported together more often than chance would predict.
-
+\\\\
 The methods in routine use are static. The proportional reporting ratio \citep{evans2001}, the Bayesian information component \citep{bate1998} and the Gamma--Poisson Shrinker \citep{dumouchel1999,szarfman2002} each take the database as of today and return one score per pair. They answer ``is this pair disproportionate now?''. The question with consequences is different: \emph{when} did the evidence first justify raising an alarm, and could a method have known earlier?
-
+\\\\
 That is a problem of sequential inference under partial observability, which is the setting of the hidden Markov models and Markov decision processes studied in this course \citep{russell2021}. A pair's true safety status is hidden. Each quarter brings a noisy count. A monitor maintains a belief about the hidden status and must decide, each quarter, whether to raise an alarm now or wait for more data, with different costs for acting too early and too late.
-
+\\\\
 This report makes that framing concrete and tests it against history. I make four contributions.
 
 \begin{itemize}
@@ -60,7 +61,7 @@ This report makes that framing concrete and tests it against history. I make fou
 \item A retrospective replay over 40 historical drug safety actions and 388 reference pairs, in which each method sees only the reports that had arrived by each date, together with experiments on simulated and planted signals that isolate when the HMM helps.
 \end{itemize}
 
-The result is narrower than I hoped and, I think, more trustworthy for it. The model does not catch more historical cases than the methods regulators already use. What it does, reliably, is raise the alarm sooner, and on signals planted in real data the advantage is large. Along the way two appealing patterns from a first set of cases failed to replicate in a second set that I collected to test them.
+\noindent The result is narrower than I hoped and, I think, more trustworthy for it. The model does not catch more historical cases than the methods regulators already use. What it does, reliably, is raise the alarm sooner, and on signals planted in real data the advantage is large. Along the way two appealing patterns from a first set of cases failed to replicate in a second set that I collected to test them.
 
 \section{Background}
 
@@ -70,7 +71,7 @@ For a drug $d$ and event $e$, the reports in a period form a $2\times2$ table: $
 \mathrm{PRR} = \frac{a/(a+b)}{c/(c+d)},
 \end{equation}
 the event's share of the drug's reports divided by its share of all other reports. A common screening rule is $\mathrm{PRR}\ge2$, $\chi^2\ge4$ and $a\ge3$ \citep{evans2001}. The reporting odds ratio $ad/(bc)$ behaves similarly.
-
+\\\\
 Ratios of small counts are unstable, and two Bayesian methods address this by shrinkage. BCPNN \citep{bate1998} estimates the \emph{information component} $\mathrm{IC}=\log_2 [P(d,e)/(P(d)P(e))]$ under Beta priors centred on independence and signals when the lower 95\% credible bound, $\mathrm{IC}_{025}$, exceeds zero. The Gamma--Poisson Shrinker (GPS) \citep{dumouchel1999} models each count as Poisson with mean $\lambda E$, where $E$ is the count expected under independence, places a two-component gamma mixture prior on $\lambda$ fitted by maximum marginal likelihood, and signals when the posterior fifth percentile, $\mathrm{EB}_{05}$, is at least 2 \citep{szarfman2002}.
 
 \subsection{Hidden Markov models}
@@ -91,7 +92,7 @@ When the state is hidden and the agent must act, the problem is a partially obse
 
 \subsection{Problem and observations}
 Time is divided into periods $t=1,\dots,T$, quarters in the main analysis and months in a finer one. For one drug--event pair the hidden state is $z_t\in\{\text{safe},\text{risky}\}$. The input is the sequence of tables $(a_t,b_t,c_t,d_t)$. The outputs are a score per period for each method, the belief $P(z_t=\text{risky}\mid o_{1:t})$, and one alarm: the first period at which a method's rule is met.
-
+\\\\
 The HMM observes the joint count $a_t$ against the count expected if the drug reported the event at the background rate of all other drugs,
 \begin{equation}
 E_t = (a_t+b_t)\,\frac{c_t+\tfrac12}{c_t+d_t+1},
@@ -99,13 +100,13 @@ E_t = (a_t+b_t)\,\frac{c_t+\tfrac12}{c_t+d_t+1},
 where the half count keeps the rate away from zero.
 
 \subsection{Model}
-\textbf{Emission.} Spontaneous report counts are overdispersed: they come in bursts. I therefore use a negative binomial, a Poisson whose rate is gamma distributed:
+\noindent \textbf{Emission.} Spontaneous report counts are overdispersed: they come in bursts. I therefore use a negative binomial, a Poisson whose rate is gamma distributed:
 \begin{equation}
 a_t \mid z_t=j \;\sim\; \mathrm{NegBin}\big(\text{mean}=\rho_j E_t,\ \text{shape}=k_j\big).
 \end{equation}
 $\rho_j$ is the relative reporting rate in state $j$, near 1 when safe and above 1 when risky. $k_j$ controls dispersion, and $k_j\to\infty$ recovers a Poisson. Periods with $E_t=0$ carry no information and contribute a likelihood of one in both states.
-
-\textbf{Transition.} A pair moves from safe to risky with probability $p$ per period and never returns, so $A=\big[\begin{smallmatrix}1-p & p\\ 0 & 1\end{smallmatrix}\big]$. The initial distribution allows a pair to be risky from the start with probability $\pi_1$.
+\\\\
+\noindent \textbf{Transition.} A pair moves from safe to risky with probability $p$ per period and never returns, so $A=\big[\begin{smallmatrix}1-p & p\\ 0 & 1\end{smallmatrix}\big]$. The initial distribution allows a pair to be risky from the start with probability $\pi_1$.
 
 \subsection{Inference in log space}
 The forward variable $\alpha_t(j)=P(o_{1:t},z_t=j)$ satisfies $\alpha_t(j)=\big[\sum_i\alpha_{t-1}(i)A_{ij}\big]b_j(o_t)$. It is a product of $t$ likelihoods and underflows double precision within a few dozen periods of large counts. I carry $\log\alpha$ instead and compute the inner sum with the log-sum-exp identity
@@ -135,15 +136,15 @@ which is exact and never exponentiates a large negative number on its own. Algor
 
 \subsection{Learning}
 I compare two parameter sets. The \emph{prior} set is fixed by judgement: $\pi_1=0.05$, $p=0.02$, $\rho=(1,2)$, $k=(4,4)$, where ``risky'' is anchored at the doubling that the PRR rule screens for. The \emph{learned} set comes from Baum--Welch on many sequences at once, with their labels hidden.
-
+\\\\
 The E-step runs forward--backward on each sequence to obtain $\gamma_t(j)=P(z_t=j\mid o_{1:T})$ and $\xi_t(i,j)=P(z_t=i,z_{t+1}=j\mid o_{1:T})$. The M-step sets $\pi_j\propto\sum\gamma_1(j)$ and $A_{ij}\propto\sum_t\xi_t(i,j)$, summed over sequences. Transitions initialised at zero receive zero expected count, so the one-way structure survives training. The negative binomial has no closed-form update, so for each state I maximise the expected complete log-likelihood $\sum_t\gamma_t(j)\log\mathrm{NB}(a_t;\rho_jE_t,k_j)$ numerically over $(\log\rho_j,\log k_j)$ with L-BFGS-B. This is generalised EM, and the objective is still non-decreasing, which the tests verify. A unit pseudo-count on the allowed entries of $\pi$ and $A$ keeps them off the boundary.
 
 \subsection{Turning a belief into an alarm}
 An alarm fires the first time a rule is met, and never on fewer than three joint reports. I study two ways to set the rule using negative controls.
-
-\textbf{Belief threshold.} Alarm when $p_t\ge\tau$, with $\tau$ chosen so that at most a target fraction of negative controls ever alarm. This is the method I proposed.
-
-\textbf{Baseline level.} The belief threshold asks how sure the model is. For a confounded pair the better question is: elevated relative to what? Multiply both emission rates by a level $c$, so that ``normal'' means $c\rho_{\text{safe}}$, and define
+\\\\
+\noindent \textbf{Belief threshold.} Alarm when $p_t\ge\tau$, with $\tau$ chosen so that at most a target fraction of negative controls ever alarm. This is the method I proposed.
+\\\\
+\noindent \textbf{Baseline level.} The belief threshold asks how sure the model is. For a confounded pair the better question is: elevated relative to what? Multiply both emission rates by a level $c$, so that ``normal'' means $c\rho_{\text{safe}}$, and define
 \begin{equation}
 s_t=\max\{c:\ p_t(c)\ge\tfrac12\},
 \end{equation}
@@ -162,15 +163,15 @@ PRR, ROR, BCPNN and GPS are recomputed each period on cumulative counts, the dat
 \section{Experiments}
 
 \subsection{Setup}
-\textbf{Data.} Counts come from the openFDA drug adverse event API \citep{openfda}: four daily series per pair, aggregated to quarters and to months, from the release of 28 October 2026 and covering 2004 onward.
-
-\textbf{Cases.} I curated 40 drug--event pairs with a dated FDA action. Seven form the primary set: rosiglitazone, rofecoxib and cerivastatin from my proposal, plus tegaserod, pergolide, exenatide and varenicline. Thirty-three more are drugs approved in 2004 or later, so that their whole reporting history lies inside the data. They came in two batches of 13 and 20. Each batch and its dates were fixed before any of its counts were downloaded. Each case is labelled by what the FDA cited: spontaneous \emph{reports}, or a \emph{trial} or study. Cerivastatin's 2001 withdrawal predates the data, leaving 39 evaluable cases, 25 report-driven and 14 trial-driven.
-
-\textbf{Controls.} The OMOP reference set gives 388 pairs after mapping to FAERS drug names. I split them by drug into two halves. Baum--Welch and all thresholds use one half and are evaluated on the other; cases are never used for either.
-
-\textbf{Operating points.} Each method is run at its \emph{conventional} rule from the literature, and at a \emph{matched} point where its threshold is tuned so that at most 10\% of tuning negative controls ever alarm. Rates carry 95\% bootstrap intervals that resample drugs, since pairs sharing a drug are dependent.
-
-\textbf{Pre-specification.} The first 19 evaluable cases suggested two patterns. Before downloading the second batch I wrote the tests for both into the repository and committed them, so that the second batch is a test and not a second look.
+\noindent \textbf{Data.} Counts come from the openFDA drug adverse event API \citep{openfda}: four daily series per pair, aggregated to quarters and to months, from the release of 28 October 2026 and covering 2004 onward.
+\\\\
+\noindent \textbf{Cases.} I curated 40 drug--event pairs with a dated FDA action. Seven form the primary set: rosiglitazone, rofecoxib and cerivastatin from my proposal, plus tegaserod, pergolide, exenatide and varenicline. Thirty-three more are drugs approved in 2004 or later, so that their whole reporting history lies inside the data. They came in two batches of 13 and 20. Each batch and its dates were fixed before any of its counts were downloaded. Each case is labelled by what the FDA cited: spontaneous \emph{reports}, or a \emph{trial} or study. Cerivastatin's 2001 withdrawal predates the data, leaving 39 evaluable cases, 25 report-driven and 14 trial-driven.
+\\\\
+\noindent \textbf{Controls.} The OMOP reference set gives 388 pairs after mapping to FAERS drug names. I split them by drug into two halves. Baum--Welch and all thresholds use one half and are evaluated on the other; cases are never used for either.
+\\\\
+\noindent \textbf{Operating points.} Each method is run at its \emph{conventional} rule from the literature, and at a \emph{matched} point where its threshold is tuned so that at most 10\% of tuning negative controls ever alarm. Rates carry 95\% bootstrap intervals that resample drugs, since pairs sharing a drug are dependent.
+\\\\
+\noindent \textbf{Pre-specification.} The first 19 evaluable cases suggested two patterns. Before downloading the second batch I wrote the tests for both into the repository and committed them, so that the second batch is a test and not a second look.
 
 I chose the experiments to answer three questions in turn: does any method beat the regulator on real cases, does the HMM detect a change faster when the truth is known, and what does a belief threshold cost.
 
@@ -290,7 +291,7 @@ Both alarm: HMM earlier, HMM later than BCPNN & 14, 1 & 6, 1 & 20, 2 & 0.0001 \\
 
 \subsection{Why the belief threshold fails}
 Matching the HMM to 10\% false alarms through its belief required log-odds of 23 to 26, a belief within $10^{-10}$ of one. The cause is structural. The log-odds add one likelihood ratio per period, so a high-volume pair whose ratio sits stably at 2 or 3 accumulates unbounded evidence for ``risky''. Many negative controls look like that because of confounding by indication: lactulose with gastrointestinal bleeding, given to patients with cirrhosis, has a PRR of 4.5. CUSUM fails identically, with a matched threshold of 24.7. Over the 64-quarter extended window the problem worsens: log-odds of 53. The level threshold, in contrast, is an effect size and stays put: 2.4 in the primary window and 2.8 in the extended one for the learned model.
-
+\\\\
 The decision analysis says the same thing in the language of costs. Figure~\ref{fig:decision} plots the optimal threshold against the cost ratio. A threshold of one half is optimal when a false alarm costs about 3 to 4 quarters of undetected risk under the learned parameters; 0.99 implies 110 to 150 quarters. No defensible ratio supports a threshold of $1-10^{-10}$. A posterior that extreme is a symptom that the model's ``safe'' state does not describe the controls, not a calibrated degree of belief.
 
 \begin{figure}[tb]
@@ -302,20 +303,17 @@ The decision analysis says the same thing in the language of costs. Figure~\ref{
 
 \subsection{Extended replay, 2004--2019}
 The primary window is short, and half its cases were signalling from the first quarter. The extended replay uses all 39 evaluable cases, with the case drugs held out of tuning, 98 tuning negatives and 116 held-out ones. Table~\ref{tab:cases} gives lead times case by case and Table~\ref{tab:replication} the three comparisons.
-
-
-\textbf{What did not replicate.} The first cases suggested that the database signals before the FDA when the FDA is itself reading reports, and rarely when it acts on a trial: 8 of 10 against 3 of 9. The second batch showed no such split, 5 of 15 against 2 of 5. Pooled, the direction survives, 52\% against 36\%, but it is well within chance. The first cases also suggested that the level-tuned HMM catches more report-driven cases than BCPNN, 7 against 5. In the second batch it caught the same two. Pooled over all 39 cases the HMM has a standing alarm in 11 and BCPNN in 10, with three cases in dispute.
-
-\textbf{What did.} Where both methods raise an alarm, the HMM raises it first. That holds in 20 of the 24 such cases against 2, by a median of two months. In the second batch alone it went the same way, 6 against 1, though not significantly (sign test, $p=0.125$). Against GPS it is earlier in 17 and later in 2. This is the effect one expects from the model: a belief that only has to notice a change moves before a cumulative score that must outweigh the history.
-
-An early alarm is not early knowledge. Bleeding on an anticoagulant and bradycardia on fingolimod were expected at approval, ketoacidosis is a complication of the disease canagliflozin treats, and dabigatran's alarm predates its US approval because trial and foreign reports reached FAERS first. About a quarter of FDA actions, 10 or 11 of 39, had an alarm standing at a matched false-alarm rate.
+\\\\
+\noindent \textbf{What did not replicate.} The first cases suggested that the database signals before the FDA when the FDA is itself reading reports, and rarely when it acts on a trial: 8 of 10 against 3 of 9. The second batch showed no such split, 5 of 15 against 2 of 5. Pooled, the direction survives, 52\% against 36\%, but it is well within chance. The first cases also suggested that the level-tuned HMM catches more report-driven cases than BCPNN, 7 against 5. In the second batch it caught the same two. Pooled over all 39 cases the HMM has a standing alarm in 11 and BCPNN in 10, with three cases in dispute.
+\\\\
+\noindent \textbf{What did.} Where both methods raise an alarm, the HMM raises it first. That holds in 20 of the 24 such cases against 2, by a median of two months. In the second batch alone it went the same way, 6 against 1, though not significantly (sign test, $p=0.125$). Against GPS it is earlier in 17 and later in 2. This is the effect one expects from the model: a belief that only has to notice a change moves before a cumulative score that must outweigh the history. An early alarm is not early knowledge. Bleeding on an anticoagulant and bradycardia on fingolimod were expected at approval, ketoacidosis is a complication of the disease canagliflozin treats, and dabigatran's alarm predates its US approval because trial and foreign reports reached FAERS first. About a quarter of FDA actions, 10 or 11 of 39, had an alarm standing at a matched false-alarm rate.
 
 \subsection{When the truth is known}
 Real cases cannot show how fast a method detects a change, because the true onset is unknown. Two experiments fix that.
 
-\textbf{Simulation.} Each synthetic pair borrows the real quarterly volumes of a control pair and draws its joint count from the model, with the rate multiplied by 3 from a random onset. At a matched 10\% false-alarm rate the learned HMM detected 87\% of these emerging signals, a mean 4.8 quarters after onset. CUSUM detected 74\% after 5.9, and the static methods 59 to 67\% after 7.7 to 8.4. For signals present from the first quarter the order reverses: PRR alarmed after 5.5 quarters and the HMM after 8.1, because the HMM starts from a prior that the pair is safe.
-
-\textbf{Planted signals.} The simulation draws from the family the HMM assumes, which favours it. So I also took real negative controls, added Poisson extra reports from a random onset, and scored each stream with a model and thresholds that never saw its control pair, using both halves of the reference set: 187 controls and 935 streams per effect size. Everything else about each stream is real, including its burstiness and its confounding. Figure~\ref{fig:injection} shows the result. A planted doubling is nearly invisible to every method, found in about one stream in ten, because thresholds that survive confounded controls demand a ratio near 3. For a rise of 4 in the ratio the level-tuned HMM detects 68\% against 44\% for BCPNN, a gap of 24 points (95\% interval 20 to 29), and alarms 2.2 quarters sooner (1.8 to 2.7). For a rise of 9 it detects 92\% against 80\% and alarms 3.5 quarters sooner (3.1 to 3.8). The belief-tuned HMM and CUSUM help on mid-sized signals and fall behind on large ones.
+\noindent \textbf{Simulation.} Each synthetic pair borrows the real quarterly volumes of a control pair and draws its joint count from the model, with the rate multiplied by 3 from a random onset. At a matched 10\% false-alarm rate the learned HMM detected 87\% of these emerging signals, a mean 4.8 quarters after onset. CUSUM detected 74\% after 5.9, and the static methods 59 to 67\% after 7.7 to 8.4. For signals present from the first quarter the order reverses: PRR alarmed after 5.5 quarters and the HMM after 8.1, because the HMM starts from a prior that the pair is safe.
+\\\\
+\noindent \textbf{Planted signals.} The simulation draws from the family the HMM assumes, which favours it. So I also took real negative controls, added Poisson extra reports from a random onset, and scored each stream with a model and thresholds that never saw its control pair, using both halves of the reference set: 187 controls and 935 streams per effect size. Everything else about each stream is real, including its burstiness and its confounding. Figure~\ref{fig:injection} shows the result. A planted doubling is nearly invisible to every method, found in about one stream in ten, because thresholds that survive confounded controls demand a ratio near 3. For a rise of 4 in the ratio the level-tuned HMM detects 68\% against 44\% for BCPNN, a gap of 24 points (95\% interval 20 to 29), and alarms 2.2 quarters sooner (1.8 to 2.7). For a rise of 9 it detects 92\% against 80\% and alarms 3.5 quarters sooner (3.1 to 3.8). The belief-tuned HMM and CUSUM help on mid-sized signals and fall behind on large ones.
 
 \begin{figure*}[tb]
 \centering
@@ -325,11 +323,11 @@ Real cases cannot show how fast a method detects a change, because the true onse
 \end{figure*}
 
 \subsection{Failure modes and robustness}
-\textbf{Stimulated reporting.} Before the FDA alert 2.7\% of rosiglitazone reports mentioned myocardial infarction; afterwards 34 to 43\% did, including about 19,800 such reports in 2014 alone. Reports follow publicity. A method run on today's database measures the reaction to the news, which is why the replay only credits alarms before the action.
-
-\textbf{Masking.} Between late 2004 and mid 2006, 50 to 87\% of all myocardial infarction reports mentioned rofecoxib, which inflated the background rate every other drug is compared against. Removing those reports raises rosiglitazone's pre-alert ratio from 0.68 to 0.88. Masking was real but does not explain the missing signal.
-
-\textbf{Robustness.} Rerunning the primary replay with exposure filters of 50, 100 and 200 reports and false-alarm targets of 5, 10 and 20\% never gives any method more than two standing alarms of six.
+\noindent \textbf{Stimulated reporting.} Before the FDA alert 2.7\% of rosiglitazone reports mentioned myocardial infarction; afterwards 34 to 43\% did, including about 19,800 such reports in 2014 alone. Reports follow publicity. A method run on today's database measures the reaction to the news, which is why the replay only credits alarms before the action.
+\\\\
+\noindent \textbf{Masking.} Between late 2004 and mid 2006, 50 to 87\% of all myocardial infarction reports mentioned rofecoxib, which inflated the background rate every other drug is compared against. Removing those reports raises rosiglitazone's pre-alert ratio from 0.68 to 0.88. Masking was real but does not explain the missing signal.
+\\\\
+\noindent \textbf{Robustness.} Rerunning the primary replay with exposure filters of 50, 100 and 200 reports and false-alarm targets of 5, 10 and 20\% never gives any method more than two standing alarms of six.
 
 \subsection{When the algorithm succeeds and fails}
 The HMM succeeds when a signal \emph{emerges}: reporting is unremarkable and then rises. It carries a belief forward and only has to notice the change, where a cumulative score must outweigh the whole quiet history. That shows as an earlier alarm on real cases and as higher sensitivity on planted signals. It fails in three situations. It is slower than cumulative scores when a pair is elevated from its first report. Tuned by belief, it is defeated by stable confounding. And no tuning helps when the evidence is not in the reports, which is why most of the historical cases had no standing alarm at a matched false-alarm rate.
@@ -337,11 +335,11 @@ The HMM succeeds when a signal \emph{emerges}: reporting is unremarkable and the
 \section{Conclusion}
 
 I set out to show that a sequential belief-state model could say when a drug safety signal first became knowable, earlier than the static methods regulators use. The supported claim is narrower. On 39 historical FDA actions the HMM flags no more cases than BCPNN, PRR or GPS, but it flags them sooner, and on signals planted in real data it is more sensitive and, for large signals, about twice as fast, with intervals that exclude chance.
-
+\\\\
 Two lessons came from things that did not work. The first is technical. The tuning I proposed, a belief threshold set on negative controls, failed, because a posterior probability is only as meaningful as the model's hypotheses. When ``safe'' is defined too narrowly, evidence against it accumulates forever and the belief saturates. The decision-theoretic view made the mismatch visible, and the fix was to tune the hypothesis rather than the threshold. CUSUM failing in the same way showed this is a property of evidence accumulation, not a bug.
-
+\\\\
 The second lesson is methodological. With 19 cases I had two attractive findings: that the database leads the regulator on report-driven actions but not trial-driven ones, and that the HMM catches more cases. I wrote both down as tests, collected 20 more cases, and neither held. Had I stopped at 19 I would have reported both. Small sets of hand-picked cases produce patterns, and the only protection I found was to fix the test before looking at new data.
-
+\\\\
 The work has clear limits. The cases are not a random sample of FDA actions, several share a drug, and the exact tests treat them as independent. openFDA begins in 2004, so older signals are left-censored. The replay is only partly prospective: each score uses past reports alone, but the learned parameters and the matched thresholds were fit on tuning controls over the whole window. Drugs are matched by name in any role, events by my own lists of preferred terms, and the labels for the source of the FDA's evidence are my reading of its communications. The natural next step is a model in which each pair has its own latent baseline, learned jointly with the shift, so that confounding is handled inside the model instead of by a calibration step.
 
 \section*{Acknowledgments}
