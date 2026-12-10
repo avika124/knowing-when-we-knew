@@ -52,6 +52,7 @@ python scripts/run_simulation.py     # signals with a known onset
 python scripts/run_injection.py      # signals planted in real controls
 python scripts/run_crossfit.py       # cross fitted error rates
 python scripts/run_sensitivity.py    # robustness checks
+python scripts/run_prospective.py    # settings refit every month, about 30 minutes
 python report/make_figures.py        # figures for the paper
 ```
 
@@ -60,7 +61,7 @@ The counts are committed in `data/processed`. `scripts/fetch_data.py` downloads 
 ## Limitations
 
 1. The cases are not a random sample of FDA actions. Several share a drug, and the exact tests treat them as independent.
-2. The learned parameters and matched thresholds were fit on tuning controls over the whole window. Only the scores are free of hindsight.
+2. In the main replay the learned parameters and matched thresholds were fit on tuning controls over the whole window. Only the scores are free of hindsight. A walk forward replay refits both every month from earlier data alone, after a 12 month burn in. The timing result holds: the HMM is first in 17 of 24 cases and later in 1, by a median of 1.5 months. But the false alarm rates drift apart. The HMM alarms on 20 of 116 held out negative controls and BCPNN on 13, so part of the lead may be bought with false alarms. The plan was written before the run, in [`data/reference/PROSPECTIVE_PLAN.md`](data/reference/PROSPECTIVE_PLAN.md).
 3. openFDA starts in 2004, so older signals are cut off.
 4. Drugs are matched by name and events by hand picked term lists. Whether the FDA cited reports or a trial is a reading of its announcements.
 

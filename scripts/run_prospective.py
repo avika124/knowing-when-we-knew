@@ -29,9 +29,23 @@ MONTHLY_PRIOR = hmm.default_params(p_shift=1 - (1 - 0.02) ** (1 / 3))
 HMM_LEVEL = "HMM (Baum-Welch, level)"
 
 
-def compare(table):
-    """HMM (Baum-Welch, level) against each static method on the evaluable cases."""
+def ever(alarms, ids, label):
+    """One row per (held-out pair, method): did it alarm in any period."""
+    block = alarms[alarms["pair_id"].isin(set(ids))]
+    out = block.groupby(["pair_id", "method"], sort=False)["alarm"].any().rename("alarmed")
+    return out.reset_index().assign(label=label)
+
+
+def compare(table, controls):
+    """HMM (Baum-Welch, level) against each static method on the evaluable cases.
+
+    The last columns compare false alarms on the held-out negative controls,
+    pair by pair.  That test was added after the first run showed the rates
+    had drifted apart; see PROSPECTIVE_PLAN.md.
+    """
     rows = []
+    negatives = controls[controls["label"] == 0].pivot(
+        index="pair_id", columns="method", values="alarmed").astype(bool)
     wide = {column: table.pivot(index="pair_id", columns="method", values=column)
             for column in ("standing_at_action", "lead_months")}
     for rival in ("BCPNN", "PRR", "GPS"):
@@ -47,6 +61,12 @@ def compare(table):
             "tied": int((gap == 0).sum()), "hmm_later": int((gap < 0).sum()),
             "median_gap_months": float(gap.median()) if len(gap) else float("nan"),
             "sign_test_p": sign_test(gap),
+            "negatives": len(negatives),
+            "hmm_false_alarms": int(negatives[HMM_LEVEL].sum()),
+            "rival_false_alarms": int(negatives[rival].sum()),
+            "false_alarm_mcnemar_p": mcnemar_exact(
+                int((negatives[HMM_LEVEL] & ~negatives[rival]).sum()),
+                int((~negatives[HMM_LEVEL] & negatives[rival]).sum())),
         })
     return pd.DataFrame(rows)
 
@@ -73,7 +93,7 @@ def main():
     settings.round(6).to_csv(tables / "prospective_settings.csv", index=False)
 
     order = [m.label for m in methods()]
-    case_rows, summary, tests = [], [], []
+    case_rows, summary, tests, control_rows = [], [], [], []
     for name, alarms in (("walk-forward", forward), ("whole window", fixed)):
         table = prospective.case_alarms(alarms, cases)
         table = table[table["pair_id"].isin(evaluable)]
@@ -89,10 +109,15 @@ def main():
         per_method["far_held_out_negatives"] = false_alarms.reindex(order)
         per_method["sensitivity_held_out_positives"] = sensitivity.reindex(order)
         summary.append(per_method.reset_index().assign(settings=name))
-        tests.append(compare(table).assign(settings=name))
+        controls = pd.concat([ever(alarms, ids["test_neg"], 0), ever(alarms, ids["test_pos"], 1)],
+                             ignore_index=True)
+        control_rows.append(controls.assign(settings=name))
+        tests.append(compare(table, controls).assign(settings=name))
 
     pd.concat(case_rows, ignore_index=True).to_csv(
         tables / "prospective_case_alarms.csv", index=False)
+    pd.concat(control_rows, ignore_index=True).to_csv(
+        tables / "prospective_control_alarms.csv", index=False)
     summary = pd.concat(summary, ignore_index=True).round(4)
     summary.to_csv(tables / "prospective_summary.csv", index=False)
     tests = pd.concat(tests, ignore_index=True).round(4)

@@ -1,0 +1,703 @@
+pair_id,drug,event,action_date,method,alarm_period,lead_months,before_action,standing_at_action,evidence,batch,settings
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,PRR,2010-07,20.6,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,PRR,,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,PRR,2013-09,32.4,True,False,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,PRR,2016-06,-1.4,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,PRR,2018-08,-0.1,False,False,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,PRR,2013-06,22.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,PRR,2007-04,55.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,PRR,2010-04,26.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,PRR,2007-04,53.4,True,True,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,PRR,,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,PRR,2018-08,-3.5,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,PRR,2011-02,-1.5,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,PRR,,,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,PRR,2005-11,22.5,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,PRR,2013-05,-1.2,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,PRR,,,False,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,PRR,2010-02,60.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,PRR,2011-01,10.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,PRR,,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,PRR,,,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,PRR,2015-02,7.7,True,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,PRR,2012-10,3.7,True,True,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,PRR,2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,PRR,,,False,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,PRR,,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,PRR,2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,PRR,2009-03,-22.4,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,PRR,2018-04,-50.6,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,PRR,,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,PRR,2007-01,31.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,PRR,,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,PRR,,,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,PRR,2011-09,14.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,PRR,2006-07,-6.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,PRR,,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,PRR,2015-11,-31.0,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,PRR,,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,PRR,,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,PRR,2007-12,-1.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,ROR,2010-06,21.7,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,ROR,,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,ROR,2013-09,32.4,True,False,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,ROR,2016-06,-1.4,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,ROR,2018-08,-0.1,False,False,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,ROR,2013-06,22.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,ROR,2007-04,55.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,ROR,2010-04,26.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,ROR,2007-04,53.4,True,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,ROR,,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,ROR,2018-08,-3.5,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,ROR,2011-02,-1.5,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,ROR,,,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,ROR,2005-11,22.5,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,ROR,2013-05,-1.2,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,ROR,,,False,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,ROR,2010-02,60.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,ROR,2011-01,10.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,ROR,,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,ROR,,,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,ROR,2015-02,7.7,True,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,ROR,2012-10,3.7,True,True,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,ROR,2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,ROR,,,False,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,ROR,,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,ROR,2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,ROR,2009-02,-21.4,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,ROR,2018-04,-50.6,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,ROR,,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,ROR,2007-01,31.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,ROR,,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,ROR,,,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,ROR,2011-09,14.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,ROR,2006-07,-6.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,ROR,,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,ROR,2015-11,-31.0,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,ROR,,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,ROR,,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,ROR,2007-12,-1.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,BCPNN,2010-05,22.6,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,BCPNN,,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,BCPNN,2013-11,30.4,True,False,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,BCPNN,2016-06,-1.4,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,BCPNN,2018-09,-1.1,False,False,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,BCPNN,2013-07,21.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,BCPNN,2008-08,39.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,BCPNN,2010-07,23.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,BCPNN,2011-11,-1.7,False,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,BCPNN,,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,BCPNN,2018-08,-3.5,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,BCPNN,2011-02,-1.5,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,BCPNN,,,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,BCPNN,2005-11,22.5,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,BCPNN,2013-06,-2.2,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,BCPNN,,,False,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,BCPNN,2010-02,60.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,BCPNN,2011-03,8.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,BCPNN,,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,BCPNN,,,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,BCPNN,,,False,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,BCPNN,2013-01,0.7,True,True,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,BCPNN,2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,BCPNN,,,False,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,BCPNN,,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,BCPNN,2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,BCPNN,2009-02,-21.4,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,BCPNN,2018-04,-50.6,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,BCPNN,,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,BCPNN,2009-07,1.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,BCPNN,,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,BCPNN,,,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,BCPNN,2011-10,13.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,BCPNN,2006-06,-5.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,BCPNN,,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,BCPNN,2015-11,-31.0,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,BCPNN,,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,BCPNN,,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,BCPNN,2007-12,-1.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,GPS,2010-05,22.6,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,GPS,,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,GPS,2013-10,31.4,True,False,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,GPS,2016-06,-1.4,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,GPS,2018-08,-0.1,False,False,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,GPS,2013-07,21.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,GPS,2008-04,43.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,GPS,2010-04,26.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,GPS,2010-01,20.3,True,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,GPS,,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,GPS,2018-08,-3.5,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,GPS,2011-02,-1.5,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,GPS,,,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,GPS,2005-11,22.5,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,GPS,2013-05,-1.2,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,GPS,,,False,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,GPS,2010-02,60.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,GPS,2011-03,8.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,GPS,,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,GPS,,,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,GPS,,,False,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,GPS,2012-10,3.7,True,True,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,GPS,2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,GPS,,,False,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,GPS,,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,GPS,2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,GPS,2009-02,-21.4,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,GPS,2018-04,-50.6,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,GPS,,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,GPS,2009-07,1.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,GPS,,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,GPS,,,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,GPS,2011-10,13.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,GPS,2006-06,-5.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,GPS,,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,GPS,2015-11,-31.0,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,GPS,,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,GPS,,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,GPS,2007-12,-1.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,HMM (prior),2009-06,33.6,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,HMM (prior),,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,HMM (prior),2015-10,7.4,True,True,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,HMM (prior),2017-06,-13.4,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,HMM (prior),2019-04,-8.0,False,False,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,HMM (prior),2015-01,3.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,HMM (prior),2010-12,11.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,HMM (prior),2011-01,17.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,HMM (prior),2014-11,-37.7,False,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,HMM (prior),,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,HMM (prior),,,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,HMM (prior),2011-03,-2.5,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,HMM (prior),2010-07,-8.9,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (prior),2006-01,20.4,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,HMM (prior),,,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,HMM (prior),,,False,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,HMM (prior),2010-11,51.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,HMM (prior),2011-11,0.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,HMM (prior),,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,HMM (prior),,,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,HMM (prior),2017-03,-17.3,False,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,HMM (prior),,,False,False,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (prior),2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,HMM (prior),2015-05,-19.6,False,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,HMM (prior),,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (prior),2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (prior),2007-08,-3.4,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,HMM (prior),2016-10,-32.7,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,HMM (prior),,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,HMM (prior),2008-05,15.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,HMM (prior),,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (prior),2007-08,-5.1,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,HMM (prior),2012-07,4.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,HMM (prior),2006-02,-1.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,HMM (prior),,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,HMM (prior),2019-03,-71.0,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,HMM (prior),,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,HMM (prior),,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (prior),2007-11,-0.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,HMM (Baum-Welch),2009-05,34.6,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,HMM (Baum-Welch),2014-08,21.4,True,True,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,HMM (Baum-Welch),2017-03,-10.4,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,HMM (Baum-Welch),2019-02,-6.0,False,False,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,HMM (Baum-Welch),2014-07,9.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,HMM (Baum-Welch),2010-12,11.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,HMM (Baum-Welch),2010-12,18.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,HMM (Baum-Welch),2012-08,-10.7,False,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,HMM (Baum-Welch),,,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,HMM (Baum-Welch),2011-02,-1.5,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,HMM (Baum-Welch),2010-10,-12.0,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (Baum-Welch),2005-11,22.5,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,HMM (Baum-Welch),2014-07,-15.2,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,HMM (Baum-Welch),,,False,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,HMM (Baum-Welch),2010-08,54.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,HMM (Baum-Welch),2011-09,2.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,HMM (Baum-Welch),2017-01,-15.4,False,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (Baum-Welch),2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,HMM (Baum-Welch),2015-03,-17.6,False,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (Baum-Welch),2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (Baum-Welch),2007-08,-3.4,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,HMM (Baum-Welch),2016-08,-30.7,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,HMM (Baum-Welch),2008-06,14.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (Baum-Welch),2007-08,-5.1,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,HMM (Baum-Welch),2012-04,7.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,HMM (Baum-Welch),2006-03,-2.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,HMM (Baum-Welch),,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,HMM (Baum-Welch),2016-08,-40.1,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,HMM (Baum-Welch),,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,HMM (Baum-Welch),,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (Baum-Welch),2007-12,-1.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,CUSUM,2009-07,32.6,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,CUSUM,,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,CUSUM,2015-11,6.4,True,True,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,CUSUM,2017-06,-13.4,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,CUSUM,2019-05,-9.1,False,False,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,CUSUM,2015-01,3.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,CUSUM,2011-01,10.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,CUSUM,2011-01,17.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,CUSUM,2014-12,-38.7,False,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,CUSUM,,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,CUSUM,,,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,CUSUM,2011-03,-2.5,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,CUSUM,2010-07,-8.9,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,CUSUM,2006-01,20.4,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,CUSUM,,,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,CUSUM,,,False,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,CUSUM,2010-11,51.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,CUSUM,2011-11,0.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,CUSUM,,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,CUSUM,,,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,CUSUM,2017-03,-17.3,False,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,CUSUM,,,False,False,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,CUSUM,2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,CUSUM,2015-07,-21.7,False,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,CUSUM,,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,CUSUM,2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,CUSUM,2007-06,-1.3,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,CUSUM,2016-10,-32.7,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,CUSUM,,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,CUSUM,2008-04,16.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,CUSUM,,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,CUSUM,2007-08,-5.1,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,CUSUM,2012-07,4.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,CUSUM,2006-02,-1.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,CUSUM,,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,CUSUM,2019-03,-71.0,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,CUSUM,,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,CUSUM,,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,CUSUM,2007-11,-0.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,"HMM (prior, level)",2010-12,15.6,True,True,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,"HMM (prior, level)",,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,"HMM (prior, level)",2013-05,36.4,True,False,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,"HMM (prior, level)",2016-05,-0.5,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,"HMM (prior, level)",2018-02,5.9,True,True,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,"HMM (prior, level)",2013-06,22.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,"HMM (prior, level)",2007-04,55.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,"HMM (prior, level)",2010-04,26.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,"HMM (prior, level)",2007-04,53.4,True,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,"HMM (prior, level)",,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,"HMM (prior, level)",2018-05,-0.5,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,"HMM (prior, level)",2011-01,-0.6,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,"HMM (prior, level)",2005-11,47.0,True,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,"HMM (prior, level)",2005-11,22.5,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,"HMM (prior, level)",2013-05,-1.2,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,"HMM (prior, level)",2010-04,90.5,True,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,"HMM (prior, level)",2010-02,60.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,"HMM (prior, level)",2011-01,10.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,"HMM (prior, level)",,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,"HMM (prior, level)",2017-12,-3.4,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,"HMM (prior, level)",2015-02,7.7,True,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,"HMM (prior, level)",2012-10,3.7,True,True,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,"HMM (prior, level)",2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,"HMM (prior, level)",2013-01,8.3,True,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,"HMM (prior, level)",,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,"HMM (prior, level)",2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,"HMM (prior, level)",2007-06,-1.3,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,"HMM (prior, level)",2016-04,-26.6,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,"HMM (prior, level)",,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,"HMM (prior, level)",2008-01,19.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,"HMM (prior, level)",2014-01,13.7,True,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,"HMM (prior, level)",2007-09,-6.1,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,"HMM (prior, level)",2011-09,14.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,"HMM (prior, level)",2005-12,0.6,True,True,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,"HMM (prior, level)",,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,"HMM (prior, level)",2015-08,-28.1,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,"HMM (prior, level)",,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,"HMM (prior, level)",,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,"HMM (prior, level)",2007-12,-1.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,"HMM (Baum-Welch, level)",2010-12,15.6,True,False,trial,2,walk-forward
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,"HMM (Baum-Welch, level)",,,False,False,reports,2,walk-forward
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,"HMM (Baum-Welch, level)",2013-07,34.4,True,False,reports,2,walk-forward
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,"HMM (Baum-Welch, level)",2016-05,-0.5,False,False,trial,2,walk-forward
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,"HMM (Baum-Welch, level)",2018-03,4.9,True,True,reports,1,walk-forward
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,"HMM (Baum-Welch, level)",2013-06,22.4,True,True,reports,1,walk-forward
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,"HMM (Baum-Welch, level)",2007-04,55.2,True,True,reports,1,walk-forward
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,"HMM (Baum-Welch, level)",2010-04,26.7,True,True,reports,1,walk-forward
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,"HMM (Baum-Welch, level)",2007-04,53.4,True,False,reports,2,walk-forward
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,"HMM (Baum-Welch, level)",,,False,False,reports,2,walk-forward
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,"HMM (Baum-Welch, level)",2018-06,-1.4,False,False,trial,1,walk-forward
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,"HMM (Baum-Welch, level)",2011-01,-0.6,False,False,reports,1,walk-forward
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,"HMM (Baum-Welch, level)",2011-10,-24.0,False,False,reports,2,walk-forward
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,"HMM (Baum-Welch, level)",2005-11,22.5,True,False,reports,0,walk-forward
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,"HMM (Baum-Welch, level)",2013-05,-1.2,False,False,trial,1,walk-forward
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,"HMM (Baum-Welch, level)",2010-05,89.5,True,False,trial,2,walk-forward
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,"HMM (Baum-Welch, level)",2010-02,60.9,True,True,reports,2,walk-forward
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,"HMM (Baum-Welch, level)",2011-01,10.6,True,True,reports,1,walk-forward
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,"HMM (Baum-Welch, level)",,,False,False,reports,2,walk-forward
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,"HMM (Baum-Welch, level)",2017-12,-3.4,False,False,reports,2,walk-forward
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,"HMM (Baum-Welch, level)",2015-02,7.7,True,False,reports,2,walk-forward
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,"HMM (Baum-Welch, level)",2012-10,3.7,True,True,reports,2,walk-forward
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,"HMM (Baum-Welch, level)",2005-01,25.8,True,True,trial,0,walk-forward
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,"HMM (Baum-Welch, level)",2013-01,8.3,True,False,trial,1,walk-forward
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,"HMM (Baum-Welch, level)",,,False,False,reports,2,walk-forward
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,"HMM (Baum-Welch, level)",2005-01,-4.1,False,False,trial,0,walk-forward
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,"HMM (Baum-Welch, level)",2007-10,-5.4,False,False,trial,0,walk-forward
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,"HMM (Baum-Welch, level)",2016-04,-26.6,False,False,trial,1,walk-forward
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,"HMM (Baum-Welch, level)",,,False,False,reports,2,walk-forward
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,"HMM (Baum-Welch, level)",2008-01,19.8,True,True,reports,1,walk-forward
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,"HMM (Baum-Welch, level)",,,False,False,reports,2,walk-forward
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,"HMM (Baum-Welch, level)",2007-09,-6.1,False,False,trial,0,walk-forward
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,"HMM (Baum-Welch, level)",2011-09,14.6,True,True,reports,1,walk-forward
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,"HMM (Baum-Welch, level)",2006-06,-5.3,False,False,reports,2,walk-forward
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,"HMM (Baum-Welch, level)",,,False,False,trial,1,walk-forward
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,"HMM (Baum-Welch, level)",2015-08,-28.1,False,False,trial,2,walk-forward
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,"HMM (Baum-Welch, level)",,,False,False,trial,2,walk-forward
+varenicline__seizure,varenicline,seizure,2015-03-09,"HMM (Baum-Welch, level)",,,False,False,reports,2,walk-forward
+varenicline__suicidality,varenicline,suicidality,2007-11-20,"HMM (Baum-Welch, level)",2007-12,-1.4,False,False,reports,0,walk-forward
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,PRR,2011-10,5.6,True,True,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,PRR,,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,PRR,2013-10,31.4,True,False,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,PRR,2016-06,-1.4,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,PRR,2018-08,-0.1,False,False,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,PRR,2013-06,22.4,True,True,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,PRR,2008-01,46.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,PRR,2010-04,26.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,PRR,2007-04,53.4,True,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,PRR,,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,PRR,2018-08,-3.5,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,PRR,2011-02,-1.5,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,PRR,,,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,PRR,2005-11,22.5,True,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,PRR,2013-05,-1.2,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,PRR,,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,PRR,2010-02,60.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,PRR,2011-01,10.6,True,True,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,PRR,,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,PRR,,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,PRR,2015-02,7.7,True,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,PRR,2012-10,3.7,True,True,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,PRR,2005-01,25.8,True,True,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,PRR,,,False,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,PRR,,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,PRR,2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,PRR,2009-08,-27.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,PRR,2018-04,-50.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,PRR,,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,PRR,2009-11,-2.2,False,False,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,PRR,,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,PRR,,,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,PRR,2011-10,13.6,True,True,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,PRR,2006-12,-11.4,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,PRR,,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,PRR,2015-11,-31.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,PRR,,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,PRR,,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,PRR,2008-01,-2.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,ROR,2011-09,6.6,True,True,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,ROR,,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,ROR,2013-10,31.4,True,False,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,ROR,2016-06,-1.4,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,ROR,2018-08,-0.1,False,False,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,ROR,2013-06,22.4,True,True,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,ROR,2008-01,46.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,ROR,2010-04,26.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,ROR,2007-04,53.4,True,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,ROR,,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,ROR,2018-08,-3.5,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,ROR,2011-02,-1.5,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,ROR,,,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,ROR,2005-11,22.5,True,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,ROR,2013-05,-1.2,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,ROR,,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,ROR,2010-02,60.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,ROR,2011-02,9.7,True,True,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,ROR,,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,ROR,,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,ROR,2015-02,7.7,True,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,ROR,2012-10,3.7,True,True,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,ROR,2005-01,25.8,True,True,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,ROR,,,False,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,ROR,,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,ROR,2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,ROR,2009-08,-27.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,ROR,2018-04,-50.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,ROR,,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,ROR,2009-12,-3.2,False,False,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,ROR,,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,ROR,,,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,ROR,2011-10,13.6,True,False,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,ROR,2007-01,-12.4,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,ROR,,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,ROR,2015-11,-31.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,ROR,,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,ROR,,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,ROR,2008-01,-2.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,BCPNN,2011-08,7.6,True,True,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,BCPNN,,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,BCPNN,2013-11,30.4,True,False,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,BCPNN,2016-07,-2.5,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,BCPNN,2018-09,-1.1,False,False,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,BCPNN,2013-07,21.4,True,True,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,BCPNN,2010-08,15.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,BCPNN,2010-10,20.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,BCPNN,2012-01,-3.7,False,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,BCPNN,,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,BCPNN,2018-08,-3.5,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,BCPNN,2011-02,-1.5,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,BCPNN,,,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,BCPNN,2009-12,-26.5,False,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,BCPNN,2013-06,-2.2,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,BCPNN,,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,BCPNN,2010-03,59.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,BCPNN,2011-03,8.6,True,True,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,BCPNN,,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,BCPNN,,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,BCPNN,,,False,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,BCPNN,2013-01,0.7,True,True,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,BCPNN,2005-01,25.8,True,True,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,BCPNN,,,False,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,BCPNN,,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,BCPNN,2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,BCPNN,2009-08,-27.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,BCPNN,2018-04,-50.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,BCPNN,,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,BCPNN,2009-11,-2.2,False,False,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,BCPNN,,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,BCPNN,,,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,BCPNN,2011-11,12.6,True,True,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,BCPNN,2006-12,-11.4,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,BCPNN,,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,BCPNN,2015-11,-31.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,BCPNN,,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,BCPNN,,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,BCPNN,2008-01,-2.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,GPS,2011-09,6.6,True,True,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,GPS,,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,GPS,2013-11,30.4,True,False,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,GPS,2016-06,-1.4,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,GPS,2018-08,-0.1,False,False,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,GPS,2013-07,21.4,True,True,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,GPS,2008-08,39.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,GPS,2010-10,20.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,GPS,2011-11,-1.7,False,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,GPS,,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,GPS,2018-08,-3.5,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,GPS,2011-02,-1.5,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,GPS,,,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,GPS,2009-12,-26.5,False,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,GPS,2013-05,-1.2,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,GPS,,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,GPS,2010-02,60.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,GPS,2011-03,8.6,True,True,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,GPS,,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,GPS,,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,GPS,,,False,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,GPS,2012-10,3.7,True,True,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,GPS,2005-01,25.8,True,True,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,GPS,,,False,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,GPS,,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,GPS,2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,GPS,2009-09,-28.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,GPS,2018-04,-50.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,GPS,,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,GPS,2009-11,-2.2,False,False,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,GPS,,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,GPS,,,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,GPS,2011-10,13.6,True,True,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,GPS,2006-12,-11.4,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,GPS,,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,GPS,2015-11,-31.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,GPS,,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,GPS,,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,GPS,2008-01,-2.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,HMM (prior),2011-01,14.6,True,True,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,HMM (prior),,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,HMM (prior),2016-05,0.4,True,True,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,HMM (prior),2017-08,-15.5,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,HMM (prior),2019-04,-8.0,False,False,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,HMM (prior),2015-05,-0.6,False,False,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,HMM (prior),2011-05,6.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,HMM (prior),2011-10,8.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,HMM (prior),2017-09,-71.7,False,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,HMM (prior),,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,HMM (prior),,,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,HMM (prior),2016-02,-61.5,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,HMM (prior),2011-10,-24.0,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (prior),2008-09,-11.5,False,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,HMM (prior),,,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,HMM (prior),,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,HMM (prior),2014-04,10.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,HMM (prior),2012-03,-3.4,False,False,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,HMM (prior),,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,HMM (prior),,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,HMM (prior),2018-03,-29.3,False,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,HMM (prior),,,False,False,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (prior),2007-12,-9.1,False,False,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,HMM (prior),2016-04,-30.7,False,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,HMM (prior),,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (prior),2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (prior),2008-08,-15.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,HMM (prior),2017-05,-39.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,HMM (prior),,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,HMM (prior),2009-12,-3.2,False,False,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,HMM (prior),,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (prior),2010-03,-36.1,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,HMM (prior),2012-12,-0.4,False,False,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,HMM (prior),2009-05,-40.3,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,HMM (prior),,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,HMM (prior),2019-03,-71.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,HMM (prior),,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,HMM (prior),,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (prior),2008-06,-7.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,HMM (Baum-Welch),2011-01,14.6,True,True,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,HMM (Baum-Welch),,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,HMM (Baum-Welch),2016-04,1.4,True,True,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,HMM (Baum-Welch),2017-06,-13.4,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,HMM (Baum-Welch),2019-03,-7.1,False,False,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,HMM (Baum-Welch),2014-11,5.4,True,True,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,HMM (Baum-Welch),2011-04,7.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,HMM (Baum-Welch),2011-07,11.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,HMM (Baum-Welch),2014-11,-37.7,False,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,HMM (Baum-Welch),,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,HMM (Baum-Welch),,,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,HMM (Baum-Welch),2012-11,-22.6,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,HMM (Baum-Welch),2011-11,-24.9,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,HMM (Baum-Welch),2008-05,-7.5,False,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,HMM (Baum-Welch),,,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,HMM (Baum-Welch),,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,HMM (Baum-Welch),2012-01,37.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,HMM (Baum-Welch),2012-01,-1.4,False,False,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,HMM (Baum-Welch),,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,HMM (Baum-Welch),,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,HMM (Baum-Welch),2017-04,-18.3,False,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,HMM (Baum-Welch),,,False,False,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,HMM (Baum-Welch),2005-05,21.9,True,True,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,HMM (Baum-Welch),2015-12,-26.7,False,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,HMM (Baum-Welch),,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,HMM (Baum-Welch),2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,HMM (Baum-Welch),2008-08,-15.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,HMM (Baum-Welch),2016-10,-32.7,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,HMM (Baum-Welch),,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,HMM (Baum-Welch),2009-11,-2.2,False,False,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,HMM (Baum-Welch),,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,HMM (Baum-Welch),2010-01,-34.1,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,HMM (Baum-Welch),2012-10,1.6,True,True,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,HMM (Baum-Welch),2008-08,-31.4,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,HMM (Baum-Welch),,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,HMM (Baum-Welch),2018-07,-63.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,HMM (Baum-Welch),,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,HMM (Baum-Welch),,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,HMM (Baum-Welch),2008-07,-8.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,CUSUM,2011-01,14.6,True,True,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,CUSUM,,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,CUSUM,2016-05,0.4,True,True,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,CUSUM,2017-08,-15.5,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,CUSUM,2019-05,-9.1,False,False,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,CUSUM,2015-05,-0.6,False,False,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,CUSUM,2011-05,6.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,CUSUM,2011-11,7.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,CUSUM,2017-11,-73.7,False,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,CUSUM,,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,CUSUM,,,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,CUSUM,2016-03,-62.6,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,CUSUM,2011-10,-24.0,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,CUSUM,2008-09,-11.5,False,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,CUSUM,,,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,CUSUM,,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,CUSUM,2014-07,7.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,CUSUM,2012-03,-3.4,False,False,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,CUSUM,,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,CUSUM,,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,CUSUM,2018-03,-29.3,False,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,CUSUM,,,False,False,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,CUSUM,2007-12,-9.1,False,False,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,CUSUM,2016-04,-30.7,False,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,CUSUM,,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,CUSUM,2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,CUSUM,2008-08,-15.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,CUSUM,2017-05,-39.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,CUSUM,,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,CUSUM,2009-12,-3.2,False,False,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,CUSUM,,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,CUSUM,2010-02,-35.1,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,CUSUM,2013-01,-1.4,False,False,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,CUSUM,2009-05,-40.3,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,CUSUM,,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,CUSUM,2019-03,-71.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,CUSUM,,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,CUSUM,,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,CUSUM,2008-05,-6.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,"HMM (prior, level)",2013-12,-20.4,False,False,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,"HMM (prior, level)",,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,"HMM (prior, level)",2013-05,36.4,True,False,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,"HMM (prior, level)",2016-05,-0.5,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,"HMM (prior, level)",2018-03,4.9,True,True,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,"HMM (prior, level)",2013-06,22.4,True,True,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,"HMM (prior, level)",2008-01,46.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,"HMM (prior, level)",2010-04,26.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,"HMM (prior, level)",2007-04,53.4,True,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,"HMM (prior, level)",,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,"HMM (prior, level)",2018-05,-0.5,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,"HMM (prior, level)",2011-02,-1.5,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,"HMM (prior, level)",2011-12,-26.0,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,"HMM (prior, level)",2006-01,20.4,True,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,"HMM (prior, level)",2013-05,-1.2,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,"HMM (prior, level)",,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,"HMM (prior, level)",2010-02,60.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,"HMM (prior, level)",2011-01,10.6,True,True,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,"HMM (prior, level)",,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,"HMM (prior, level)",,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,"HMM (prior, level)",2015-02,7.7,True,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,"HMM (prior, level)",2012-10,3.7,True,True,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,"HMM (prior, level)",2005-01,25.8,True,True,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,"HMM (prior, level)",2013-01,8.3,True,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,"HMM (prior, level)",,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,"HMM (prior, level)",2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,"HMM (prior, level)",2008-08,-15.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,"HMM (prior, level)",2016-04,-26.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,"HMM (prior, level)",,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,"HMM (prior, level)",2008-05,15.8,True,True,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,"HMM (prior, level)",,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,"HMM (prior, level)",2007-09,-6.1,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,"HMM (prior, level)",2011-09,14.6,True,True,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,"HMM (prior, level)",2006-07,-6.3,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,"HMM (prior, level)",,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,"HMM (prior, level)",2015-11,-31.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,"HMM (prior, level)",,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,"HMM (prior, level)",,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,"HMM (prior, level)",2007-12,-1.4,False,False,reports,0,whole window
+aliskiren__renal_or_hyperkalaemia,aliskiren,renal_or_hyperkalaemia,2012-04-20,"HMM (Baum-Welch, level)",2013-12,-20.4,False,False,trial,2,whole window
+asenapine__hypersensitivity,asenapine,hypersensitivity,2011-09-01,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+canagliflozin__acute_renal_failure,canagliflozin,acute_renal_failure,2016-06-14,"HMM (Baum-Welch, level)",2013-10,31.4,True,False,reports,2,whole window
+canagliflozin__amputation,canagliflozin,amputation,2016-05-18,"HMM (Baum-Welch, level)",2016-05,-0.5,False,False,trial,2,whole window
+canagliflozin__fournier_gangrene,canagliflozin,fournier_gangrene,2018-08-29,"HMM (Baum-Welch, level)",2018-04,3.9,True,True,reports,1,whole window
+canagliflozin__ketoacidosis,canagliflozin,ketoacidosis,2015-05-15,"HMM (Baum-Welch, level)",2013-06,22.4,True,True,reports,1,whole window
+dabigatran__haemorrhage,dabigatran,haemorrhage,2011-12-07,"HMM (Baum-Welch, level)",2007-04,55.2,True,True,reports,1,whole window
+dalfampridine__seizure,dalfampridine,seizure,2012-07-23,"HMM (Baum-Welch, level)",2010-04,26.7,True,True,reports,1,whole window
+dasatinib__pulmonary_hypertension,dasatinib,pulmonary_hypertension,2011-10-11,"HMM (Baum-Welch, level)",2007-04,53.4,True,False,reports,2,whole window
+dimethyl_fumarate__pml,dimethyl fumarate,pml,2014-11-25,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+dolutegravir__neural_tube_defect,dolutegravir,neural_tube_defect,2018-05-18,"HMM (Baum-Welch, level)",2018-06,-1.4,False,False,trial,1,whole window
+dronedarone__acute_liver_injury,dronedarone,acute_liver_injury,2011-01-14,"HMM (Baum-Welch, level)",2011-02,-1.5,False,False,reports,1,whole window
+exenatide__acute_renal_failure,exenatide,acute_renal_failure,2009-11-02,"HMM (Baum-Welch, level)",2012-01,-27.0,False,False,reports,2,whole window
+exenatide__pancreatitis,exenatide,pancreatitis,2007-10-16,"HMM (Baum-Welch, level)",2005-11,22.5,True,False,reports,0,whole window
+ezogabine__pigmentation,ezogabine,pigmentation,2013-04-26,"HMM (Baum-Welch, level)",2013-05,-1.2,False,False,trial,1,whole window
+febuxostat__cardiac_death,febuxostat,cardiac_death,2017-11-15,"HMM (Baum-Welch, level)",,,False,False,trial,2,whole window
+ferumoxytol__hypersensitivity,ferumoxytol,hypersensitivity,2015-03-30,"HMM (Baum-Welch, level)",2010-02,60.9,True,True,reports,2,whole window
+fingolimod__bradyarrhythmia,fingolimod,bradyarrhythmia,2011-12-20,"HMM (Baum-Welch, level)",2011-01,10.6,True,True,reports,1,whole window
+glecaprevir__acute_liver_injury,glecaprevir,acute_liver_injury,2019-08-28,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+obeticholic_acid__acute_liver_injury,obeticholic acid,acute_liver_injury,2017-09-21,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+ombitasvir__acute_liver_injury,ombitasvir,acute_liver_injury,2015-10-22,"HMM (Baum-Welch, level)",2015-02,7.7,True,False,reports,2,whole window
+peginesatide__hypersensitivity,peginesatide,hypersensitivity,2013-02-23,"HMM (Baum-Welch, level)",2012-10,3.7,True,True,reports,2,whole window
+pergolide__cardiac_valve_disease,pergolide,cardiac_valve_disease,2007-03-29,"HMM (Baum-Welch, level)",2005-01,25.8,True,True,trial,0,whole window
+ponatinib__vascular_occlusion,ponatinib,vascular_occlusion,2013-10-11,"HMM (Baum-Welch, level)",2013-02,7.4,True,False,trial,1,whole window
+regadenoson__acute_mi,regadenoson,acute_mi,2013-11-20,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+rofecoxib__acute_mi,rofecoxib,acute_mi,2004-09-30,"HMM (Baum-Welch, level)",2005-01,-4.1,False,False,trial,0,whole window
+rosiglitazone__acute_mi,rosiglitazone,acute_mi,2007-05-21,"HMM (Baum-Welch, level)",2008-08,-15.4,False,False,trial,0,whole window
+saxagliptin__heart_failure,saxagliptin,heart_failure,2014-02-11,"HMM (Baum-Welch, level)",2016-04,-26.6,False,False,trial,1,whole window
+sitagliptin__arthralgia,sitagliptin,arthralgia,2015-08-28,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+sitagliptin__pancreatitis,sitagliptin,pancreatitis,2009-09-25,"HMM (Baum-Welch, level)",2008-04,16.8,True,True,reports,1,whole window
+sofosbuvir__bradyarrhythmia,sofosbuvir,bradyarrhythmia,2015-03-24,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+tegaserod__ischaemic_cv_event,tegaserod,ischaemic_cv_event,2007-03-30,"HMM (Baum-Welch, level)",2007-09,-6.1,False,False,trial,0,whole window
+telaprevir__severe_cutaneous_reaction,telaprevir,severe_cutaneous_reaction,2012-12-19,"HMM (Baum-Welch, level)",2011-09,14.6,True,True,reports,1,whole window
+telithromycin__acute_liver_injury,telithromycin,acute_liver_injury,2006-01-20,"HMM (Baum-Welch, level)",2006-07,-6.3,False,False,reports,2,whole window
+tofacitinib__venous_thromboembolism,tofacitinib,venous_thromboembolism,2019-02-25,"HMM (Baum-Welch, level)",,,False,False,trial,1,whole window
+tolvaptan__acute_liver_injury,tolvaptan,acute_liver_injury,2013-04-30,"HMM (Baum-Welch, level)",2015-11,-31.0,False,False,trial,2,whole window
+varenicline__ischaemic_cv_event,varenicline,ischaemic_cv_event,2011-06-16,"HMM (Baum-Welch, level)",,,False,False,trial,2,whole window
+varenicline__seizure,varenicline,seizure,2015-03-09,"HMM (Baum-Welch, level)",,,False,False,reports,2,whole window
+varenicline__suicidality,varenicline,suicidality,2007-11-20,"HMM (Baum-Welch, level)",2007-12,-1.4,False,False,reports,0,whole window

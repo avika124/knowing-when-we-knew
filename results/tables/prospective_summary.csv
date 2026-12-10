@@ -1,0 +1,19 @@
+method,cases,alarm_before_action,standing_at_action,far_held_out_negatives,sensitivity_held_out_positives,settings
+PRR,39,14,11,0.1121,0.407,walk-forward
+ROR,39,14,10,0.1121,0.407,walk-forward
+BCPNN,39,12,10,0.1121,0.4186,walk-forward
+GPS,39,13,10,0.1207,0.4419,walk-forward
+HMM (prior),39,11,10,0.0776,0.3721,walk-forward
+HMM (Baum-Welch),39,11,10,0.1121,0.3837,walk-forward
+CUSUM,39,11,10,0.0776,0.3488,walk-forward
+"HMM (prior, level)",39,20,12,0.2069,0.4419,walk-forward
+"HMM (Baum-Welch, level)",39,17,10,0.1724,0.3953,walk-forward
+PRR,39,13,9,0.0603,0.3488,whole window
+ROR,39,13,8,0.0603,0.3372,whole window
+BCPNN,39,10,9,0.0517,0.3256,whole window
+GPS,39,10,9,0.0517,0.3372,whole window
+HMM (prior),39,5,5,0.0517,0.3023,whole window
+HMM (Baum-Welch),39,8,8,0.0517,0.2907,whole window
+CUSUM,39,5,5,0.0517,0.3023,whole window
+"HMM (prior, level)",39,15,10,0.0862,0.2442,whole window
+"HMM (Baum-Welch, level)",39,15,10,0.069,0.2209,whole window

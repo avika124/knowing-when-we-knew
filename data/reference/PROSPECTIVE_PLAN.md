@@ -39,3 +39,11 @@ For both versions, on the 39 evaluable cases:
   deliver 10%, and a method that alarms more often will also alarm sooner.
 
 Whatever the outcome, it is reported.
+
+## Added after the first run
+
+The first run showed that the false-alarm rates had drifted apart under
+walk-forward thresholds. I then changed the script to save each held-out
+control pair's outcome and to compare false alarms pair by pair with an exact
+McNemar test. That test was not planned. The second run reproduced every
+number of the first.
