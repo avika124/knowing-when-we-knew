@@ -66,3 +66,13 @@ baseline would be. It may therefore find changes well and miss drugs that
 were elevated before the data begins, which describes many of the real cases.
 
 Whatever the outcome, it is reported.
+
+## Added after the first run
+
+The first run showed that the alarm threshold had come out at log-odds of 17
+and that the model, left at a belief of one half, alarmed on most negative
+controls. To explain that, I added a check that was not planned: for each
+negative control, its peak score against how far its observed-to-expected
+ratio moved between the first and second half of the window. Nothing in the
+model, the alarm rule or the planned comparisons was changed after the first
+run, and no variant of the model was tried.

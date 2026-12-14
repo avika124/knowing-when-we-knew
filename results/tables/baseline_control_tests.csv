@@ -1,0 +1,5 @@
+group,method,against,pairs,alarmed,rival_alarmed,only_method,only_rival,mcnemar_p
+held-out negative controls,HMM (pair baseline),BCPNN,116,7,6,4,3,1.0
+held-out negative controls,HMM (pair baseline),"HMM (Baum-Welch, level)",116,7,8,4,5,1.0
+held-out positive controls,HMM (pair baseline),BCPNN,86,8,28,3,23,0.0001
+held-out positive controls,HMM (pair baseline),"HMM (Baum-Welch, level)",86,8,21,3,16,0.0044
