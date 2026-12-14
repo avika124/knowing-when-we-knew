@@ -33,6 +33,21 @@ What this shows:
 
 Two patterns from the first 19 cases did not hold up in the second 20. The paper reports both.
 
+**A baseline for each pair.** The paper's stated next step was to let the model learn each pair's own normal reporting rate, so the level threshold would no longer be needed. I built it ([`src/kwwk/baseline.py`](src/kwwk/baseline.py)) and tested it with the plan fixed before the run ([`data/reference/BASELINE_PLAN.md`](data/reference/BASELINE_PLAN.md)). It is not a better alarm.
+
+| At 10% false alarms | Pair baseline HMM | HMM, level | BCPNN |
+|---|---|---|---|
+| Alarm standing when the FDA acted, of 39 | 3 | 11 | 10 |
+| Held out positive controls found, of 86 | 8 | 21 | 28 |
+| Held out negative controls that alarm, of 116 | 7 | 8 | 6 |
+| Planted rise of +1 found | 16% | 11% | 9% |
+| Planted rise of +4 found | 40% | 68% | 44% |
+| Planted rise of +9 found | 63% | 92% | 80% |
+
+It fits the tuning pool better than the plain HMM and finds more of the small planted signals than BCPNN (a gap of 7 points, 95% interval 1 to 13). Everywhere else it is worse: 3 standing alarms against 11 (exact McNemar p = 0.04), and where it and BCPNN both alarm it is first in 5 cases and later in 9.
+
+The reason is the one in point 3. A constant baseline makes "safe" too narrow in a new way: the reporting ratio of a harmless pair drifts over 16 years, and the model reads the drift as a switch to risky. Left at a belief of one half it alarms on 88% of the held out negative controls, and matching 10% false alarms needs log odds of 17. A check added after the first run supports this. The 20 negative controls with the highest scores had ratios that moved by a median factor of 2.6 between the two halves of the window, against 1.4 for the rest. The learned settings are also unstable. The risky rate came out at 2.6 times the baseline on one half of the reference set and 1.3 on the other, where the plain HMM learns 3.4 and 3.9.
+
 ## How it works
 
 1. **Data.** Quarterly and monthly report counts from the openFDA drug adverse event API, 2004 onward.
@@ -53,6 +68,7 @@ python scripts/run_injection.py      # signals planted in real controls
 python scripts/run_crossfit.py       # cross fitted error rates
 python scripts/run_sensitivity.py    # robustness checks
 python scripts/run_prospective.py    # settings refit every month, about 30 minutes
+python scripts/run_baseline.py       # a baseline for each pair, about 10 minutes
 python report/make_figures.py        # figures for the paper
 ```
 
