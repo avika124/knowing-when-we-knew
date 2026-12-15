@@ -1,0 +1,7 @@
+rival,cases,hmm_standing,rival_standing,mcnemar_p,both_alarm,hmm_earlier,tied,hmm_later,median_gap_months,sign_test_p,negatives,hmm_false_alarms,rival_false_alarms,false_alarm_mcnemar_p,settings
+BCPNN,39,10,10,1.0,24,17,6,1,1.5,0.0001,116,20,13,0.0923,walk-forward
+PRR,39,10,11,1.0,25,9,14,2,0.0,0.0654,116,20,13,0.0654,walk-forward
+GPS,39,10,10,1.0,24,14,9,1,0.95,0.001,116,20,14,0.1796,walk-forward
+BCPNN,39,10,9,1.0,24,19,4,1,2.0,0.0,116,8,6,0.5,whole window
+PRR,39,10,9,1.0,25,10,14,1,0.0,0.0117,116,8,7,1.0,whole window
+GPS,39,10,9,1.0,24,16,7,1,1.0,0.0003,116,8,6,0.5,whole window

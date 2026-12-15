@@ -1,0 +1,607 @@
+pair_id,label,method,alarmed
+acarbose__acute_mi,0,BCPNN,False
+acarbose__acute_renal_failure,0,BCPNN,True
+acarbose__upper_gi_bleed,0,BCPNN,False
+acetazolamide__acute_mi,0,BCPNN,False
+adenosine__acute_liver_injury,0,BCPNN,False
+adenosine__acute_renal_failure,0,BCPNN,False
+adenosine__upper_gi_bleed,0,BCPNN,False
+almotriptan__acute_liver_injury,0,BCPNN,False
+almotriptan__acute_renal_failure,0,BCPNN,False
+benzonatate__acute_liver_injury,0,BCPNN,False
+benzonatate__acute_mi,0,BCPNN,False
+benzonatate__acute_renal_failure,0,BCPNN,True
+benzonatate__upper_gi_bleed,0,BCPNN,False
+bromfenac__acute_mi,0,BCPNN,False
+bromfenac__acute_renal_failure,0,BCPNN,False
+bromfenac__upper_gi_bleed,0,BCPNN,False
+chlorazepate__acute_mi,0,BCPNN,False
+chlorazepate__acute_renal_failure,0,BCPNN,False
+chlorazepate__upper_gi_bleed,0,BCPNN,False
+clozapine__acute_renal_failure,0,BCPNN,False
+darifenacin__acute_mi,0,BCPNN,False
+darifenacin__acute_renal_failure,0,BCPNN,False
+darifenacin__upper_gi_bleed,0,BCPNN,False
+dicyclomine__acute_liver_injury,0,BCPNN,False
+dicyclomine__acute_mi,0,BCPNN,False
+dicyclomine__acute_renal_failure,0,BCPNN,True
+dicyclomine__upper_gi_bleed,0,BCPNN,False
+didanosine__acute_mi,0,BCPNN,False
+droperidol__acute_liver_injury,0,BCPNN,False
+droperidol__acute_mi,0,BCPNN,False
+droperidol__upper_gi_bleed,0,BCPNN,False
+eletriptan__acute_renal_failure,0,BCPNN,False
+ergotamine__acute_liver_injury,0,BCPNN,False
+ergotamine__acute_renal_failure,0,BCPNN,False
+ergotamine__upper_gi_bleed,0,BCPNN,False
+flavoxate__acute_liver_injury,0,BCPNN,False
+flavoxate__acute_mi,0,BCPNN,False
+flavoxate__acute_renal_failure,0,BCPNN,False
+flutamide__acute_mi,0,BCPNN,False
+flutamide__acute_renal_failure,0,BCPNN,False
+fluticasone__acute_liver_injury,0,BCPNN,False
+fluticasone__acute_mi,0,BCPNN,False
+fluticasone__upper_gi_bleed,0,BCPNN,False
+frovatriptan__acute_renal_failure,0,BCPNN,False
+gatifloxacin__acute_liver_injury,0,BCPNN,False
+gatifloxacin__acute_mi,0,BCPNN,False
+gatifloxacin__acute_renal_failure,0,BCPNN,False
+hyoscyamine__acute_liver_injury,0,BCPNN,False
+hyoscyamine__acute_mi,0,BCPNN,False
+hyoscyamine__acute_renal_failure,0,BCPNN,False
+hyoscyamine__upper_gi_bleed,0,BCPNN,False
+lamivudine__upper_gi_bleed,0,BCPNN,False
+lipase__acute_liver_injury,0,BCPNN,False
+lipase__acute_mi,0,BCPNN,False
+lipase__acute_renal_failure,0,BCPNN,False
+lipase__upper_gi_bleed,0,BCPNN,False
+loratadine__acute_mi,0,BCPNN,False
+loratadine__acute_renal_failure,0,BCPNN,False
+loratadine__upper_gi_bleed,0,BCPNN,False
+methocarbamol__acute_mi,0,BCPNN,False
+methocarbamol__acute_renal_failure,0,BCPNN,False
+methocarbamol__upper_gi_bleed,0,BCPNN,False
+miconazole__acute_liver_injury,0,BCPNN,False
+miconazole__acute_mi,0,BCPNN,False
+miconazole__acute_renal_failure,0,BCPNN,False
+miconazole__upper_gi_bleed,0,BCPNN,False
+neostigmine__acute_liver_injury,0,BCPNN,True
+neostigmine__acute_renal_failure,0,BCPNN,False
+neostigmine__upper_gi_bleed,0,BCPNN,False
+nortriptyline__acute_renal_failure,0,BCPNN,False
+oxybutynin__acute_liver_injury,0,BCPNN,False
+oxybutynin__acute_mi,0,BCPNN,False
+oxybutynin__upper_gi_bleed,0,BCPNN,False
+paromomycin__acute_liver_injury,0,BCPNN,False
+paromomycin__acute_mi,0,BCPNN,False
+paromomycin__acute_renal_failure,0,BCPNN,False
+paromomycin__upper_gi_bleed,0,BCPNN,False
+phentolamine__acute_liver_injury,0,BCPNN,False
+phentolamine__acute_renal_failure,0,BCPNN,False
+phentolamine__upper_gi_bleed,0,BCPNN,False
+primidone__acute_liver_injury,0,BCPNN,False
+primidone__acute_mi,0,BCPNN,False
+primidone__acute_renal_failure,0,BCPNN,False
+propantheline__acute_liver_injury,0,BCPNN,False
+propantheline__acute_mi,0,BCPNN,False
+propantheline__upper_gi_bleed,0,BCPNN,False
+rizatriptan__acute_renal_failure,0,BCPNN,False
+rosiglitazone__upper_gi_bleed,0,BCPNN,False
+salmeterol__acute_liver_injury,0,BCPNN,False
+salmeterol__acute_mi,0,BCPNN,False
+salmeterol__upper_gi_bleed,0,BCPNN,False
+simethicone__acute_mi,0,BCPNN,False
+simethicone__acute_renal_failure,0,BCPNN,True
+simethicone__upper_gi_bleed,0,BCPNN,False
+sucralfate__acute_liver_injury,0,BCPNN,False
+sucralfate__acute_mi,0,BCPNN,False
+sucralfate__upper_gi_bleed,0,BCPNN,True
+terbinafine__acute_mi,0,BCPNN,False
+terbinafine__upper_gi_bleed,0,BCPNN,False
+tetrahydrocannabinol__acute_liver_injury,0,BCPNN,False
+tetrahydrocannabinol__acute_mi,0,BCPNN,False
+tetrahydrocannabinol__acute_renal_failure,0,BCPNN,False
+tetrahydrocannabinol__upper_gi_bleed,0,BCPNN,False
+thiothixene__acute_mi,0,BCPNN,False
+thiothixene__acute_renal_failure,0,BCPNN,False
+thiothixene__upper_gi_bleed,0,BCPNN,False
+tinidazole__acute_liver_injury,0,BCPNN,False
+tinidazole__acute_mi,0,BCPNN,False
+tinidazole__acute_renal_failure,0,BCPNN,False
+tinidazole__upper_gi_bleed,0,BCPNN,False
+tipranavir__acute_mi,0,BCPNN,False
+urea__acute_mi,0,BCPNN,False
+urea__acute_renal_failure,0,BCPNN,False
+urea__upper_gi_bleed,0,BCPNN,False
+zafirlukast__acute_mi,0,BCPNN,False
+zafirlukast__acute_renal_failure,0,BCPNN,False
+acetazolamide__acute_liver_injury,1,BCPNN,False
+acyclovir__acute_renal_failure,1,BCPNN,True
+allopurinol__acute_liver_injury,1,BCPNN,False
+allopurinol__acute_renal_failure,1,BCPNN,True
+almotriptan__acute_mi,1,BCPNN,False
+bosentan__acute_liver_injury,1,BCPNN,True
+candesartan__acute_renal_failure,1,BCPNN,True
+captopril__acute_liver_injury,1,BCPNN,False
+captopril__acute_renal_failure,1,BCPNN,True
+caspofungin__acute_liver_injury,1,BCPNN,True
+celecoxib__acute_liver_injury,1,BCPNN,False
+ciprofloxacin__acute_liver_injury,1,BCPNN,False
+clozapine__acute_liver_injury,1,BCPNN,False
+desipramine__acute_mi,1,BCPNN,False
+didanosine__acute_liver_injury,1,BCPNN,True
+diflunisal__acute_mi,1,BCPNN,False
+diflunisal__acute_renal_failure,1,BCPNN,False
+diflunisal__upper_gi_bleed,1,BCPNN,False
+diltiazem__acute_liver_injury,1,BCPNN,False
+eletriptan__acute_mi,1,BCPNN,False
+enalaprilat__acute_liver_injury,1,BCPNN,False
+enalaprilat__acute_mi,1,BCPNN,False
+enalaprilat__acute_renal_failure,1,BCPNN,False
+escitalopram__upper_gi_bleed,1,BCPNN,False
+estradiol__acute_mi,1,BCPNN,False
+estropipate__acute_mi,1,BCPNN,False
+etodolac__acute_liver_injury,1,BCPNN,False
+etodolac__acute_mi,1,BCPNN,False
+etodolac__acute_renal_failure,1,BCPNN,False
+etodolac__upper_gi_bleed,1,BCPNN,True
+factor_viia__acute_mi,1,BCPNN,False
+felbamate__acute_liver_injury,1,BCPNN,False
+fluconazole__acute_liver_injury,1,BCPNN,True
+flurbiprofen__acute_mi,1,BCPNN,False
+flurbiprofen__upper_gi_bleed,1,BCPNN,False
+flutamide__acute_liver_injury,1,BCPNN,True
+frovatriptan__acute_mi,1,BCPNN,False
+ibuprofen__acute_liver_injury,1,BCPNN,True
+ibuprofen__acute_renal_failure,1,BCPNN,False
+ibuprofen__upper_gi_bleed,1,BCPNN,True
+interferon_beta_1a__acute_liver_injury,1,BCPNN,False
+isoniazid__acute_liver_injury,1,BCPNN,True
+ketoprofen__acute_mi,1,BCPNN,False
+ketoprofen__acute_renal_failure,1,BCPNN,True
+ketoprofen__upper_gi_bleed,1,BCPNN,True
+ketorolac__acute_liver_injury,1,BCPNN,False
+ketorolac__acute_mi,1,BCPNN,False
+ketorolac__acute_renal_failure,1,BCPNN,True
+ketorolac__upper_gi_bleed,1,BCPNN,False
+lamivudine__acute_liver_injury,1,BCPNN,True
+levofloxacin__acute_liver_injury,1,BCPNN,True
+lisinopril__acute_liver_injury,1,BCPNN,False
+lisinopril__acute_renal_failure,1,BCPNN,True
+mefenamate__acute_renal_failure,1,BCPNN,True
+mefenamate__upper_gi_bleed,1,BCPNN,False
+meloxicam__acute_renal_failure,1,BCPNN,False
+meloxicam__upper_gi_bleed,1,BCPNN,False
+methotrexate__acute_liver_injury,1,BCPNN,False
+methyldopa__acute_liver_injury,1,BCPNN,False
+nabumetone__acute_mi,1,BCPNN,False
+nabumetone__upper_gi_bleed,1,BCPNN,False
+naproxen__acute_liver_injury,1,BCPNN,False
+naproxen__acute_renal_failure,1,BCPNN,False
+naproxen__upper_gi_bleed,1,BCPNN,True
+nifedipine__acute_liver_injury,1,BCPNN,False
+nifedipine__acute_mi,1,BCPNN,False
+norfloxacin__acute_liver_injury,1,BCPNN,True
+nortriptyline__acute_liver_injury,1,BCPNN,False
+nortriptyline__acute_mi,1,BCPNN,False
+rifampin__acute_liver_injury,1,BCPNN,True
+rizatriptan__acute_mi,1,BCPNN,False
+sertraline__upper_gi_bleed,1,BCPNN,False
+sulindac__acute_liver_injury,1,BCPNN,False
+sulindac__acute_mi,1,BCPNN,False
+sulindac__upper_gi_bleed,1,BCPNN,False
+sumatriptan__acute_mi,1,BCPNN,False
+telmisartan__acute_renal_failure,1,BCPNN,True
+terbinafine__acute_liver_injury,1,BCPNN,True
+thioguanine__acute_liver_injury,1,BCPNN,True
+tipranavir__acute_liver_injury,1,BCPNN,True
+tolmetin__acute_liver_injury,1,BCPNN,False
+tolmetin__acute_mi,1,BCPNN,False
+tolmetin__upper_gi_bleed,1,BCPNN,False
+valdecoxib__upper_gi_bleed,1,BCPNN,False
+zafirlukast__acute_liver_injury,1,BCPNN,False
+zalcitabine__acute_liver_injury,1,BCPNN,True
+acarbose__acute_mi,0,"HMM (Baum-Welch, level)",False
+acarbose__acute_renal_failure,0,"HMM (Baum-Welch, level)",True
+acarbose__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+acetazolamide__acute_mi,0,"HMM (Baum-Welch, level)",False
+adenosine__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+adenosine__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+adenosine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+almotriptan__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+almotriptan__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+benzonatate__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+benzonatate__acute_mi,0,"HMM (Baum-Welch, level)",False
+benzonatate__acute_renal_failure,0,"HMM (Baum-Welch, level)",True
+benzonatate__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+bromfenac__acute_mi,0,"HMM (Baum-Welch, level)",False
+bromfenac__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+bromfenac__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+chlorazepate__acute_mi,0,"HMM (Baum-Welch, level)",False
+chlorazepate__acute_renal_failure,0,"HMM (Baum-Welch, level)",True
+chlorazepate__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+clozapine__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+darifenacin__acute_mi,0,"HMM (Baum-Welch, level)",False
+darifenacin__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+darifenacin__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+dicyclomine__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+dicyclomine__acute_mi,0,"HMM (Baum-Welch, level)",False
+dicyclomine__acute_renal_failure,0,"HMM (Baum-Welch, level)",True
+dicyclomine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+didanosine__acute_mi,0,"HMM (Baum-Welch, level)",False
+droperidol__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+droperidol__acute_mi,0,"HMM (Baum-Welch, level)",False
+droperidol__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+eletriptan__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+ergotamine__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+ergotamine__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+ergotamine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+flavoxate__acute_liver_injury,0,"HMM (Baum-Welch, level)",True
+flavoxate__acute_mi,0,"HMM (Baum-Welch, level)",False
+flavoxate__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+flutamide__acute_mi,0,"HMM (Baum-Welch, level)",False
+flutamide__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+fluticasone__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+fluticasone__acute_mi,0,"HMM (Baum-Welch, level)",False
+fluticasone__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+frovatriptan__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+gatifloxacin__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+gatifloxacin__acute_mi,0,"HMM (Baum-Welch, level)",False
+gatifloxacin__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+hyoscyamine__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+hyoscyamine__acute_mi,0,"HMM (Baum-Welch, level)",False
+hyoscyamine__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+hyoscyamine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+lamivudine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+lipase__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+lipase__acute_mi,0,"HMM (Baum-Welch, level)",False
+lipase__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+lipase__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+loratadine__acute_mi,0,"HMM (Baum-Welch, level)",False
+loratadine__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+loratadine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+methocarbamol__acute_mi,0,"HMM (Baum-Welch, level)",False
+methocarbamol__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+methocarbamol__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+miconazole__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+miconazole__acute_mi,0,"HMM (Baum-Welch, level)",False
+miconazole__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+miconazole__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+neostigmine__acute_liver_injury,0,"HMM (Baum-Welch, level)",True
+neostigmine__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+neostigmine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+nortriptyline__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+oxybutynin__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+oxybutynin__acute_mi,0,"HMM (Baum-Welch, level)",False
+oxybutynin__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+paromomycin__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+paromomycin__acute_mi,0,"HMM (Baum-Welch, level)",False
+paromomycin__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+paromomycin__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+phentolamine__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+phentolamine__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+phentolamine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+primidone__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+primidone__acute_mi,0,"HMM (Baum-Welch, level)",False
+primidone__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+propantheline__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+propantheline__acute_mi,0,"HMM (Baum-Welch, level)",False
+propantheline__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+rizatriptan__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+rosiglitazone__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+salmeterol__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+salmeterol__acute_mi,0,"HMM (Baum-Welch, level)",False
+salmeterol__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+simethicone__acute_mi,0,"HMM (Baum-Welch, level)",False
+simethicone__acute_renal_failure,0,"HMM (Baum-Welch, level)",True
+simethicone__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+sucralfate__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+sucralfate__acute_mi,0,"HMM (Baum-Welch, level)",False
+sucralfate__upper_gi_bleed,0,"HMM (Baum-Welch, level)",True
+terbinafine__acute_mi,0,"HMM (Baum-Welch, level)",False
+terbinafine__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+tetrahydrocannabinol__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+tetrahydrocannabinol__acute_mi,0,"HMM (Baum-Welch, level)",False
+tetrahydrocannabinol__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+tetrahydrocannabinol__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+thiothixene__acute_mi,0,"HMM (Baum-Welch, level)",False
+thiothixene__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+thiothixene__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+tinidazole__acute_liver_injury,0,"HMM (Baum-Welch, level)",False
+tinidazole__acute_mi,0,"HMM (Baum-Welch, level)",False
+tinidazole__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+tinidazole__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+tipranavir__acute_mi,0,"HMM (Baum-Welch, level)",False
+urea__acute_mi,0,"HMM (Baum-Welch, level)",False
+urea__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+urea__upper_gi_bleed,0,"HMM (Baum-Welch, level)",False
+zafirlukast__acute_mi,0,"HMM (Baum-Welch, level)",False
+zafirlukast__acute_renal_failure,0,"HMM (Baum-Welch, level)",False
+acetazolamide__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+acyclovir__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+allopurinol__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+allopurinol__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+almotriptan__acute_mi,1,"HMM (Baum-Welch, level)",False
+bosentan__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+candesartan__acute_renal_failure,1,"HMM (Baum-Welch, level)",True
+captopril__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+captopril__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+caspofungin__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+celecoxib__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+ciprofloxacin__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+clozapine__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+desipramine__acute_mi,1,"HMM (Baum-Welch, level)",False
+didanosine__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+diflunisal__acute_mi,1,"HMM (Baum-Welch, level)",False
+diflunisal__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+diflunisal__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+diltiazem__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+eletriptan__acute_mi,1,"HMM (Baum-Welch, level)",False
+enalaprilat__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+enalaprilat__acute_mi,1,"HMM (Baum-Welch, level)",False
+enalaprilat__acute_renal_failure,1,"HMM (Baum-Welch, level)",True
+escitalopram__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+estradiol__acute_mi,1,"HMM (Baum-Welch, level)",False
+estropipate__acute_mi,1,"HMM (Baum-Welch, level)",False
+etodolac__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+etodolac__acute_mi,1,"HMM (Baum-Welch, level)",False
+etodolac__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+etodolac__upper_gi_bleed,1,"HMM (Baum-Welch, level)",True
+factor_viia__acute_mi,1,"HMM (Baum-Welch, level)",False
+felbamate__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+fluconazole__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+flurbiprofen__acute_mi,1,"HMM (Baum-Welch, level)",False
+flurbiprofen__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+flutamide__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+frovatriptan__acute_mi,1,"HMM (Baum-Welch, level)",False
+ibuprofen__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+ibuprofen__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+ibuprofen__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+interferon_beta_1a__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+isoniazid__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+ketoprofen__acute_mi,1,"HMM (Baum-Welch, level)",False
+ketoprofen__acute_renal_failure,1,"HMM (Baum-Welch, level)",True
+ketoprofen__upper_gi_bleed,1,"HMM (Baum-Welch, level)",True
+ketorolac__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+ketorolac__acute_mi,1,"HMM (Baum-Welch, level)",False
+ketorolac__acute_renal_failure,1,"HMM (Baum-Welch, level)",True
+ketorolac__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+lamivudine__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+levofloxacin__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+lisinopril__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+lisinopril__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+mefenamate__acute_renal_failure,1,"HMM (Baum-Welch, level)",True
+mefenamate__upper_gi_bleed,1,"HMM (Baum-Welch, level)",True
+meloxicam__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+meloxicam__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+methotrexate__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+methyldopa__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+nabumetone__acute_mi,1,"HMM (Baum-Welch, level)",False
+nabumetone__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+naproxen__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+naproxen__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+naproxen__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+nifedipine__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+nifedipine__acute_mi,1,"HMM (Baum-Welch, level)",False
+norfloxacin__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+nortriptyline__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+nortriptyline__acute_mi,1,"HMM (Baum-Welch, level)",False
+rifampin__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+rizatriptan__acute_mi,1,"HMM (Baum-Welch, level)",False
+sertraline__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+sulindac__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+sulindac__acute_mi,1,"HMM (Baum-Welch, level)",False
+sulindac__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+sumatriptan__acute_mi,1,"HMM (Baum-Welch, level)",False
+telmisartan__acute_renal_failure,1,"HMM (Baum-Welch, level)",False
+terbinafine__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+thioguanine__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+tipranavir__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+tolmetin__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+tolmetin__acute_mi,1,"HMM (Baum-Welch, level)",False
+tolmetin__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+valdecoxib__upper_gi_bleed,1,"HMM (Baum-Welch, level)",False
+zafirlukast__acute_liver_injury,1,"HMM (Baum-Welch, level)",False
+zalcitabine__acute_liver_injury,1,"HMM (Baum-Welch, level)",True
+acarbose__acute_mi,0,HMM (pair baseline),False
+acarbose__acute_renal_failure,0,HMM (pair baseline),False
+acarbose__upper_gi_bleed,0,HMM (pair baseline),False
+acetazolamide__acute_mi,0,HMM (pair baseline),False
+adenosine__acute_liver_injury,0,HMM (pair baseline),False
+adenosine__acute_renal_failure,0,HMM (pair baseline),False
+adenosine__upper_gi_bleed,0,HMM (pair baseline),False
+almotriptan__acute_liver_injury,0,HMM (pair baseline),False
+almotriptan__acute_renal_failure,0,HMM (pair baseline),False
+benzonatate__acute_liver_injury,0,HMM (pair baseline),False
+benzonatate__acute_mi,0,HMM (pair baseline),False
+benzonatate__acute_renal_failure,0,HMM (pair baseline),True
+benzonatate__upper_gi_bleed,0,HMM (pair baseline),False
+bromfenac__acute_mi,0,HMM (pair baseline),False
+bromfenac__acute_renal_failure,0,HMM (pair baseline),False
+bromfenac__upper_gi_bleed,0,HMM (pair baseline),False
+chlorazepate__acute_mi,0,HMM (pair baseline),False
+chlorazepate__acute_renal_failure,0,HMM (pair baseline),False
+chlorazepate__upper_gi_bleed,0,HMM (pair baseline),False
+clozapine__acute_renal_failure,0,HMM (pair baseline),False
+darifenacin__acute_mi,0,HMM (pair baseline),False
+darifenacin__acute_renal_failure,0,HMM (pair baseline),False
+darifenacin__upper_gi_bleed,0,HMM (pair baseline),False
+dicyclomine__acute_liver_injury,0,HMM (pair baseline),False
+dicyclomine__acute_mi,0,HMM (pair baseline),False
+dicyclomine__acute_renal_failure,0,HMM (pair baseline),True
+dicyclomine__upper_gi_bleed,0,HMM (pair baseline),False
+didanosine__acute_mi,0,HMM (pair baseline),True
+droperidol__acute_liver_injury,0,HMM (pair baseline),False
+droperidol__acute_mi,0,HMM (pair baseline),False
+droperidol__upper_gi_bleed,0,HMM (pair baseline),False
+eletriptan__acute_renal_failure,0,HMM (pair baseline),False
+ergotamine__acute_liver_injury,0,HMM (pair baseline),False
+ergotamine__acute_renal_failure,0,HMM (pair baseline),False
+ergotamine__upper_gi_bleed,0,HMM (pair baseline),False
+flavoxate__acute_liver_injury,0,HMM (pair baseline),False
+flavoxate__acute_mi,0,HMM (pair baseline),False
+flavoxate__acute_renal_failure,0,HMM (pair baseline),False
+flutamide__acute_mi,0,HMM (pair baseline),False
+flutamide__acute_renal_failure,0,HMM (pair baseline),False
+fluticasone__acute_liver_injury,0,HMM (pair baseline),False
+fluticasone__acute_mi,0,HMM (pair baseline),False
+fluticasone__upper_gi_bleed,0,HMM (pair baseline),False
+frovatriptan__acute_renal_failure,0,HMM (pair baseline),False
+gatifloxacin__acute_liver_injury,0,HMM (pair baseline),False
+gatifloxacin__acute_mi,0,HMM (pair baseline),False
+gatifloxacin__acute_renal_failure,0,HMM (pair baseline),False
+hyoscyamine__acute_liver_injury,0,HMM (pair baseline),False
+hyoscyamine__acute_mi,0,HMM (pair baseline),False
+hyoscyamine__acute_renal_failure,0,HMM (pair baseline),True
+hyoscyamine__upper_gi_bleed,0,HMM (pair baseline),False
+lamivudine__upper_gi_bleed,0,HMM (pair baseline),False
+lipase__acute_liver_injury,0,HMM (pair baseline),False
+lipase__acute_mi,0,HMM (pair baseline),False
+lipase__acute_renal_failure,0,HMM (pair baseline),False
+lipase__upper_gi_bleed,0,HMM (pair baseline),False
+loratadine__acute_mi,0,HMM (pair baseline),False
+loratadine__acute_renal_failure,0,HMM (pair baseline),True
+loratadine__upper_gi_bleed,0,HMM (pair baseline),False
+methocarbamol__acute_mi,0,HMM (pair baseline),False
+methocarbamol__acute_renal_failure,0,HMM (pair baseline),True
+methocarbamol__upper_gi_bleed,0,HMM (pair baseline),False
+miconazole__acute_liver_injury,0,HMM (pair baseline),False
+miconazole__acute_mi,0,HMM (pair baseline),False
+miconazole__acute_renal_failure,0,HMM (pair baseline),False
+miconazole__upper_gi_bleed,0,HMM (pair baseline),False
+neostigmine__acute_liver_injury,0,HMM (pair baseline),False
+neostigmine__acute_renal_failure,0,HMM (pair baseline),False
+neostigmine__upper_gi_bleed,0,HMM (pair baseline),False
+nortriptyline__acute_renal_failure,0,HMM (pair baseline),False
+oxybutynin__acute_liver_injury,0,HMM (pair baseline),False
+oxybutynin__acute_mi,0,HMM (pair baseline),False
+oxybutynin__upper_gi_bleed,0,HMM (pair baseline),False
+paromomycin__acute_liver_injury,0,HMM (pair baseline),False
+paromomycin__acute_mi,0,HMM (pair baseline),False
+paromomycin__acute_renal_failure,0,HMM (pair baseline),False
+paromomycin__upper_gi_bleed,0,HMM (pair baseline),False
+phentolamine__acute_liver_injury,0,HMM (pair baseline),False
+phentolamine__acute_renal_failure,0,HMM (pair baseline),False
+phentolamine__upper_gi_bleed,0,HMM (pair baseline),False
+primidone__acute_liver_injury,0,HMM (pair baseline),False
+primidone__acute_mi,0,HMM (pair baseline),False
+primidone__acute_renal_failure,0,HMM (pair baseline),False
+propantheline__acute_liver_injury,0,HMM (pair baseline),False
+propantheline__acute_mi,0,HMM (pair baseline),False
+propantheline__upper_gi_bleed,0,HMM (pair baseline),False
+rizatriptan__acute_renal_failure,0,HMM (pair baseline),False
+rosiglitazone__upper_gi_bleed,0,HMM (pair baseline),False
+salmeterol__acute_liver_injury,0,HMM (pair baseline),False
+salmeterol__acute_mi,0,HMM (pair baseline),False
+salmeterol__upper_gi_bleed,0,HMM (pair baseline),False
+simethicone__acute_mi,0,HMM (pair baseline),False
+simethicone__acute_renal_failure,0,HMM (pair baseline),True
+simethicone__upper_gi_bleed,0,HMM (pair baseline),False
+sucralfate__acute_liver_injury,0,HMM (pair baseline),False
+sucralfate__acute_mi,0,HMM (pair baseline),False
+sucralfate__upper_gi_bleed,0,HMM (pair baseline),False
+terbinafine__acute_mi,0,HMM (pair baseline),False
+terbinafine__upper_gi_bleed,0,HMM (pair baseline),False
+tetrahydrocannabinol__acute_liver_injury,0,HMM (pair baseline),False
+tetrahydrocannabinol__acute_mi,0,HMM (pair baseline),False
+tetrahydrocannabinol__acute_renal_failure,0,HMM (pair baseline),False
+tetrahydrocannabinol__upper_gi_bleed,0,HMM (pair baseline),False
+thiothixene__acute_mi,0,HMM (pair baseline),False
+thiothixene__acute_renal_failure,0,HMM (pair baseline),False
+thiothixene__upper_gi_bleed,0,HMM (pair baseline),False
+tinidazole__acute_liver_injury,0,HMM (pair baseline),False
+tinidazole__acute_mi,0,HMM (pair baseline),False
+tinidazole__acute_renal_failure,0,HMM (pair baseline),False
+tinidazole__upper_gi_bleed,0,HMM (pair baseline),False
+tipranavir__acute_mi,0,HMM (pair baseline),False
+urea__acute_mi,0,HMM (pair baseline),False
+urea__acute_renal_failure,0,HMM (pair baseline),False
+urea__upper_gi_bleed,0,HMM (pair baseline),False
+zafirlukast__acute_mi,0,HMM (pair baseline),False
+zafirlukast__acute_renal_failure,0,HMM (pair baseline),False
+acetazolamide__acute_liver_injury,1,HMM (pair baseline),False
+acyclovir__acute_renal_failure,1,HMM (pair baseline),False
+allopurinol__acute_liver_injury,1,HMM (pair baseline),False
+allopurinol__acute_renal_failure,1,HMM (pair baseline),False
+almotriptan__acute_mi,1,HMM (pair baseline),False
+bosentan__acute_liver_injury,1,HMM (pair baseline),False
+candesartan__acute_renal_failure,1,HMM (pair baseline),False
+captopril__acute_liver_injury,1,HMM (pair baseline),False
+captopril__acute_renal_failure,1,HMM (pair baseline),False
+caspofungin__acute_liver_injury,1,HMM (pair baseline),True
+celecoxib__acute_liver_injury,1,HMM (pair baseline),True
+ciprofloxacin__acute_liver_injury,1,HMM (pair baseline),False
+clozapine__acute_liver_injury,1,HMM (pair baseline),False
+desipramine__acute_mi,1,HMM (pair baseline),False
+didanosine__acute_liver_injury,1,HMM (pair baseline),True
+diflunisal__acute_mi,1,HMM (pair baseline),False
+diflunisal__acute_renal_failure,1,HMM (pair baseline),False
+diflunisal__upper_gi_bleed,1,HMM (pair baseline),False
+diltiazem__acute_liver_injury,1,HMM (pair baseline),False
+eletriptan__acute_mi,1,HMM (pair baseline),False
+enalaprilat__acute_liver_injury,1,HMM (pair baseline),False
+enalaprilat__acute_mi,1,HMM (pair baseline),False
+enalaprilat__acute_renal_failure,1,HMM (pair baseline),False
+escitalopram__upper_gi_bleed,1,HMM (pair baseline),False
+estradiol__acute_mi,1,HMM (pair baseline),False
+estropipate__acute_mi,1,HMM (pair baseline),False
+etodolac__acute_liver_injury,1,HMM (pair baseline),False
+etodolac__acute_mi,1,HMM (pair baseline),False
+etodolac__acute_renal_failure,1,HMM (pair baseline),True
+etodolac__upper_gi_bleed,1,HMM (pair baseline),False
+factor_viia__acute_mi,1,HMM (pair baseline),False
+felbamate__acute_liver_injury,1,HMM (pair baseline),False
+fluconazole__acute_liver_injury,1,HMM (pair baseline),False
+flurbiprofen__acute_mi,1,HMM (pair baseline),False
+flurbiprofen__upper_gi_bleed,1,HMM (pair baseline),False
+flutamide__acute_liver_injury,1,HMM (pair baseline),False
+frovatriptan__acute_mi,1,HMM (pair baseline),False
+ibuprofen__acute_liver_injury,1,HMM (pair baseline),False
+ibuprofen__acute_renal_failure,1,HMM (pair baseline),False
+ibuprofen__upper_gi_bleed,1,HMM (pair baseline),False
+interferon_beta_1a__acute_liver_injury,1,HMM (pair baseline),False
+isoniazid__acute_liver_injury,1,HMM (pair baseline),True
+ketoprofen__acute_mi,1,HMM (pair baseline),False
+ketoprofen__acute_renal_failure,1,HMM (pair baseline),False
+ketoprofen__upper_gi_bleed,1,HMM (pair baseline),False
+ketorolac__acute_liver_injury,1,HMM (pair baseline),False
+ketorolac__acute_mi,1,HMM (pair baseline),False
+ketorolac__acute_renal_failure,1,HMM (pair baseline),False
+ketorolac__upper_gi_bleed,1,HMM (pair baseline),False
+lamivudine__acute_liver_injury,1,HMM (pair baseline),False
+levofloxacin__acute_liver_injury,1,HMM (pair baseline),False
+lisinopril__acute_liver_injury,1,HMM (pair baseline),False
+lisinopril__acute_renal_failure,1,HMM (pair baseline),False
+mefenamate__acute_renal_failure,1,HMM (pair baseline),False
+mefenamate__upper_gi_bleed,1,HMM (pair baseline),False
+meloxicam__acute_renal_failure,1,HMM (pair baseline),True
+meloxicam__upper_gi_bleed,1,HMM (pair baseline),False
+methotrexate__acute_liver_injury,1,HMM (pair baseline),False
+methyldopa__acute_liver_injury,1,HMM (pair baseline),False
+nabumetone__acute_mi,1,HMM (pair baseline),False
+nabumetone__upper_gi_bleed,1,HMM (pair baseline),False
+naproxen__acute_liver_injury,1,HMM (pair baseline),False
+naproxen__acute_renal_failure,1,HMM (pair baseline),False
+naproxen__upper_gi_bleed,1,HMM (pair baseline),False
+nifedipine__acute_liver_injury,1,HMM (pair baseline),False
+nifedipine__acute_mi,1,HMM (pair baseline),False
+norfloxacin__acute_liver_injury,1,HMM (pair baseline),False
+nortriptyline__acute_liver_injury,1,HMM (pair baseline),False
+nortriptyline__acute_mi,1,HMM (pair baseline),False
+rifampin__acute_liver_injury,1,HMM (pair baseline),True
+rizatriptan__acute_mi,1,HMM (pair baseline),False
+sertraline__upper_gi_bleed,1,HMM (pair baseline),False
+sulindac__acute_liver_injury,1,HMM (pair baseline),False
+sulindac__acute_mi,1,HMM (pair baseline),False
+sulindac__upper_gi_bleed,1,HMM (pair baseline),False
+sumatriptan__acute_mi,1,HMM (pair baseline),False
+telmisartan__acute_renal_failure,1,HMM (pair baseline),False
+terbinafine__acute_liver_injury,1,HMM (pair baseline),True
+thioguanine__acute_liver_injury,1,HMM (pair baseline),False
+tipranavir__acute_liver_injury,1,HMM (pair baseline),False
+tolmetin__acute_liver_injury,1,HMM (pair baseline),False
+tolmetin__acute_mi,1,HMM (pair baseline),False
+tolmetin__upper_gi_bleed,1,HMM (pair baseline),False
+valdecoxib__upper_gi_bleed,1,HMM (pair baseline),False
+zafirlukast__acute_liver_injury,1,HMM (pair baseline),False
+zalcitabine__acute_liver_injury,1,HMM (pair baseline),False

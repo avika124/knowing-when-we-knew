@@ -1,0 +1,6 @@
+method,operating_point,rule,far_tune_neg,far_test_neg,far_test_neg_low,far_test_neg_high,sens_test_pos,sens_test_pos_low,sens_test_pos_high
+BCPNN,conventional,IC025 > 0,0.5102,0.4914,0.3906,0.5833,0.6977,0.6087,0.7865
+BCPNN,matched,ic025 >= 1.654,0.0918,0.0517,0.0174,0.0923,0.3256,0.2346,0.4286
+"HMM (Baum-Welch, level)",matched,hmm_bw_level >= 1.126,0.0918,0.069,0.0273,0.1143,0.2442,0.1579,0.3478
+HMM (pair baseline),conventional,belief >= 0.5,0.8673,0.8793,0.8115,0.9381,0.907,0.8441,0.9616
+HMM (pair baseline),matched,hmm_pb_logodds >= 17.26,0.0918,0.0603,0.0246,0.1028,0.093,0.0357,0.1625

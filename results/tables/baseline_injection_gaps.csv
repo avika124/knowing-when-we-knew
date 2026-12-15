@@ -1,0 +1,9 @@
+effect,method,against,detected_gap,detected_gap_low,detected_gap_high,delay_gap,delay_gap_low,delay_gap_high
+2.0,HMM (pair baseline),BCPNN,0.0706,0.0118,0.1294,-0.4412,-1.0749,0.1831
+2.0,HMM (pair baseline),"HMM (Baum-Welch, level)",0.0513,-0.0053,0.107,-0.3721,-0.9644,0.195
+3.0,HMM (pair baseline),BCPNN,0.093,0.0225,0.1626,-1.0388,-1.7737,-0.2984
+3.0,HMM (pair baseline),"HMM (Baum-Welch, level)",0.0439,-0.0257,0.1155,-0.697,-1.4874,0.0586
+5.0,HMM (pair baseline),BCPNN,-0.0417,-0.1209,0.0353,-0.5393,-1.5128,0.4123
+5.0,HMM (pair baseline),"HMM (Baum-Welch, level)",-0.2856,-0.3476,-0.2246,1.6147,0.8152,2.4062
+10.0,HMM (pair baseline),BCPNN,-0.1701,-0.2332,-0.1037,0.5607,-0.2805,1.4126
+10.0,HMM (pair baseline),"HMM (Baum-Welch, level)",-0.2941,-0.3572,-0.2289,3.7526,3.0684,4.4243

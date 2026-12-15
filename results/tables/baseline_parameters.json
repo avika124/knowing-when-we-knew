@@ -1,0 +1,70 @@
+{
+  "extended_monthly": {
+    "parameters": {
+      "pi_risky": 0.3088382499938437,
+      "p_safe_to_risky": 0.00457567550952641,
+      "p_risky_to_safe": 0.0,
+      "rho_risky": 2.5694811211387725,
+      "k_safe": 5.751268278188923,
+      "k_risky": 1.991474616338565,
+      "baseline_median": 0.8884996163640659,
+      "baseline_log_sd": 0.796683959073777
+    },
+    "iterations": 39,
+    "converged": true,
+    "log_likelihood": -38224.93712627205,
+    "baum_welch_log_likelihood": -39542.336468454545,
+    "tuning_pairs": 169,
+    "matched_threshold": 17.257427550639623
+  },
+  "drift_check": {
+    "negative_controls_with_three_reports": 197,
+    "peak_at_least_0": 187,
+    "peak_at_least_10": 37,
+    "pairs_with_30_reports": 139,
+    "spearman_peak_vs_change": 0.46823361186826923,
+    "median_log_change_top_20": 0.9639349908868804,
+    "median_log_change_rest": 0.3466002146801187
+  },
+  "planted_fold_0": {
+    "parameters": {
+      "pi_risky": 0.03925145699900111,
+      "p_safe_to_risky": 0.011460470176226787,
+      "p_risky_to_safe": 0.0,
+      "rho_risky": 2.5679422044875073,
+      "k_safe": 11.943191625568076,
+      "k_risky": 1.065114190353364,
+      "baseline_median": 1.1591342374810008,
+      "baseline_log_sd": 0.8736609943338776
+    },
+    "iterations": 24,
+    "converged": true,
+    "log_likelihood": -7337.058965842958,
+    "baum_welch_log_likelihood": -7664.291264339928,
+    "tuning_pairs": 163,
+    "matched_threshold": 4.585351687225256
+  },
+  "planted_fold_1": {
+    "parameters": {
+      "pi_risky": 0.20980275108731838,
+      "p_safe_to_risky": 0.05020716556947285,
+      "p_risky_to_safe": 0.0,
+      "rho_risky": 1.3122493692206727,
+      "k_safe": 31.793675132933373,
+      "k_risky": 3.457579648728222,
+      "baseline_median": 1.2742639771048467,
+      "baseline_log_sd": 0.7481630736508833
+    },
+    "iterations": 55,
+    "converged": true,
+    "log_likelihood": -7721.446428392908,
+    "baum_welch_log_likelihood": -8011.708318995142,
+    "tuning_pairs": 170,
+    "matched_threshold": 6.263278626264722
+  },
+  "existing_methods_reproduced": {
+    "case_alarms": true,
+    "operating_points": true,
+    "injection": true
+  }
+}

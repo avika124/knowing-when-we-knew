@@ -1,0 +1,4 @@
+method,against,cases,standing,rival_standing,only_method,only_rival,mcnemar_p,alarms,rival_alarms,both_alarm,earlier,tied,later,median_gap_months,sign_test_p
+HMM (pair baseline),BCPNN,39,3,10,3,10,0.0923,19,24,14,5,0,9,-5.95,0.424
+HMM (pair baseline),"HMM (Baum-Welch, level)",39,3,11,2,10,0.0386,19,28,17,4,2,11,-9.0,0.1185
+"HMM (Baum-Welch, level)",BCPNN,39,11,10,2,1,1.0,28,24,24,20,2,2,2.0,0.0001
