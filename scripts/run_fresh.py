@@ -104,6 +104,30 @@ def compare(table, rival):
     }
 
 
+def horizon_check(scores, controls, old, offset):
+    """Not planned: the old cases, with the replay ended at different dates.
+
+    Also counts the controls that would alarm by the end of the data if each
+    method kept the threshold set at that date.
+    """
+    months = data["periods"][BURN_IN:]
+    rows = []
+    for end in ("2019-12", "2021-12", "2023-12", LAST):
+        width = months.index(end) + 1
+        cut = {m: s[:, :width] for m, s in scores.items()}
+        thresholds = {m: speed.threshold_allowing(s[:len(controls)].max(axis=1), PRIMARY)
+                      for m, s in cut.items()}
+        later = {m: int((s[:len(controls)].max(axis=1) >= thresholds[m]).sum())
+                 for m, s in scores.items()}
+        table = outcomes(cut, thresholds, old, offset)
+        for rival in RIVALS:
+            rows.append({"replay_ends": end, "rival": rival,
+                         "hmm_threshold": thresholds[HMM_LEVEL], "rival_threshold": thresholds[rival],
+                         "hmm_false_alarms_by_2026": later[HMM_LEVEL],
+                         "rival_false_alarms_by_2026": later[rival], **compare(table, rival)})
+    return pd.DataFrame(rows)
+
+
 def main():
     warnings.filterwarnings("ignore", category=RuntimeWarning)
     history, counts, old, fresh = load_everything()
@@ -144,6 +168,9 @@ def main():
     table = pd.DataFrame(rows).round(4)
     table.to_csv(TABLES / "fresh_tests.csv", index=False)
 
+    horizon = horizon_check(scores, controls, old, len(controls) + len(fresh)).round(4)
+    horizon.to_csv(TABLES / "fresh_horizon.csv", index=False)
+
     pd.set_option("display.width", 260)
     pd.set_option("display.max_columns", 30)
     print(kept.pivot(index=["action_date", "pair_id"], columns="method",
@@ -154,6 +181,7 @@ def main():
     print(fresh_only[["allowed_false_alarms", "both_alarm", "earlier", "tied", "later",
                       "median_gap_months", "sign_test_p", "hmm_standing",
                       "rival_standing"]].to_string(index=False))
+    print(horizon.drop(columns=["cases", "mcnemar_p"]).to_string(index=False))
 
 
 if __name__ == "__main__":

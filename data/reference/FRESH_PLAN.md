@@ -65,3 +65,48 @@ Whatever the outcome, it is reported.
 The counts come from the same openFDA release as the committed snapshot
 (2026-10-28), but the API returned monthly totals that differ from it by up to
 1.5%. Every pair uses the committed totals, so that all share one background.
+
+## Result
+
+By the rule above the timing claim is supported but not confirmed. With 11
+false alarms of 116 for each method, on the 11 fresh cases:
+
+| HMM (Baum-Welch, level) against | Both alarm | Earlier | Tied | Later | p |
+|---|---|---|---|---|---|
+| BCPNN | 5 | 3 | 1 | 1 | 0.63 |
+| GPS | 5 | 3 | 1 | 1 | 0.63 |
+| PRR | 5 | 0 | 4 | 1 | 1.00 |
+
+- The three leads are one or two months: ferric carboxymaltose, denosumab and
+  lecanemab. The HMM was more than seven years later on clobazam.
+- Over all 11 cases it is even, 3 earlier and 3 later. BCPNN found two that the
+  HMM missed, avacopan and levocetirizine.
+- An alarm was standing when the FDA acted in 5 cases for the HMM and 6 for
+  BCPNN. No method found lorcaserin, fezolinetant or either tofacitinib pair.
+- With 14 to 23 false alarms allowed, the HMM was earlier in 5 cases and later
+  in none (p = 0.06).
+- Old and new cases together, over the window to 2026: 17 earlier, 7 later
+  (p = 0.06).
+
+## Added after the run
+
+The old cases did worse here than in the speed check: 14 earlier and 6 later
+(p = 0.12), against 18 and 2. To see why, I ended the replay at different
+dates. This was not planned (`fresh_horizon.csv`).
+
+| Replay ends | Earlier | Later | p |
+|---|---|---|---|
+| 2019-12 | 18 | 2 | 0.0004 |
+| 2021-12 | 17 | 2 | 0.0007 |
+| 2023-12 | 17 | 2 | 0.0007 |
+| 2026-09 | 14 | 6 | 0.12 |
+
+- Ending in 2019 gives the speed check's numbers, so the two scripts agree.
+- The lead shrinks because the HMM collects more false alarms late. Keeping the
+  2019 thresholds, its count goes from 11 to 19 by 2026, against 11 to 16 for
+  BCPNN. Holding it at 11 needs a stricter threshold, which delays every alarm.
+- Over the window to 2026 the lead is clear when at least 13 false alarms are
+  allowed, and mostly not when 7 to 12 are.
+
+So the lead depends on the length of the replay and on how strict the false
+alarm limit is. It should be stated for 2004 to 2019, with this caveat.

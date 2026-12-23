@@ -1,0 +1,45 @@
+pair_id,action_date,method,alarm_month,lead_months,standing_at_action,threshold
+lorcaserin__cancer,2020-01-14,"HMM (Baum-Welch, level)",,,False,1.3791
+tofacitinib__ischaemic_cv_event,2021-02-04,"HMM (Baum-Welch, level)",,,False,1.3791
+tofacitinib__cancer,2021-02-04,"HMM (Baum-Welch, level)",,,False,1.3791
+denosumab__hypocalcaemia,2022-11-22,"HMM (Baum-Welch, level)",2010-09,145.7084,True,1.3791
+clobazam__dress,2023-11-28,"HMM (Baum-Welch, level)",2018-06,64.9199,True,1.3791
+fezolinetant__acute_liver_injury,2024-09-12,"HMM (Baum-Welch, level)",,,False,1.3791
+levocetirizine__pruritus,2025-05-16,"HMM (Baum-Welch, level)",,,False,1.3791
+lecanemab__aria,2025-08-28,"HMM (Baum-Welch, level)",2023-01,30.8501,True,1.3791
+avacopan__acute_liver_injury,2026-03-31,"HMM (Baum-Welch, level)",,,False,1.3791
+ferric_carboxymaltose__hypophosphataemia,2020-02-01,"HMM (Baum-Welch, level)",2014-01,71.9836,True,1.3791
+deoxycholic_acid__injection_site_nodule,2026-09-15,"HMM (Baum-Welch, level)",2015-12,128.46,True,1.3791
+lorcaserin__cancer,2020-01-14,BCPNN,,,False,1.4214
+tofacitinib__ischaemic_cv_event,2021-02-04,BCPNN,,,False,1.4214
+tofacitinib__cancer,2021-02-04,BCPNN,,,False,1.4214
+denosumab__hypocalcaemia,2022-11-22,BCPNN,2010-10,144.6899,True,1.4214
+clobazam__dress,2023-11-28,BCPNN,2010-10,156.8789,True,1.4214
+fezolinetant__acute_liver_injury,2024-09-12,BCPNN,,,False,1.4214
+levocetirizine__pruritus,2025-05-16,BCPNN,2025-05,-0.5257,False,1.4214
+lecanemab__aria,2025-08-28,BCPNN,2023-03,28.9117,True,1.4214
+avacopan__acute_liver_injury,2026-03-31,BCPNN,2024-12,14.9158,True,1.4214
+ferric_carboxymaltose__hypophosphataemia,2020-02-01,BCPNN,2014-02,71.0637,True,1.4214
+deoxycholic_acid__injection_site_nodule,2026-09-15,BCPNN,2015-12,128.46,True,1.4214
+lorcaserin__cancer,2020-01-14,PRR,,,False,2.9716
+tofacitinib__ischaemic_cv_event,2021-02-04,PRR,,,False,2.9716
+tofacitinib__cancer,2021-02-04,PRR,,,False,2.9716
+denosumab__hypocalcaemia,2022-11-22,PRR,2010-09,145.7084,True,2.9716
+clobazam__dress,2023-11-28,PRR,2009-10,168.8706,True,2.9716
+fezolinetant__acute_liver_injury,2024-09-12,PRR,,,False,2.9716
+levocetirizine__pruritus,2025-05-16,PRR,,,False,2.9716
+lecanemab__aria,2025-08-28,PRR,2023-01,30.8501,True,2.9716
+avacopan__acute_liver_injury,2026-03-31,PRR,2025-05,9.9548,True,2.9716
+ferric_carboxymaltose__hypophosphataemia,2020-02-01,PRR,2014-01,71.9836,True,2.9716
+deoxycholic_acid__injection_site_nodule,2026-09-15,PRR,2015-12,128.46,True,2.9716
+lorcaserin__cancer,2020-01-14,GPS,,,False,2.7981
+tofacitinib__ischaemic_cv_event,2021-02-04,GPS,,,False,2.7981
+tofacitinib__cancer,2021-02-04,GPS,,,False,2.7981
+denosumab__hypocalcaemia,2022-11-22,GPS,2010-10,144.6899,True,2.7981
+clobazam__dress,2023-11-28,GPS,2010-09,157.8973,True,2.7981
+fezolinetant__acute_liver_injury,2024-09-12,GPS,,,False,2.7981
+levocetirizine__pruritus,2025-05-16,GPS,2026-03,-10.5133,False,2.7981
+lecanemab__aria,2025-08-28,GPS,2023-02,29.9302,True,2.7981
+avacopan__acute_liver_injury,2026-03-31,GPS,2024-12,14.9158,True,2.7981
+ferric_carboxymaltose__hypophosphataemia,2020-02-01,GPS,2014-02,71.0637,True,2.7981
+deoxycholic_acid__injection_site_nodule,2026-09-15,GPS,2015-12,128.46,True,2.7981
