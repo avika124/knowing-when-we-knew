@@ -1,0 +1,201 @@
+method,pair_id,first_alarm,months_in_alarm,lead_months,settings
+BCPNN,natalizumab__pml,2005-05,176,11.99,walk-forward
+BCPNN,lenalidomide__second_primary_malignancy,2006-07,160,56.21,walk-forward
+BCPNN,dronedarone__ischaemic_cv_event,,0,,walk-forward
+BCPNN,dronedarone__heart_failure,2009-09,124,21.62,walk-forward
+BCPNN,brentuximab_vedotin__pml,2013-04,80,-15.57,walk-forward
+BCPNN,dabigatran__ischaemic_cv_event,2018-08,17,-68.4,walk-forward
+BCPNN,ezogabine__retinal_abnormality,2013-06,79,-2.17,walk-forward
+BCPNN,fingolimod__pml,2015-04,57,-20.04,walk-forward
+BCPNN,ofatumumab__hepatitis_b_reactivation,2016-08,41,-35.22,walk-forward
+BCPNN,clobazam__severe_cutaneous_reaction,2006-05,148,90.09,walk-forward
+BCPNN,eszopiclone__next_day_impairment,2006-01,49,99.38,walk-forward
+BCPNN,ingenol_mebutate__hypersensitivity,,0,,walk-forward
+BCPNN,ingenol_mebutate__herpes_zoster,,0,,walk-forward
+BCPNN,canagliflozin__fracture,,0,,walk-forward
+BCPNN,alogliptin__heart_failure,,0,,walk-forward
+BCPNN,dapagliflozin__acute_renal_failure,,0,,walk-forward
+BCPNN,eluxadoline__pancreatitis,2016-03,46,11.43,walk-forward
+BCPNN,fingolimod__ms_worsening,2011-01,108,93.6,walk-forward
+BCPNN,enasidenib__differentiation_syndrome,2019-04,9,-5.03,walk-forward
+BCPNN,elbasvir__acute_liver_injury,,0,,walk-forward
+BCPNN,voxilaprevir__acute_liver_injury,,0,,walk-forward
+BCPNN,palbociclib__interstitial_lung_disease,,0,,walk-forward
+BCPNN,ribociclib__interstitial_lung_disease,,0,,walk-forward
+BCPNN,abemaciclib__interstitial_lung_disease,2019-05,8,3.42,walk-forward
+BCPNN,pregabalin__respiratory_depression,,0,,walk-forward
+PRR,natalizumab__pml,2005-04,177,13.01,walk-forward
+PRR,lenalidomide__second_primary_malignancy,2006-04,165,59.24,walk-forward
+PRR,dronedarone__ischaemic_cv_event,,0,,walk-forward
+PRR,dronedarone__heart_failure,2009-09,124,21.62,walk-forward
+PRR,brentuximab_vedotin__pml,2011-12,97,0.39,walk-forward
+PRR,dabigatran__ischaemic_cv_event,2018-08,17,-68.4,walk-forward
+PRR,ezogabine__retinal_abnormality,2013-05,80,-1.18,walk-forward
+PRR,fingolimod__pml,2015-04,57,-20.04,walk-forward
+PRR,ofatumumab__hepatitis_b_reactivation,2012-09,88,11.79,walk-forward
+PRR,clobazam__severe_cutaneous_reaction,2005-07,164,100.07,walk-forward
+PRR,eszopiclone__next_day_impairment,2007-12,11,76.42,walk-forward
+PRR,ingenol_mebutate__hypersensitivity,,0,,walk-forward
+PRR,ingenol_mebutate__herpes_zoster,,0,,walk-forward
+PRR,canagliflozin__fracture,,0,,walk-forward
+PRR,alogliptin__heart_failure,,0,,walk-forward
+PRR,dapagliflozin__acute_renal_failure,,0,,walk-forward
+PRR,eluxadoline__pancreatitis,2016-03,46,11.43,walk-forward
+PRR,fingolimod__ms_worsening,2011-01,108,93.6,walk-forward
+PRR,enasidenib__differentiation_syndrome,2018-09,16,1.94,walk-forward
+PRR,elbasvir__acute_liver_injury,2016-04,1,39.89,walk-forward
+PRR,voxilaprevir__acute_liver_injury,,0,,walk-forward
+PRR,palbociclib__interstitial_lung_disease,,0,,walk-forward
+PRR,ribociclib__interstitial_lung_disease,,0,,walk-forward
+PRR,abemaciclib__interstitial_lung_disease,2019-05,8,3.42,walk-forward
+PRR,pregabalin__respiratory_depression,2005-05,1,174.59,walk-forward
+"HMM (Baum-Welch, level)",natalizumab__pml,2005-04,177,13.01,walk-forward
+"HMM (Baum-Welch, level)",lenalidomide__second_primary_malignancy,2006-04,165,59.24,walk-forward
+"HMM (Baum-Welch, level)",dronedarone__ischaemic_cv_event,,0,,walk-forward
+"HMM (Baum-Welch, level)",dronedarone__heart_failure,2009-09,47,21.62,walk-forward
+"HMM (Baum-Welch, level)",brentuximab_vedotin__pml,2011-12,97,0.39,walk-forward
+"HMM (Baum-Welch, level)",dabigatran__ischaemic_cv_event,2015-11,28,-35.38,walk-forward
+"HMM (Baum-Welch, level)",ezogabine__retinal_abnormality,2013-05,80,-1.18,walk-forward
+"HMM (Baum-Welch, level)",fingolimod__pml,2015-03,58,-19.06,walk-forward
+"HMM (Baum-Welch, level)",ofatumumab__hepatitis_b_reactivation,2012-07,90,13.8,walk-forward
+"HMM (Baum-Welch, level)",clobazam__severe_cutaneous_reaction,2005-05,109,102.08,walk-forward
+"HMM (Baum-Welch, level)",eszopiclone__next_day_impairment,,0,,walk-forward
+"HMM (Baum-Welch, level)",ingenol_mebutate__hypersensitivity,,0,,walk-forward
+"HMM (Baum-Welch, level)",ingenol_mebutate__herpes_zoster,,0,,walk-forward
+"HMM (Baum-Welch, level)",canagliflozin__fracture,,0,,walk-forward
+"HMM (Baum-Welch, level)",alogliptin__heart_failure,,0,,walk-forward
+"HMM (Baum-Welch, level)",dapagliflozin__acute_renal_failure,,0,,walk-forward
+"HMM (Baum-Welch, level)",eluxadoline__pancreatitis,2016-03,46,11.43,walk-forward
+"HMM (Baum-Welch, level)",fingolimod__ms_worsening,2011-01,108,93.6,walk-forward
+"HMM (Baum-Welch, level)",enasidenib__differentiation_syndrome,2018-09,16,1.94,walk-forward
+"HMM (Baum-Welch, level)",elbasvir__acute_liver_injury,2016-04,3,39.89,walk-forward
+"HMM (Baum-Welch, level)",voxilaprevir__acute_liver_injury,,0,,walk-forward
+"HMM (Baum-Welch, level)",palbociclib__interstitial_lung_disease,,0,,walk-forward
+"HMM (Baum-Welch, level)",ribociclib__interstitial_lung_disease,,0,,walk-forward
+"HMM (Baum-Welch, level)",abemaciclib__interstitial_lung_disease,2019-05,8,3.42,walk-forward
+"HMM (Baum-Welch, level)",pregabalin__respiratory_depression,2005-04,2,175.61,walk-forward
+GPS,natalizumab__pml,2005-05,176,11.99,walk-forward
+GPS,lenalidomide__second_primary_malignancy,2006-07,161,56.21,walk-forward
+GPS,dronedarone__ischaemic_cv_event,,0,,walk-forward
+GPS,dronedarone__heart_failure,2009-09,124,21.62,walk-forward
+GPS,brentuximab_vedotin__pml,2012-12,85,-11.63,walk-forward
+GPS,dabigatran__ischaemic_cv_event,2018-10,15,-70.41,walk-forward
+GPS,ezogabine__retinal_abnormality,2013-05,80,-1.18,walk-forward
+GPS,fingolimod__pml,2015-04,57,-20.04,walk-forward
+GPS,ofatumumab__hepatitis_b_reactivation,2013-06,58,2.83,walk-forward
+GPS,clobazam__severe_cutaneous_reaction,2006-04,153,91.1,walk-forward
+GPS,eszopiclone__next_day_impairment,2006-01,37,99.38,walk-forward
+GPS,ingenol_mebutate__hypersensitivity,,0,,walk-forward
+GPS,ingenol_mebutate__herpes_zoster,,0,,walk-forward
+GPS,canagliflozin__fracture,,0,,walk-forward
+GPS,alogliptin__heart_failure,,0,,walk-forward
+GPS,dapagliflozin__acute_renal_failure,,0,,walk-forward
+GPS,eluxadoline__pancreatitis,2016-03,46,11.43,walk-forward
+GPS,fingolimod__ms_worsening,2011-01,108,93.6,walk-forward
+GPS,enasidenib__differentiation_syndrome,2018-11,14,-0.07,walk-forward
+GPS,elbasvir__acute_liver_injury,,0,,walk-forward
+GPS,voxilaprevir__acute_liver_injury,,0,,walk-forward
+GPS,palbociclib__interstitial_lung_disease,,0,,walk-forward
+GPS,ribociclib__interstitial_lung_disease,,0,,walk-forward
+GPS,abemaciclib__interstitial_lung_disease,2019-05,8,3.42,walk-forward
+GPS,pregabalin__respiratory_depression,,0,,walk-forward
+"HMM (Baum-Welch, level)",natalizumab__pml,2005-04,177,13.01,whole window
+"HMM (Baum-Welch, level)",lenalidomide__second_primary_malignancy,2006-04,164,59.24,whole window
+"HMM (Baum-Welch, level)",dronedarone__ischaemic_cv_event,,0,,whole window
+"HMM (Baum-Welch, level)",dronedarone__heart_failure,2009-09,75,21.62,whole window
+"HMM (Baum-Welch, level)",brentuximab_vedotin__pml,2011-12,97,0.39,whole window
+"HMM (Baum-Welch, level)",dabigatran__ischaemic_cv_event,2014-03,58,-15.38,whole window
+"HMM (Baum-Welch, level)",ezogabine__retinal_abnormality,2013-05,80,-1.18,whole window
+"HMM (Baum-Welch, level)",fingolimod__pml,2014-08,59,-12.09,whole window
+"HMM (Baum-Welch, level)",ofatumumab__hepatitis_b_reactivation,2012-07,90,13.8,whole window
+"HMM (Baum-Welch, level)",clobazam__severe_cutaneous_reaction,2009-10,116,49.05,whole window
+"HMM (Baum-Welch, level)",eszopiclone__next_day_impairment,,0,,whole window
+"HMM (Baum-Welch, level)",ingenol_mebutate__hypersensitivity,,0,,whole window
+"HMM (Baum-Welch, level)",ingenol_mebutate__herpes_zoster,,0,,whole window
+"HMM (Baum-Welch, level)",canagliflozin__fracture,,0,,whole window
+"HMM (Baum-Welch, level)",alogliptin__heart_failure,,0,,whole window
+"HMM (Baum-Welch, level)",dapagliflozin__acute_renal_failure,,0,,whole window
+"HMM (Baum-Welch, level)",eluxadoline__pancreatitis,2016-03,46,11.43,whole window
+"HMM (Baum-Welch, level)",fingolimod__ms_worsening,2011-01,108,93.6,whole window
+"HMM (Baum-Welch, level)",enasidenib__differentiation_syndrome,2018-09,16,1.94,whole window
+"HMM (Baum-Welch, level)",elbasvir__acute_liver_injury,2016-04,4,39.89,whole window
+"HMM (Baum-Welch, level)",voxilaprevir__acute_liver_injury,,0,,whole window
+"HMM (Baum-Welch, level)",palbociclib__interstitial_lung_disease,,0,,whole window
+"HMM (Baum-Welch, level)",ribociclib__interstitial_lung_disease,,0,,whole window
+"HMM (Baum-Welch, level)",abemaciclib__interstitial_lung_disease,2019-05,8,3.42,whole window
+"HMM (Baum-Welch, level)",pregabalin__respiratory_depression,,0,,whole window
+BCPNN,natalizumab__pml,2007-04,153,-10.97,whole window
+BCPNN,lenalidomide__second_primary_malignancy,2006-12,157,51.19,whole window
+BCPNN,dronedarone__ischaemic_cv_event,,0,,whole window
+BCPNN,dronedarone__heart_failure,2009-09,124,21.62,whole window
+BCPNN,brentuximab_vedotin__pml,2013-01,84,-12.65,whole window
+BCPNN,dabigatran__ischaemic_cv_event,2015-08,53,-32.39,whole window
+BCPNN,ezogabine__retinal_abnormality,2013-05,80,-1.18,whole window
+BCPNN,fingolimod__pml,2014-07,63,-11.07,whole window
+BCPNN,ofatumumab__hepatitis_b_reactivation,2014-04,68,-7.16,whole window
+BCPNN,clobazam__severe_cutaneous_reaction,2008-03,138,68.07,whole window
+BCPNN,eszopiclone__next_day_impairment,2009-12,105,52.4,whole window
+BCPNN,ingenol_mebutate__hypersensitivity,,0,,whole window
+BCPNN,ingenol_mebutate__herpes_zoster,,0,,whole window
+BCPNN,canagliflozin__fracture,,0,,whole window
+BCPNN,alogliptin__heart_failure,,0,,whole window
+BCPNN,dapagliflozin__acute_renal_failure,,0,,whole window
+BCPNN,eluxadoline__pancreatitis,2016-03,46,11.43,whole window
+BCPNN,fingolimod__ms_worsening,2011-01,108,93.6,whole window
+BCPNN,enasidenib__differentiation_syndrome,2018-11,14,-0.07,whole window
+BCPNN,elbasvir__acute_liver_injury,,0,,whole window
+BCPNN,voxilaprevir__acute_liver_injury,,0,,whole window
+BCPNN,palbociclib__interstitial_lung_disease,,0,,whole window
+BCPNN,ribociclib__interstitial_lung_disease,,0,,whole window
+BCPNN,abemaciclib__interstitial_lung_disease,2019-05,8,3.42,whole window
+BCPNN,pregabalin__respiratory_depression,,0,,whole window
+PRR,natalizumab__pml,2005-04,177,13.01,whole window
+PRR,lenalidomide__second_primary_malignancy,2006-04,164,59.24,whole window
+PRR,dronedarone__ischaemic_cv_event,,0,,whole window
+PRR,dronedarone__heart_failure,2009-09,124,21.62,whole window
+PRR,brentuximab_vedotin__pml,2011-12,97,0.39,whole window
+PRR,dabigatran__ischaemic_cv_event,2016-10,39,-46.42,whole window
+PRR,ezogabine__retinal_abnormality,2013-05,80,-1.18,whole window
+PRR,fingolimod__pml,2015-02,59,-18.04,whole window
+PRR,ofatumumab__hepatitis_b_reactivation,2012-07,90,13.8,whole window
+PRR,clobazam__severe_cutaneous_reaction,2006-05,143,90.09,whole window
+PRR,eszopiclone__next_day_impairment,,0,,whole window
+PRR,ingenol_mebutate__hypersensitivity,,0,,whole window
+PRR,ingenol_mebutate__herpes_zoster,,0,,whole window
+PRR,canagliflozin__fracture,,0,,whole window
+PRR,alogliptin__heart_failure,,0,,whole window
+PRR,dapagliflozin__acute_renal_failure,,0,,whole window
+PRR,eluxadoline__pancreatitis,2016-03,46,11.43,whole window
+PRR,fingolimod__ms_worsening,2011-01,108,93.6,whole window
+PRR,enasidenib__differentiation_syndrome,2018-09,16,1.94,whole window
+PRR,elbasvir__acute_liver_injury,2016-04,2,39.89,whole window
+PRR,voxilaprevir__acute_liver_injury,,0,,whole window
+PRR,palbociclib__interstitial_lung_disease,,0,,whole window
+PRR,ribociclib__interstitial_lung_disease,,0,,whole window
+PRR,abemaciclib__interstitial_lung_disease,2019-05,8,3.42,whole window
+PRR,pregabalin__respiratory_depression,,0,,whole window
+GPS,natalizumab__pml,2005-05,154,11.99,whole window
+GPS,lenalidomide__second_primary_malignancy,2006-12,157,51.19,whole window
+GPS,dronedarone__ischaemic_cv_event,,0,,whole window
+GPS,dronedarone__heart_failure,2009-09,124,21.62,whole window
+GPS,brentuximab_vedotin__pml,2012-03,94,-2.6,whole window
+GPS,dabigatran__ischaemic_cv_event,2017-01,36,-49.45,whole window
+GPS,ezogabine__retinal_abnormality,2013-05,80,-1.18,whole window
+GPS,fingolimod__pml,2015-02,59,-18.04,whole window
+GPS,ofatumumab__hepatitis_b_reactivation,2013-06,79,2.83,whole window
+GPS,clobazam__severe_cutaneous_reaction,2008-03,136,68.07,whole window
+GPS,eszopiclone__next_day_impairment,,0,,whole window
+GPS,ingenol_mebutate__hypersensitivity,,0,,whole window
+GPS,ingenol_mebutate__herpes_zoster,,0,,whole window
+GPS,canagliflozin__fracture,,0,,whole window
+GPS,alogliptin__heart_failure,,0,,whole window
+GPS,dapagliflozin__acute_renal_failure,,0,,whole window
+GPS,eluxadoline__pancreatitis,2016-03,46,11.43,whole window
+GPS,fingolimod__ms_worsening,2011-01,108,93.6,whole window
+GPS,enasidenib__differentiation_syndrome,2018-10,15,0.92,whole window
+GPS,elbasvir__acute_liver_injury,,0,,whole window
+GPS,voxilaprevir__acute_liver_injury,,0,,whole window
+GPS,palbociclib__interstitial_lung_disease,,0,,whole window
+GPS,ribociclib__interstitial_lung_disease,,0,,whole window
+GPS,abemaciclib__interstitial_lung_disease,2019-05,8,3.42,whole window
+GPS,pregabalin__respiratory_depression,,0,,whole window

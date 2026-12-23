@@ -50,7 +50,9 @@ The reason is the one in point 3. A constant baseline makes "safe" too narrow in
 
 **Speed at equal false alarms.** A method that alarms more often also alarms sooner, so I lined the methods up at the same number of false alarms, with every setting learned from past data only ([`data/reference/SPEED_PLAN.md`](data/reference/SPEED_PLAN.md)). With 11 false alarms of 116 for each, the HMM is earlier than BCPNN in 16 of 24 cases and later in 1, by a median of 1.5 months (p = 0.0003). It stays ahead at every level from 5% to 20%. Against PRR, the simplest method, the lead is not clear: 8 earlier, 15 tied and 2 later (p = 0.11).
 
-**Fresh cases, 2020 to 2026.** I then took every FDA Drug Safety Communication since 2020, kept the 11 drug and event pairs that fit the original rule, and fixed the test before downloading any counts ([`data/reference/FRESH_PLAN.md`](data/reference/FRESH_PLAN.md)). It does not confirm the lead. With the model frozen and 11 false alarms each, the HMM is earlier than BCPNN in 3 cases and later in 1, and BCPNN finds two cases the HMM misses. Running the replay to 2026 also weakens the lead on the original cases, from 18 earlier and 2 later to 14 and 6, because the HMM collects more late false alarms. The timing result holds for 2004 to 2019 and is not settled beyond it.
+**Fresh cases, 2020 to 2026.** I then took every FDA Drug Safety Communication since 2020, kept the 11 drug and event pairs that fit the original rule, and fixed the test before downloading any counts ([`data/reference/FRESH_PLAN.md`](data/reference/FRESH_PLAN.md)). It does not confirm the lead. With the model frozen and 11 false alarms each, the HMM is earlier than BCPNN in 3 cases and later in 1, and BCPNN finds two cases the HMM misses. Running the replay to 2026 also weakens the lead on the original cases, from 18 earlier and 2 later to 14 and 6, because the HMM collects more late false alarms. The timing result is not settled beyond 2019.
+
+**Unused cases, 2010 to 2019.** To test the lead on the original years, I went through the FDA's 265 announcements from 2010 to 2019 and found 25 pairs that fit the rule and that no analysis had used. The list and the test were fixed before the download ([`data/reference/OLDER_PLAN.md`](data/reference/OLDER_PLAN.md)). Here the lead is confirmed: with 11 false alarms each, the HMM is earlier than BCPNN in 9 of 13 cases, tied in 4 and later in none, by a median of one month (p = 0.004). It has limits. PRR mostly ties with the HMM (5 earlier, 10 tied). With settings fitted once on the whole window the lead is not clear (6 earlier, 2 later), and it is not clear when the replay runs to 2026 (7 earlier, 3 later).
 
 **Comparing within the same illness.** Patients with one illness may report an event more often whatever they take, so I also compared each drug with other drugs used for the same illness ([`src/kwwk/illness.py`](src/kwwk/illness.py)), with the plan fixed before the download ([`data/reference/ILLNESS_PLAN.md`](data/reference/ILLNESS_PLAN.md)). It did not help. The HMM had an alarm standing in 9 of 39 cases, against 11 with the usual comparison. It found more of the small planted signals (31% against 20% for a rise of 2 in the ratio) and fewer of the large ones (60% against 68% for a rise of 4). Drugs for one illness often share a side effect: dabigatran's bleeding ratio fell from 14.7 to 1.3 once it was compared with other drugs for atrial fibrillation. My rule for finding a drug's illness was also wrong for some drugs that treat common illnesses, so this tests one version of the idea.
 
@@ -77,11 +79,12 @@ python scripts/run_prospective.py    # settings refit every month, about 30 minu
 python scripts/run_baseline.py       # a baseline for each pair, about 10 minutes
 python scripts/run_speed.py          # timing at equal false alarms, about 1 minute
 python scripts/run_fresh.py          # fresh cases, 2020 to 2026, about 1 minute
+python scripts/run_older.py          # unused cases, 2010 to 2019, about 2 minutes
 python scripts/run_illness.py        # same-illness comparison, about 1 minute
 python report/make_figures.py        # figures for the paper
 ```
 
-The counts are committed in `data/processed`. `scripts/fetch_data.py` downloads them again from openFDA in about 30 minutes with no key. It gets the current openFDA release, so new counts may differ from the committed ones. `scripts/fetch_illness.py` and `scripts/fetch_fresh.py` do the same for the same-illness counts and the fresh cases.
+The counts are committed in `data/processed`. `scripts/fetch_data.py` downloads them again from openFDA in about 30 minutes with no key. It gets the current openFDA release, so new counts may differ from the committed ones. `scripts/fetch_illness.py` and `scripts/fetch_fresh.py` do the same for the same-illness counts and for the cases added later.
 
 ## Limitations
 

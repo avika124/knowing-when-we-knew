@@ -72,3 +72,34 @@ earlier more often without that, and **not supported** otherwise.
   alarm.
 
 Whatever the outcome, it is reported.
+
+## Result
+
+By the rule above the timing claim is confirmed for 2004 to 2019. With 11 false
+alarms of 116 for each method, in the walk-forward replay of the 25 new cases:
+
+| HMM (Baum-Welch, level) against | Both alarm | Earlier | Tied | Later | p |
+|---|---|---|---|---|---|
+| BCPNN | 13 | 9 | 4 | 0 | 0.004 |
+| GPS | 13 | 8 | 5 | 0 | 0.008 |
+| PRR | 15 | 5 | 10 | 0 | 0.06 |
+
+- The median lead over BCPNN is one month. The nine leads are 1, 1, 1, 3, 7,
+  12, 16, 33 and 49 months.
+- Over all 25 cases it is 11 earlier and 1 later (p = 0.006). The 95% interval
+  for earlier minus later is 2 to 13. No method alarmed on nine of the pairs.
+- In six of the nine leads the HMM alarmed before the FDA acted.
+- With the original cases it is 25 earlier, 11 tied and 1 later of 37.
+- The original cases gave the published numbers at every line-up.
+
+What is weaker:
+
+- **Settings fitted once on the whole window.** 6 earlier, 5 tied, 2 later
+  (p = 0.29).
+- **The range.** The HMM is earlier more often at every limit from 6 to 23, but
+  p is above 0.05 at 10 and from 19 up.
+- **PRR.** Mostly ties. The simplest method is about as fast as the HMM.
+- **Drugs in no earlier case.** 5 earlier, 2 tied, 0 later of 7 (p = 0.06).
+- **To 2026.** 7 earlier, 4 tied, 3 later (p = 0.34) on these cases, and 10
+  earlier and 4 later on all 36 (p = 0.18). The lead is again unclear over the
+  longer window.
