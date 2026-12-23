@@ -50,6 +50,12 @@ def target_for(alarmed, allowed, weights=None):
     return int(within[-1]) if len(within) else -1
 
 
+def threshold_allowing(peaks, allowed):
+    """Loosest threshold at which at most ``allowed`` of the controls ever alarm."""
+    peaks = np.asarray(peaks, dtype=float)
+    return tune_threshold(pd.DataFrame({"peak": peaks}), (allowed + 0.5) / len(peaks))
+
+
 def compare_leads(ours, theirs):
     """Earlier, tied and later counts from two arrays of lead times in months.
 

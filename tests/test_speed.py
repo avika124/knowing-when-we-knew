@@ -1,7 +1,8 @@
 import numpy as np
 
 from kwwk.speed import (
-    bootstrap_net_earlier, compare_leads, first_alarms, target_for, threshold_table,
+    bootstrap_net_earlier, compare_leads, first_alarms, target_for, threshold_allowing,
+    threshold_table,
 )
 
 
@@ -51,3 +52,9 @@ def test_a_method_that_only_alarms_more_has_no_lead_once_lined_up():
     drugs = [f"d{i}" for i in range(40)]
     assert bootstrap_net_earlier((hits >= 0, leads), (hits >= 0, leads), drugs,
                                  [f"c{i}" for i in range(20)], 0.2, n_boot=50) == (0.0, 0.0)
+
+
+def test_threshold_allowing_counts_controls():
+    peaks = np.array([5.0, 1.0, 4.0, 3.0, 2.0])
+    for allowed in range(5):
+        assert (peaks >= threshold_allowing(peaks, allowed)).sum() == allowed

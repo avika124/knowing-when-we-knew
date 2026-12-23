@@ -59,3 +59,9 @@ without that, and **not supported** otherwise.
   not mean the risk was discovered in the reports.
 
 Whatever the outcome, it is reported.
+
+## Added after the download, before the run
+
+The counts come from the same openFDA release as the committed snapshot
+(2026-10-28), but the API returned monthly totals that differ from it by up to
+1.5%. Every pair uses the committed totals, so that all share one background.
