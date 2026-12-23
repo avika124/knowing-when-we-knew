@@ -1,6 +1,7 @@
 """Test the timing claim on FDA actions from 2020 to 2026.
 
-Runs the planned analysis in data/reference/FRESH_PLAN.md.  The HMM keeps the
+Runs the planned analysis in data/reference/FRESH_PLAN.md, and the part of
+OLDER_PLAN.md that carries the unused cases of 2010 to 2019 to 2026.  The HMM keeps the
 parameters published for the 2004 to 2019 replay, and every method gets the
 one threshold that allows the same number of false alarms on the held-out
 negative controls.
@@ -40,24 +41,35 @@ DATA, TABLES = ROOT / "data" / "processed", ROOT / "results" / "tables"
 FIRST, LAST = "2004-01", "2026-09"
 
 
-def load_everything():
-    """Counts for the controls, the old cases and the fresh cases, and the case lists."""
-    old = cases_for()
-    fresh = json.loads((ROOT / "data" / "reference" / "cases_fresh.json").read_text())
-    fresh = [dict(c, pair_id=pair_id(c["drug"], c["event"])) for c in fresh]
-    history = load_contingency(DATA / "contingency_monthly.csv.gz", FIRST, LAST)
-    new = load_contingency(DATA / "fresh_monthly.csv", FIRST, LAST)
+def case_list(name):
+    cases = json.loads((ROOT / "data" / "reference" / name).read_text())
+    return [dict(c, pair_id=pair_id(c["drug"], c["event"])) for c in cases]
+
+
+def new_counts(name, history, first, last):
+    """Counts for cases that are not in the committed snapshot.
+
+    openFDA's monthly totals differ by up to 1.5% between two downloads of one
+    release, so every pair uses the totals of the snapshot.
+    """
+    new = load_contingency(DATA / name, first, last)
     assert not set(new["pair_id"]) & set(history["pair_id"])
-    # openFDA's monthly totals differ by up to 1.5% between two downloads of one
-    # release, so every pair uses the totals of the committed snapshot
     totals = history.drop_duplicates("period").set_index("period")["n_total"]
     saved = new["period"].map(totals)
     assert ((new["n_total"] - saved).abs() / saved).max() < 0.02, "different openFDA releases"
-    new["n_total"] = saved
-    counts = pd.concat([prospective.window(history, old, FIRST, LAST), new], ignore_index=True)
+    return new.assign(n_total=saved)
+
+
+def load_everything():
+    """The snapshot, the counts to score, and the original, fresh and unused cases."""
+    old = cases_for()
+    history = load_contingency(DATA / "contingency_monthly.csv.gz", FIRST, LAST)
+    counts = pd.concat([prospective.window(history, old, FIRST, LAST)] + [
+        new_counts(name, history, FIRST, LAST) for name in ("fresh_monthly.csv", "older_monthly.csv")],
+        ignore_index=True)
     evaluable = [c for c in old if period_end(run_speed.FIRST) < pd.Timestamp(c["action_date"])
                  <= period_end(run_speed.LAST)]
-    return history, counts, evaluable, fresh
+    return history, counts, evaluable, case_list("cases_fresh.json"), case_list("cases_older.json")
 
 
 def score_methods(pool, params):
@@ -130,7 +142,7 @@ def horizon_check(scores, controls, old, offset):
 
 def main():
     warnings.filterwarnings("ignore", category=RuntimeWarning)
-    history, counts, old, fresh = load_everything()
+    history, counts, old, fresh, unused = load_everything()
     window = history[history["period"] <= run_speed.LAST]
     selected, _ = select_pairs(window, FIRST, run_speed.LAST, 100,
                                case_ids=[c["pair_id"] for c in cases_for()])
@@ -139,11 +151,11 @@ def main():
     drug_of = counts.drop_duplicates("pair_id").set_index("pair_id")["drug"]
     case_drugs = {c["drug"] for c in cases_for()}
     pool = [p for p in ids["tune_neg"] + ids["tune_pos"] if drug_of[p] not in case_drugs]
-    assert not {c["drug"] for c in fresh} & set(drug_of[pool + controls])
+    assert not {c["drug"] for c in fresh + unused} & set(drug_of[pool + controls])
 
     static = static_scores(counts)
     data.update(periods=sorted(counts["period"].unique()), static=static, seqs=sequences(counts),
-                scored=controls + [c["pair_id"] for c in fresh + old],
+                scored=controls + [c["pair_id"] for c in fresh + old + unused],
                 cum_a=static.pivot(index="pair_id", columns="period", values="cum_a"))
     published = json.loads((TABLES / "extended_parameters.json").read_text())["extended_monthly"]
     assert published["n_pairs"]["test_neg"] == len(controls)
@@ -157,9 +169,11 @@ def main():
                    for m, s in scores.items()}
         new = outcomes(scores, thresholds, fresh, len(controls))
         before = outcomes(scores, thresholds, old, len(controls) + len(fresh))
+        added = outcomes(scores, thresholds, unused, len(controls) + len(fresh) + len(old))
         if allowed == PRIMARY:
             kept = new.assign(threshold=new["method"].map(thresholds))
-        for name, table in (("fresh", new), ("old", before), ("all", pd.concat([new, before]))):
+        for name, table in (("fresh", new), ("old", before), ("all", pd.concat([new, before])),
+                            ("2010 to 2019", added), ("all unused", pd.concat([new, added]))):
             for rival in RIVALS:
                 rows.append({"cases_from": name, "rival": rival, "allowed_false_alarms": allowed,
                              "hmm_false_alarms": reached[HMM_LEVEL],
