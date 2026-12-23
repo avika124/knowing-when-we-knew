@@ -10,6 +10,7 @@ DRUG_FIELDS = (
 )
 EVENT_FIELD = "patient.reaction.reactionmeddrapt.exact"
 EVENT_FIELD_ANALYZED = "patient.reaction.reactionmeddrapt"
+INDICATION_FIELD = "patient.drug.drugindication.exact"
 
 
 def _quote(term):
@@ -42,3 +43,13 @@ def event_clause_for(event):
 
 def both_clause(terms, event):
     return drug_clause(terms) + " AND " + event_clause_for(event)
+
+
+def illness_clause(terms):
+    """Reports in which any drug was taken for one of the given indications."""
+    return "(" + " OR ".join(f"{INDICATION_FIELD}:{_quote(t)}" for t in terms) + ")"
+
+
+def received_between(first, last):
+    """Reports received between two days, each written YYYYMMDD."""
+    return f"receivedate:[{first} TO {last}]"

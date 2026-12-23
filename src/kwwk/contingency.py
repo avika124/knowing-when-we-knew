@@ -13,6 +13,7 @@ as (a, n_drug, n_event, n_total) and b, c, d are derived.
 
 from __future__ import annotations
 
+import numpy as np
 import pandas as pd
 
 
@@ -72,6 +73,22 @@ def add_cells(df):
     out["b"] = out["n_drug"] - out["a"]
     out["c"] = out["n_event"] - out["a"]
     out["d"] = out["n_total"] - out["n_drug"] - out["n_event"] + out["a"]
+    return out
+
+
+def adjust_background(df):
+    """Scale the event rate of the reports without the drug by ``background_factor``.
+
+    Only c moves (d takes up the difference), so the drug's own counts and the
+    number of reports stay as they are.  Tables without the column are returned
+    unchanged.
+    """
+    if "background_factor" not in df:
+        return df
+    out = df.copy()
+    others = out["n_total"] - out["n_drug"]
+    c = (out["n_event"] - out["a"]) * out["background_factor"].fillna(1.0)
+    out["n_event"] = out["a"] + np.minimum(c, others)
     return out
 
 

@@ -1,8 +1,9 @@
 """Thin client for the openFDA drug adverse event API (FAERS).
 
-Only the ``count=receivedate`` aggregation is used: for a search expression it
-returns the number of matching reports received on each day.  Responses are
-cached on disk so that a replay never has to hit the API twice.
+The main aggregation is ``count=receivedate``: for a search expression it
+returns the number of matching reports received on each day.  ``top_terms``
+lists the most common values of a field.  Responses are cached on disk so that
+a replay never has to hit the API twice.
 """
 
 from __future__ import annotations
@@ -67,6 +68,22 @@ class OpenFDAClient:
         path.write_text(
             json.dumps({"search": search, "last_updated": last_updated, "counts": counts})
         )
+        return counts
+
+    def top_terms(self, search, field, limit=100):
+        """Return ``{term: n_reports}`` for the most common values of ``field``.
+
+        openFDA allows at most 100 values per request without an API key.
+        """
+        path = self._cache_path(f"{search} count={field} limit={limit}")
+        if path.exists():
+            return json.loads(path.read_text())["counts"]
+        params = {"search": search, "count": field, "limit": limit}
+        if self.api_key:
+            params["api_key"] = self.api_key
+        payload = self._get(params)
+        counts = {} if payload is None else {r["term"]: r["count"] for r in payload["results"]}
+        path.write_text(json.dumps({"search": search, "field": field, "counts": counts}))
         return counts
 
     def _get(self, params):

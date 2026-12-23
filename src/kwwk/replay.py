@@ -18,14 +18,14 @@ import pandas as pd
 from . import gps as gps_mod
 from . import hmm as hmm_mod
 from .bcpnn import information_component
-from .contingency import add_cells, cumulative
+from .contingency import add_cells, adjust_background, cumulative
 from .cusum import cusum_statistic
 from .disproportionality import evans_signal, prr, ror
 
 
 def static_scores(counts):
     """PRR, ROR and IC on cumulative counts for every (pair, quarter)."""
-    cum = add_cells(cumulative(counts))
+    cum = add_cells(adjust_background(cumulative(counts)))
     out = cum[["pair_id", "period"]].copy()
     out["cum_a"] = cum["a"].to_numpy()
     out["cum_n_drug"] = cum["n_drug"].to_numpy()
@@ -66,6 +66,7 @@ def gps_by_quarter(static, pool_ids):
 def sequences(counts):
     """Per-pair observation sequences ``{pair_id: (quarters, a, expected)}``."""
     out = {}
+    counts = adjust_background(counts)
     for pid, block in counts.sort_values("period").groupby("pair_id", sort=False):
         expected = hmm_mod.expected_count(
             block["a"], block["n_drug"], block["n_event"], block["n_total"]
