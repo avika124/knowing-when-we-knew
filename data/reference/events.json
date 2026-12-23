@@ -343,5 +343,105 @@
       "Injection site nodule",
       "Injection site mass"
     ]
+  },
+  "interstitial_lung_disease": {
+    "label": "Lung inflammation",
+    "preferred_terms": [
+      "Interstitial lung disease",
+      "Pneumonitis",
+      "Organising pneumonia"
+    ]
+  },
+  "respiratory_depression": {
+    "label": "Respiratory depression",
+    "preferred_terms": [
+      "Respiratory depression",
+      "Respiratory failure",
+      "Acute respiratory failure",
+      "Respiratory arrest",
+      "Hypoventilation",
+      "Respiratory rate decreased"
+    ]
+  },
+  "differentiation_syndrome": {
+    "label": "Differentiation syndrome",
+    "preferred_terms": [
+      "Differentiation syndrome",
+      "Retinoic acid syndrome"
+    ]
+  },
+  "ms_worsening": {
+    "label": "Multiple sclerosis getting worse",
+    "preferred_terms": [
+      "Multiple sclerosis relapse",
+      "Central nervous system lesion",
+      "Secondary progressive multiple sclerosis"
+    ]
+  },
+  "fracture": {
+    "label": "Bone fracture",
+    "preferred_terms": [
+      "Fracture",
+      "Hip fracture",
+      "Femur fracture",
+      "Femoral neck fracture",
+      "Wrist fracture",
+      "Radius fracture",
+      "Ankle fracture",
+      "Foot fracture",
+      "Upper limb fracture",
+      "Lower limb fracture",
+      "Spinal fracture",
+      "Humerus fracture",
+      "Rib fracture"
+    ]
+  },
+  "herpes_zoster": {
+    "label": "Shingles",
+    "preferred_terms": [
+      "Herpes zoster",
+      "Ophthalmic herpes zoster",
+      "Herpes zoster disseminated"
+    ]
+  },
+  "retinal_abnormality": {
+    "label": "Retinal abnormality",
+    "preferred_terms": [
+      "Retinal pigmentation",
+      "Retinopathy",
+      "Maculopathy",
+      "Retinal disorder",
+      "Retinal dystrophy",
+      "Retinal pigment epitheliopathy",
+      "Retinal toxicity"
+    ]
+  },
+  "next_day_impairment": {
+    "label": "Impairment the next day",
+    "preferred_terms": [
+      "Impaired driving ability",
+      "Psychomotor skills impaired",
+      "Somnolence",
+      "Sedation",
+      "Hangover",
+      "Memory impairment",
+      "Coordination abnormal"
+    ]
+  },
+  "hepatitis_b_reactivation": {
+    "label": "Hepatitis B reactivation",
+    "preferred_terms": [
+      "Hepatitis B reactivation",
+      "Hepatitis B"
+    ]
+  },
+  "second_primary_malignancy": {
+    "label": "Second cancer",
+    "preferred_terms": [
+      "Second primary malignancy",
+      "Acute myeloid leukaemia",
+      "B-cell lymphoma",
+      "Hodgkin's disease"
+    ]
   }
 }

@@ -1,0 +1,361 @@
+[
+  {
+    "drug": "natalizumab",
+    "brand": "Tysabri",
+    "drug_terms": [
+      "natalizumab",
+      "tysabri"
+    ],
+    "event": "pml",
+    "action_date": "2006-06-01",
+    "action": "FDA allows sales again only under a risk programme for PML",
+    "approval_year": 2004,
+    "batch": 4,
+    "announced": "2010-02-05"
+  },
+  {
+    "drug": "lenalidomide",
+    "brand": "Revlimid",
+    "drug_terms": [
+      "lenalidomide",
+      "revlimid"
+    ],
+    "event": "second_primary_malignancy",
+    "action_date": "2011-04-08",
+    "action": "FDA safety review of new cancers in trials",
+    "approval_year": 2005,
+    "batch": 4,
+    "announced": "2011-04-08"
+  },
+  {
+    "drug": "dronedarone",
+    "brand": "Multaq",
+    "drug_terms": [
+      "dronedarone",
+      "multaq"
+    ],
+    "event": "ischaemic_cv_event",
+    "action_date": "2011-07-21",
+    "action": "FDA review after a trial stopped for deaths, strokes and heart failure",
+    "approval_year": 2009,
+    "batch": 4,
+    "announced": "2011-07-21"
+  },
+  {
+    "drug": "dronedarone",
+    "brand": "Multaq",
+    "drug_terms": [
+      "dronedarone",
+      "multaq"
+    ],
+    "event": "heart_failure",
+    "action_date": "2011-07-21",
+    "action": "FDA review after a trial stopped for deaths, strokes and heart failure",
+    "approval_year": 2009,
+    "batch": 4,
+    "announced": "2011-07-21"
+  },
+  {
+    "drug": "brentuximab vedotin",
+    "brand": "Adcetris",
+    "drug_terms": [
+      "brentuximab",
+      "adcetris"
+    ],
+    "event": "pml",
+    "action_date": "2012-01-13",
+    "action": "Boxed warning for PML",
+    "approval_year": 2011,
+    "batch": 4,
+    "announced": "2012-01-13"
+  },
+  {
+    "drug": "dabigatran",
+    "brand": "Pradaxa",
+    "drug_terms": [
+      "dabigatran",
+      "pradaxa"
+    ],
+    "event": "ischaemic_cv_event",
+    "action_date": "2012-12-19",
+    "action": "FDA warning on strokes and heart attacks with mechanical heart valves",
+    "approval_year": 2010,
+    "batch": 4,
+    "announced": "2012-12-19"
+  },
+  {
+    "drug": "ezogabine",
+    "brand": "Potiga",
+    "drug_terms": [
+      "ezogabine",
+      "potiga",
+      "retigabine",
+      "trobalt"
+    ],
+    "event": "retinal_abnormality",
+    "action_date": "2013-04-26",
+    "action": "FDA warning on pigment changes in the retina",
+    "approval_year": 2011,
+    "batch": 4,
+    "announced": "2013-04-26"
+  },
+  {
+    "drug": "fingolimod",
+    "brand": "Gilenya",
+    "drug_terms": [
+      "fingolimod",
+      "gilenya"
+    ],
+    "event": "pml",
+    "action_date": "2013-08-29",
+    "action": "FDA investigation of a case of PML",
+    "approval_year": 2010,
+    "batch": 4,
+    "announced": "2013-08-29"
+  },
+  {
+    "drug": "ofatumumab",
+    "brand": "Arzerra",
+    "drug_terms": [
+      "ofatumumab",
+      "arzerra"
+    ],
+    "event": "hepatitis_b_reactivation",
+    "action_date": "2013-09-25",
+    "action": "Boxed warning for hepatitis B reactivation",
+    "approval_year": 2009,
+    "batch": 4,
+    "announced": "2013-09-25"
+  },
+  {
+    "drug": "clobazam",
+    "brand": "Onfi",
+    "drug_terms": [
+      "clobazam",
+      "onfi",
+      "sympazan",
+      "frisium"
+    ],
+    "event": "severe_cutaneous_reaction",
+    "action_date": "2013-12-03",
+    "action": "FDA warning on serious skin reactions",
+    "approval_year": 2011,
+    "batch": 4,
+    "announced": "2013-12-03"
+  },
+  {
+    "drug": "eszopiclone",
+    "brand": "Lunesta",
+    "drug_terms": [
+      "eszopiclone",
+      "lunesta"
+    ],
+    "event": "next_day_impairment",
+    "action_date": "2014-05-15",
+    "action": "FDA warning on impairment the next day, with a lower starting dose",
+    "approval_year": 2004,
+    "batch": 4,
+    "announced": "2014-05-15"
+  },
+  {
+    "drug": "ingenol mebutate",
+    "brand": "Picato",
+    "drug_terms": [
+      "ingenol",
+      "picato"
+    ],
+    "event": "hypersensitivity",
+    "action_date": "2015-08-21",
+    "action": "FDA warning on severe allergic reactions",
+    "approval_year": 2012,
+    "batch": 4,
+    "announced": "2015-08-21"
+  },
+  {
+    "drug": "ingenol mebutate",
+    "brand": "Picato",
+    "drug_terms": [
+      "ingenol",
+      "picato"
+    ],
+    "event": "herpes_zoster",
+    "action_date": "2015-08-21",
+    "action": "FDA warning on shingles",
+    "approval_year": 2012,
+    "batch": 4,
+    "announced": "2015-08-21"
+  },
+  {
+    "drug": "canagliflozin",
+    "brand": "Invokana",
+    "drug_terms": [
+      "canagliflozin",
+      "invokana",
+      "invokamet"
+    ],
+    "event": "fracture",
+    "action_date": "2015-09-10",
+    "action": "FDA strengthens the warning on bone fractures",
+    "approval_year": 2013,
+    "batch": 4,
+    "announced": "2015-09-10"
+  },
+  {
+    "drug": "alogliptin",
+    "brand": "Nesina",
+    "drug_terms": [
+      "alogliptin",
+      "nesina",
+      "kazano",
+      "oseni"
+    ],
+    "event": "heart_failure",
+    "action_date": "2016-04-05",
+    "action": "FDA adds a warning on heart failure",
+    "approval_year": 2013,
+    "batch": 4,
+    "announced": "2016-04-05"
+  },
+  {
+    "drug": "dapagliflozin",
+    "brand": "Farxiga",
+    "drug_terms": [
+      "dapagliflozin",
+      "farxiga",
+      "forxiga",
+      "xigduo"
+    ],
+    "event": "acute_renal_failure",
+    "action_date": "2016-06-14",
+    "action": "FDA strengthens the kidney warning",
+    "approval_year": 2014,
+    "batch": 4,
+    "announced": "2016-06-14"
+  },
+  {
+    "drug": "eluxadoline",
+    "brand": "Viberzi",
+    "drug_terms": [
+      "eluxadoline",
+      "viberzi"
+    ],
+    "event": "pancreatitis",
+    "action_date": "2017-03-15",
+    "action": "FDA warning on pancreatitis in patients without a gallbladder",
+    "approval_year": 2015,
+    "batch": 4,
+    "announced": "2017-03-15"
+  },
+  {
+    "drug": "fingolimod",
+    "brand": "Gilenya",
+    "drug_terms": [
+      "fingolimod",
+      "gilenya"
+    ],
+    "event": "ms_worsening",
+    "action_date": "2018-11-20",
+    "action": "FDA warning on multiple sclerosis getting worse after stopping",
+    "approval_year": 2010,
+    "batch": 4,
+    "announced": "2018-11-20"
+  },
+  {
+    "drug": "enasidenib",
+    "brand": "Idhifa",
+    "drug_terms": [
+      "enasidenib",
+      "idhifa"
+    ],
+    "event": "differentiation_syndrome",
+    "action_date": "2018-11-29",
+    "action": "FDA warning that differentiation syndrome is being missed",
+    "approval_year": 2017,
+    "batch": 4,
+    "announced": "2018-11-29"
+  },
+  {
+    "drug": "elbasvir",
+    "brand": "Zepatier",
+    "drug_terms": [
+      "elbasvir",
+      "zepatier"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2019-08-28",
+    "action": "FDA warning on serious liver injury",
+    "approval_year": 2016,
+    "batch": 4,
+    "announced": "2019-08-28"
+  },
+  {
+    "drug": "voxilaprevir",
+    "brand": "Vosevi",
+    "drug_terms": [
+      "voxilaprevir",
+      "vosevi"
+    ],
+    "event": "acute_liver_injury",
+    "action_date": "2019-08-28",
+    "action": "FDA warning on serious liver injury",
+    "approval_year": 2017,
+    "batch": 4,
+    "announced": "2019-08-28"
+  },
+  {
+    "drug": "palbociclib",
+    "brand": "Ibrance",
+    "drug_terms": [
+      "palbociclib",
+      "ibrance"
+    ],
+    "event": "interstitial_lung_disease",
+    "action_date": "2019-09-13",
+    "action": "FDA warning on severe lung inflammation",
+    "approval_year": 2015,
+    "batch": 4,
+    "announced": "2019-09-13"
+  },
+  {
+    "drug": "ribociclib",
+    "brand": "Kisqali",
+    "drug_terms": [
+      "ribociclib",
+      "kisqali"
+    ],
+    "event": "interstitial_lung_disease",
+    "action_date": "2019-09-13",
+    "action": "FDA warning on severe lung inflammation",
+    "approval_year": 2017,
+    "batch": 4,
+    "announced": "2019-09-13"
+  },
+  {
+    "drug": "abemaciclib",
+    "brand": "Verzenio",
+    "drug_terms": [
+      "abemaciclib",
+      "verzenio"
+    ],
+    "event": "interstitial_lung_disease",
+    "action_date": "2019-09-13",
+    "action": "FDA warning on severe lung inflammation",
+    "approval_year": 2017,
+    "batch": 4,
+    "announced": "2019-09-13"
+  },
+  {
+    "drug": "pregabalin",
+    "brand": "Lyrica",
+    "drug_terms": [
+      "pregabalin",
+      "lyrica"
+    ],
+    "event": "respiratory_depression",
+    "action_date": "2019-12-19",
+    "action": "FDA warning on serious breathing problems",
+    "approval_year": 2004,
+    "batch": 4,
+    "announced": "2019-12-19"
+  }
+]

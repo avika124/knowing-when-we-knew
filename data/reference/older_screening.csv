@@ -1,0 +1,80 @@
+announced,announcement,decision,note
+2019-12-19,"Gabapentin and pregabalin, breathing",in,pregabalin only; gabapentin was approved before 2004
+2019-09-13,"Ibrance, Kisqali and Verzenio, lung inflammation",in,three pairs
+2019-08-28,"Mavyret, Zepatier and Vosevi, liver injury",in,Zepatier and Vosevi; the Mavyret pair is already used
+2019-07-26,"Xeljanz (tofacitinib), blood clots",out,pair already used
+2019-02-25,"Xeljanz (tofacitinib), blood clots",out,pair already used
+2019-02-21,"Uloric (febuxostat), death",out,pair already used
+2018-11-29,"Idhifa (enasidenib), differentiation syndrome",in,
+2018-11-29,"Lemtrada (alemtuzumab), stroke",out,first approved in 2001 as Campath
+2018-11-20,"Gilenya (fingolimod), worse disease after stopping",in,
+2018-05-18,"Dolutegravir, neural tube defects",out,pair already used
+2018-02-01,"Ocaliva (obeticholic acid), dosing and liver injury",out,pair already used
+2017-11-15,"Uloric (febuxostat), death",out,pair already used
+2017-09-21,"Ocaliva (obeticholic acid), liver injury",out,pair already used
+2017-05-16,"Canagliflozin, amputation",out,pair already used
+2017-03-15,"Viberzi (eluxadoline), pancreatitis",in,
+2016-12-16,"Chantix (varenicline), mental health",out,pair already used
+2016-06-14,"Canagliflozin and dapagliflozin, kidney injury",in,dapagliflozin; the canagliflozin pair is already used
+2016-05-18,"Canagliflozin, amputation",out,pair already used
+2016-05-02,"Brintellix (vortioxetine), name confusion",out,no adverse event
+2016-04-05,"Saxagliptin and alogliptin, heart failure",in,alogliptin; the saxagliptin pair is already used
+2016-01-04,"Noxafil (posaconazole), dosing errors",out,no adverse event
+2015-10-22,"Viekira Pak and Technivie, liver injury",out,pair already used (ombitasvir)
+2015-09-22,"Avycaz, dosing errors",out,no adverse event
+2015-09-10,"Canagliflozin, bone fracture",in,
+2015-08-21,"Picato (ingenol mebutate), allergy and shingles",in,two pairs
+2015-08-04,"Gilenya (fingolimod), PML",in,"dated by the first communication, 2013-08-29"
+2015-07-30,"Brintellix (vortioxetine), name confusion",out,no adverse event
+2015-06-16,"Potiga (ezogabine), retina and skin",in,"retina, dated by the first communication, 2013-04-26"
+2015-05-20,"Zerbaxa, dosing errors",out,no adverse event
+2015-03-30,"Feraheme (ferumoxytol), allergy",out,pair already used
+2015-03-24,"Sofosbuvir with amiodarone, slow heart rate",out,pair already used
+2015-03-09,"Chantix (varenicline), seizures",out,pair already used
+2014-11-25,"Tecfidera (dimethyl fumarate), PML",out,pair already used
+2014-05-15,"Lunesta (eszopiclone), impairment the next day",in,
+2014-05-13,"Pradaxa (dabigatran), compared with warfarin",out,"a lower risk, not a warning"
+2014-03-06,"Doribax (doripenem), death",out,"death, no specific adverse event"
+2014-02-11,"Saxagliptin, heart failure",out,pair already used
+2013-12-20,"Iclusig (ponatinib), blood clots",out,pair already used
+2013-12-03,"Onfi (clobazam), skin reactions",in,
+2013-11-20,"Lexiscan (regadenoson), heart attack",out,pair already used
+2013-11-05,"Iclusig (ponatinib), blood clots",out,pair already used
+2013-10-31,"Potiga (ezogabine), retina and skin",in,same pair as 2013-04-26
+2013-10-11,"Iclusig (ponatinib), blood clots",out,pair already used
+2013-09-27,"Tygacil (tigecycline), death",out,"death, no specific adverse event"
+2013-09-25,"Arzerra (ofatumumab) and Rituxan, hepatitis B",in,ofatumumab only; rituximab was approved before 2004
+2013-08-29,"Gilenya (fingolimod), PML",in,
+2013-05-06,"Kadcyla, name confusion",out,no adverse event
+2013-04-30,"Samsca (tolvaptan), liver injury",out,pair already used
+2013-04-26,"Potiga (ezogabine), retina and skin",in,retina; the skin pair is already used
+2013-02-26,"Sensipar (cinacalcet), death in a child",out,"death, no specific adverse event"
+2012-12-19,"Pradaxa (dabigatran), mechanical heart valves",in,the FDA names strokes and heart attacks
+2012-12-19,"Incivek (telaprevir), skin reactions",out,pair already used
+2012-12-12,"Chantix (varenicline), heart events",out,pair already used
+2012-07-23,"Ampyra (dalfampridine), seizures",out,pair already used
+2012-05-14,"Gilenya (fingolimod), heart monitoring",out,pair already used
+2012-05-07,"Revlimid (lenalidomide), new cancers",in,"dated by the first communication, 2011-04-08"
+2012-04-26,"Victrelis (boceprevir), interactions",out,no adverse event
+2012-04-20,"Aliskiren, kidney and potassium",out,pair already used
+2012-01-20,"Tysabri (natalizumab), PML",in,same pair as 2010-02-05
+2012-01-13,"Adcetris (brentuximab vedotin), PML",in,
+2011-12-20,"Gilenya (fingolimod), death after first dose",out,pair already used
+2011-12-19,"Multaq (dronedarone), heart events",in,same pairs as 2011-07-21
+2011-12-07,"Pradaxa (dabigatran), bleeding",out,pair already used
+2011-12-06,"Nplate and Promacta, risk programmes",out,a programme eased
+2011-11-09,"Trilipix (fenofibric acid), trial results",out,no adverse event
+2011-10-24,"Chantix (varenicline), mental health",out,pair already used
+2011-10-11,"Sprycel (dasatinib), pulmonary hypertension",out,pair already used
+2011-09-01,"Saphris (asenapine), allergy",out,pair already used
+2011-07-22,"Chantix (varenicline), label update",out,pair already used
+2011-07-21,"Multaq (dronedarone), heart events",in,"two pairs, stroke and heart failure"
+2011-06-16,"Chantix (varenicline), heart events",out,pair already used
+2011-04-22,"Tysabri (natalizumab), PML",in,same pair as 2010-02-05
+2011-04-08,"Revlimid (lenalidomide), new cancers",in,
+2011-03-29,"Pradaxa (dabigatran), storage",out,no adverse event
+2011-03-04,"Letairis (ambrisentan), liver warning",out,a warning removed
+2011-01-14,"Multaq (dronedarone), liver injury",out,pair already used
+2010-09-01,"Tygacil (tigecycline), death",out,"death, no specific adverse event"
+2010-07-08,"Qualaquin (quinine), blood reactions",out,approved in 2005 but sold for decades before
+2010-02-05,"Tysabri (natalizumab), PML",in,dated by the return to sale in June 2006 that the page names
