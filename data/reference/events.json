@@ -282,5 +282,66 @@
       "Cardiac arrest",
       "Cardio-respiratory arrest"
     ]
+  },
+  "cancer": {
+    "label": "Cancer",
+    "preferred_terms": [
+      "Neoplasm malignant",
+      "Lung neoplasm malignant",
+      "Lung cancer metastatic",
+      "Lymphoma",
+      "Breast cancer",
+      "Colon cancer",
+      "Colorectal cancer",
+      "Pancreatic carcinoma",
+      "Prostate cancer",
+      "Malignant melanoma",
+      "Renal cancer",
+      "Metastases to liver"
+    ]
+  },
+  "hypocalcaemia": {
+    "label": "Low blood calcium",
+    "preferred_terms": [
+      "Hypocalcaemia",
+      "Blood calcium decreased"
+    ]
+  },
+  "dress": {
+    "label": "DRESS",
+    "preferred_terms": [
+      "Drug reaction with eosinophilia and systemic symptoms",
+      "Drug rash with eosinophilia and systemic symptoms"
+    ]
+  },
+  "pruritus": {
+    "label": "Severe itching",
+    "preferred_terms": [
+      "Pruritus",
+      "Pruritus generalised"
+    ]
+  },
+  "aria": {
+    "label": "Brain swelling on MRI (ARIA)",
+    "preferred_terms": [
+      "Amyloid related imaging abnormality-oedema/effusion",
+      "Amyloid related imaging abnormalities",
+      "Brain oedema",
+      "Vasogenic cerebral oedema"
+    ]
+  },
+  "hypophosphataemia": {
+    "label": "Low blood phosphate",
+    "preferred_terms": [
+      "Hypophosphataemia",
+      "Blood phosphorus decreased"
+    ]
+  },
+  "injection_site_nodule": {
+    "label": "Injection site nodules or masses",
+    "preferred_terms": [
+      "Injection site nodule",
+      "Injection site mass"
+    ]
   }
 }

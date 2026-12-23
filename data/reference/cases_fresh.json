@@ -1,0 +1,183 @@
+[
+ {
+  "drug": "lorcaserin",
+  "brand": "Belviq",
+  "drug_terms": [
+   "lorcaserin",
+   "belviq"
+  ],
+  "event": "cancer",
+  "action_date": "2020-01-14",
+  "action": "FDA alert on possible cancer risk in a safety trial",
+  "tier": "post2004",
+  "evidence": "trial",
+  "approval_year": 2012,
+  "batch": 3,
+  "announced": "2020-01-14"
+ },
+ {
+  "drug": "tofacitinib",
+  "brand": "Xeljanz",
+  "drug_terms": [
+   "tofacitinib",
+   "xeljanz"
+  ],
+  "event": "ischaemic_cv_event",
+  "action_date": "2021-02-04",
+  "action": "FDA alert on serious heart-related problems in a safety trial",
+  "tier": "post2004",
+  "evidence": "trial",
+  "approval_year": 2012,
+  "batch": 3,
+  "announced": "2021-02-04"
+ },
+ {
+  "drug": "tofacitinib",
+  "brand": "Xeljanz",
+  "drug_terms": [
+   "tofacitinib",
+   "xeljanz"
+  ],
+  "event": "cancer",
+  "action_date": "2021-02-04",
+  "action": "FDA alert on cancer in a safety trial",
+  "tier": "post2004",
+  "evidence": "trial",
+  "approval_year": 2012,
+  "batch": 3,
+  "announced": "2021-02-04"
+ },
+ {
+  "drug": "denosumab",
+  "brand": "Prolia",
+  "drug_terms": [
+   "denosumab",
+   "prolia"
+  ],
+  "event": "hypocalcaemia",
+  "action_date": "2022-11-22",
+  "action": "FDA investigation of severe hypocalcaemia in patients on dialysis",
+  "tier": "post2004",
+  "evidence": "trial",
+  "approval_year": 2010,
+  "batch": 3,
+  "announced": "2024-01-19"
+ },
+ {
+  "drug": "clobazam",
+  "brand": "Onfi",
+  "drug_terms": [
+   "clobazam",
+   "onfi",
+   "sympazan",
+   "frisium"
+  ],
+  "event": "dress",
+  "action_date": "2023-11-28",
+  "action": "FDA warning on DRESS after 10 reports",
+  "tier": "post2004",
+  "evidence": "reports",
+  "approval_year": 2011,
+  "batch": 3,
+  "announced": "2023-11-28"
+ },
+ {
+  "drug": "fezolinetant",
+  "brand": "Veozah",
+  "drug_terms": [
+   "fezolinetant",
+   "veozah",
+   "veoza"
+  ],
+  "event": "acute_liver_injury",
+  "action_date": "2024-09-12",
+  "action": "FDA warning on serious liver injury after a postmarketing report",
+  "tier": "post2004",
+  "evidence": "reports",
+  "approval_year": 2023,
+  "batch": 3,
+  "announced": "2024-09-12"
+ },
+ {
+  "drug": "levocetirizine",
+  "brand": "Xyzal",
+  "drug_terms": [
+   "levocetirizine",
+   "xyzal"
+  ],
+  "event": "pruritus",
+  "action_date": "2025-05-16",
+  "action": "FDA warning on severe itching after stopping, 209 reports with cetirizine",
+  "tier": "post2004",
+  "evidence": "reports",
+  "approval_year": 2007,
+  "batch": 3,
+  "announced": "2025-05-16"
+ },
+ {
+  "drug": "lecanemab",
+  "brand": "Leqembi",
+  "drug_terms": [
+   "lecanemab",
+   "leqembi"
+  ],
+  "event": "aria",
+  "action_date": "2025-08-28",
+  "action": "FDA advice on earlier MRI after 101 reports of serious ARIA-E",
+  "tier": "post2004",
+  "evidence": "reports",
+  "approval_year": 2023,
+  "batch": 3,
+  "announced": "2025-08-28"
+ },
+ {
+  "drug": "avacopan",
+  "brand": "Tavneos",
+  "drug_terms": [
+   "avacopan",
+   "tavneos"
+  ],
+  "event": "acute_liver_injury",
+  "action_date": "2026-03-31",
+  "action": "FDA alert on serious liver injury after 76 reports",
+  "tier": "post2004",
+  "evidence": "reports",
+  "approval_year": 2021,
+  "batch": 3,
+  "announced": "2026-03-31"
+ },
+ {
+  "drug": "ferric carboxymaltose",
+  "brand": "Injectafer",
+  "drug_terms": [
+   "ferric carboxymaltose",
+   "injectafer",
+   "ferinject"
+  ],
+  "event": "hypophosphataemia",
+  "action_date": "2020-02-01",
+  "action": "FDA added a warning on low phosphate to the label (February 2020)",
+  "tier": "post2004",
+  "evidence": "reports",
+  "approval_year": 2013,
+  "batch": 3,
+  "announced": "2026-09-01"
+ },
+ {
+  "drug": "deoxycholic acid",
+  "brand": "Kybella",
+  "drug_terms": [
+   "deoxycholic acid",
+   "kybella",
+   "belkyra"
+  ],
+  "event": "injection_site_nodule",
+  "action_date": "2026-09-15",
+  "action": "FDA label change on injection site nodules and masses after 117 reports",
+  "tier": "post2004",
+  "evidence": "reports",
+  "approval_year": 2015,
+  "batch": 3,
+  "announced": "2026-09-15"
+ }
+]
