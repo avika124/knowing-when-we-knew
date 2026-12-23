@@ -1,0 +1,1241 @@
+method,pair_id,case,first_alarm,months_in_alarm,lead_months,settings
+BCPNN,acarbose__acute_mi,False,,0,,walk-forward
+BCPNN,acarbose__acute_renal_failure,False,2007-02,138,,walk-forward
+BCPNN,acarbose__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,acetazolamide__acute_mi,False,,0,,walk-forward
+BCPNN,adenosine__acute_liver_injury,False,,0,,walk-forward
+BCPNN,adenosine__acute_renal_failure,False,,0,,walk-forward
+BCPNN,adenosine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,almotriptan__acute_liver_injury,False,,0,,walk-forward
+BCPNN,almotriptan__acute_renal_failure,False,,0,,walk-forward
+BCPNN,benzonatate__acute_liver_injury,False,,0,,walk-forward
+BCPNN,benzonatate__acute_mi,False,,0,,walk-forward
+BCPNN,benzonatate__acute_renal_failure,False,2018-06,19,,walk-forward
+BCPNN,benzonatate__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,bromfenac__acute_mi,False,,0,,walk-forward
+BCPNN,bromfenac__acute_renal_failure,False,,0,,walk-forward
+BCPNN,bromfenac__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,chlorazepate__acute_mi,False,,0,,walk-forward
+BCPNN,chlorazepate__acute_renal_failure,False,2005-01,8,,walk-forward
+BCPNN,chlorazepate__upper_gi_bleed,False,2005-01,16,,walk-forward
+BCPNN,clozapine__acute_renal_failure,False,,0,,walk-forward
+BCPNN,darifenacin__acute_mi,False,,0,,walk-forward
+BCPNN,darifenacin__acute_renal_failure,False,,0,,walk-forward
+BCPNN,darifenacin__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,dicyclomine__acute_liver_injury,False,,0,,walk-forward
+BCPNN,dicyclomine__acute_mi,False,,0,,walk-forward
+BCPNN,dicyclomine__acute_renal_failure,False,2019-04,9,,walk-forward
+BCPNN,dicyclomine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,didanosine__acute_mi,False,,0,,walk-forward
+BCPNN,droperidol__acute_liver_injury,False,,0,,walk-forward
+BCPNN,droperidol__acute_mi,False,,0,,walk-forward
+BCPNN,droperidol__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,eletriptan__acute_renal_failure,False,,0,,walk-forward
+BCPNN,ergotamine__acute_liver_injury,False,,0,,walk-forward
+BCPNN,ergotamine__acute_renal_failure,False,,0,,walk-forward
+BCPNN,ergotamine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,flavoxate__acute_liver_injury,False,,0,,walk-forward
+BCPNN,flavoxate__acute_mi,False,,0,,walk-forward
+BCPNN,flavoxate__acute_renal_failure,False,,0,,walk-forward
+BCPNN,flutamide__acute_mi,False,,0,,walk-forward
+BCPNN,flutamide__acute_renal_failure,False,,0,,walk-forward
+BCPNN,fluticasone__acute_liver_injury,False,,0,,walk-forward
+BCPNN,fluticasone__acute_mi,False,,0,,walk-forward
+BCPNN,fluticasone__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,frovatriptan__acute_renal_failure,False,,0,,walk-forward
+BCPNN,gatifloxacin__acute_liver_injury,False,,0,,walk-forward
+BCPNN,gatifloxacin__acute_mi,False,,0,,walk-forward
+BCPNN,gatifloxacin__acute_renal_failure,False,,0,,walk-forward
+BCPNN,hyoscyamine__acute_liver_injury,False,,0,,walk-forward
+BCPNN,hyoscyamine__acute_mi,False,,0,,walk-forward
+BCPNN,hyoscyamine__acute_renal_failure,False,,0,,walk-forward
+BCPNN,hyoscyamine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,lamivudine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,lipase__acute_liver_injury,False,,0,,walk-forward
+BCPNN,lipase__acute_mi,False,,0,,walk-forward
+BCPNN,lipase__acute_renal_failure,False,,0,,walk-forward
+BCPNN,lipase__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,loratadine__acute_mi,False,,0,,walk-forward
+BCPNN,loratadine__acute_renal_failure,False,,0,,walk-forward
+BCPNN,loratadine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,methocarbamol__acute_mi,False,2005-12,19,,walk-forward
+BCPNN,methocarbamol__acute_renal_failure,False,,0,,walk-forward
+BCPNN,methocarbamol__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,miconazole__acute_liver_injury,False,,0,,walk-forward
+BCPNN,miconazole__acute_mi,False,,0,,walk-forward
+BCPNN,miconazole__acute_renal_failure,False,,0,,walk-forward
+BCPNN,miconazole__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,neostigmine__acute_liver_injury,False,2005-01,63,,walk-forward
+BCPNN,neostigmine__acute_renal_failure,False,,0,,walk-forward
+BCPNN,neostigmine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,nortriptyline__acute_renal_failure,False,,0,,walk-forward
+BCPNN,oxybutynin__acute_liver_injury,False,,0,,walk-forward
+BCPNN,oxybutynin__acute_mi,False,,0,,walk-forward
+BCPNN,oxybutynin__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,paromomycin__acute_liver_injury,False,,0,,walk-forward
+BCPNN,paromomycin__acute_mi,False,,0,,walk-forward
+BCPNN,paromomycin__acute_renal_failure,False,,0,,walk-forward
+BCPNN,paromomycin__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,phentolamine__acute_liver_injury,False,,0,,walk-forward
+BCPNN,phentolamine__acute_renal_failure,False,,0,,walk-forward
+BCPNN,phentolamine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,primidone__acute_liver_injury,False,,0,,walk-forward
+BCPNN,primidone__acute_mi,False,,0,,walk-forward
+BCPNN,primidone__acute_renal_failure,False,,0,,walk-forward
+BCPNN,propantheline__acute_liver_injury,False,,0,,walk-forward
+BCPNN,propantheline__acute_mi,False,,0,,walk-forward
+BCPNN,propantheline__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,rizatriptan__acute_renal_failure,False,,0,,walk-forward
+BCPNN,rosiglitazone__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,salmeterol__acute_liver_injury,False,,0,,walk-forward
+BCPNN,salmeterol__acute_mi,False,,0,,walk-forward
+BCPNN,salmeterol__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,simethicone__acute_mi,False,,0,,walk-forward
+BCPNN,simethicone__acute_renal_failure,False,2018-04,21,,walk-forward
+BCPNN,simethicone__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,sucralfate__acute_liver_injury,False,2005-03,7,,walk-forward
+BCPNN,sucralfate__acute_mi,False,,0,,walk-forward
+BCPNN,sucralfate__upper_gi_bleed,False,2005-01,180,,walk-forward
+BCPNN,terbinafine__acute_mi,False,,0,,walk-forward
+BCPNN,terbinafine__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,tetrahydrocannabinol__acute_liver_injury,False,,0,,walk-forward
+BCPNN,tetrahydrocannabinol__acute_mi,False,,0,,walk-forward
+BCPNN,tetrahydrocannabinol__acute_renal_failure,False,2010-01,3,,walk-forward
+BCPNN,tetrahydrocannabinol__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,thiothixene__acute_mi,False,,0,,walk-forward
+BCPNN,thiothixene__acute_renal_failure,False,,0,,walk-forward
+BCPNN,thiothixene__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,tinidazole__acute_liver_injury,False,,0,,walk-forward
+BCPNN,tinidazole__acute_mi,False,,0,,walk-forward
+BCPNN,tinidazole__acute_renal_failure,False,,0,,walk-forward
+BCPNN,tinidazole__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,tipranavir__acute_mi,False,,0,,walk-forward
+BCPNN,urea__acute_mi,False,,0,,walk-forward
+BCPNN,urea__acute_renal_failure,False,,0,,walk-forward
+BCPNN,urea__upper_gi_bleed,False,,0,,walk-forward
+BCPNN,zafirlukast__acute_mi,False,,0,,walk-forward
+BCPNN,zafirlukast__acute_renal_failure,False,,0,,walk-forward
+BCPNN,rosiglitazone__acute_mi,True,2009-03,130,-22.37,walk-forward
+BCPNN,rofecoxib__acute_mi,True,2005-01,180,-4.07,walk-forward
+BCPNN,tegaserod__ischaemic_cv_event,True,,0,,walk-forward
+BCPNN,pergolide__cardiac_valve_disease,True,2005-01,180,25.82,walk-forward
+BCPNN,exenatide__pancreatitis,True,2005-11,128,22.47,walk-forward
+BCPNN,varenicline__suicidality,True,2007-12,145,-1.38,walk-forward
+BCPNN,sitagliptin__pancreatitis,True,2009-08,124,0.79,walk-forward
+BCPNN,dronedarone__acute_liver_injury,True,2011-02,107,-1.51,walk-forward
+BCPNN,dabigatran__haemorrhage,True,2008-08,130,39.16,walk-forward
+BCPNN,fingolimod__bradyarrhythmia,True,2011-03,105,8.64,walk-forward
+BCPNN,dalfampridine__seizure,True,2010-08,66,22.7,walk-forward
+BCPNN,telaprevir__severe_cutaneous_reaction,True,2011-11,91,12.62,walk-forward
+BCPNN,ezogabine__pigmentation,True,2013-06,79,-2.17,walk-forward
+BCPNN,ponatinib__vascular_occlusion,True,,0,,walk-forward
+BCPNN,saxagliptin__heart_failure,True,2018-04,21,-50.6,walk-forward
+BCPNN,canagliflozin__ketoacidosis,True,2013-07,78,21.42,walk-forward
+BCPNN,dolutegravir__neural_tube_defect,True,2018-08,16,-3.48,walk-forward
+BCPNN,canagliflozin__fournier_gangrene,True,2018-09,16,-1.08,walk-forward
+BCPNN,tofacitinib__venous_thromboembolism,True,,0,,walk-forward
+BCPNN,telithromycin__acute_liver_injury,True,2006-06,163,-5.32,walk-forward
+BCPNN,exenatide__acute_renal_failure,True,,0,,walk-forward
+BCPNN,varenicline__ischaemic_cv_event,True,,0,,walk-forward
+BCPNN,asenapine__hypersensitivity,True,,0,,walk-forward
+BCPNN,dasatinib__pulmonary_hypertension,True,2011-12,97,-2.69,walk-forward
+BCPNN,aliskiren__renal_or_hyperkalaemia,True,2010-05,116,22.64,walk-forward
+BCPNN,peginesatide__hypersensitivity,True,2013-01,84,0.72,walk-forward
+BCPNN,tolvaptan__acute_liver_injury,True,2015-11,50,-31.05,walk-forward
+BCPNN,regadenoson__acute_mi,True,,0,,walk-forward
+BCPNN,dimethyl_fumarate__pml,True,,0,,walk-forward
+BCPNN,varenicline__seizure,True,,0,,walk-forward
+BCPNN,sofosbuvir__bradyarrhythmia,True,,0,,walk-forward
+BCPNN,ferumoxytol__hypersensitivity,True,2010-02,119,60.94,walk-forward
+BCPNN,sitagliptin__arthralgia,True,,0,,walk-forward
+BCPNN,ombitasvir__acute_liver_injury,True,,0,,walk-forward
+BCPNN,canagliflozin__amputation,True,2016-07,42,-2.46,walk-forward
+BCPNN,canagliflozin__acute_renal_failure,True,2013-11,49,30.42,walk-forward
+BCPNN,obeticholic_acid__acute_liver_injury,True,,0,,walk-forward
+BCPNN,febuxostat__cardiac_death,True,,0,,walk-forward
+BCPNN,glecaprevir__acute_liver_injury,True,,0,,walk-forward
+PRR,acarbose__acute_mi,False,,0,,walk-forward
+PRR,acarbose__acute_renal_failure,False,2007-01,147,,walk-forward
+PRR,acarbose__upper_gi_bleed,False,,0,,walk-forward
+PRR,acetazolamide__acute_mi,False,,0,,walk-forward
+PRR,adenosine__acute_liver_injury,False,,0,,walk-forward
+PRR,adenosine__acute_renal_failure,False,,0,,walk-forward
+PRR,adenosine__upper_gi_bleed,False,,0,,walk-forward
+PRR,almotriptan__acute_liver_injury,False,,0,,walk-forward
+PRR,almotriptan__acute_renal_failure,False,,0,,walk-forward
+PRR,benzonatate__acute_liver_injury,False,,0,,walk-forward
+PRR,benzonatate__acute_mi,False,,0,,walk-forward
+PRR,benzonatate__acute_renal_failure,False,2018-06,19,,walk-forward
+PRR,benzonatate__upper_gi_bleed,False,,0,,walk-forward
+PRR,bromfenac__acute_mi,False,,0,,walk-forward
+PRR,bromfenac__acute_renal_failure,False,,0,,walk-forward
+PRR,bromfenac__upper_gi_bleed,False,,0,,walk-forward
+PRR,chlorazepate__acute_mi,False,,0,,walk-forward
+PRR,chlorazepate__acute_renal_failure,False,2005-01,5,,walk-forward
+PRR,chlorazepate__upper_gi_bleed,False,2005-01,19,,walk-forward
+PRR,clozapine__acute_renal_failure,False,,0,,walk-forward
+PRR,darifenacin__acute_mi,False,,0,,walk-forward
+PRR,darifenacin__acute_renal_failure,False,,0,,walk-forward
+PRR,darifenacin__upper_gi_bleed,False,,0,,walk-forward
+PRR,dicyclomine__acute_liver_injury,False,,0,,walk-forward
+PRR,dicyclomine__acute_mi,False,,0,,walk-forward
+PRR,dicyclomine__acute_renal_failure,False,2019-04,9,,walk-forward
+PRR,dicyclomine__upper_gi_bleed,False,,0,,walk-forward
+PRR,didanosine__acute_mi,False,,0,,walk-forward
+PRR,droperidol__acute_liver_injury,False,,0,,walk-forward
+PRR,droperidol__acute_mi,False,,0,,walk-forward
+PRR,droperidol__upper_gi_bleed,False,,0,,walk-forward
+PRR,eletriptan__acute_renal_failure,False,,0,,walk-forward
+PRR,ergotamine__acute_liver_injury,False,,0,,walk-forward
+PRR,ergotamine__acute_renal_failure,False,,0,,walk-forward
+PRR,ergotamine__upper_gi_bleed,False,,0,,walk-forward
+PRR,flavoxate__acute_liver_injury,False,2006-06,51,,walk-forward
+PRR,flavoxate__acute_mi,False,,0,,walk-forward
+PRR,flavoxate__acute_renal_failure,False,,0,,walk-forward
+PRR,flutamide__acute_mi,False,,0,,walk-forward
+PRR,flutamide__acute_renal_failure,False,,0,,walk-forward
+PRR,fluticasone__acute_liver_injury,False,,0,,walk-forward
+PRR,fluticasone__acute_mi,False,,0,,walk-forward
+PRR,fluticasone__upper_gi_bleed,False,,0,,walk-forward
+PRR,frovatriptan__acute_renal_failure,False,,0,,walk-forward
+PRR,gatifloxacin__acute_liver_injury,False,,0,,walk-forward
+PRR,gatifloxacin__acute_mi,False,,0,,walk-forward
+PRR,gatifloxacin__acute_renal_failure,False,,0,,walk-forward
+PRR,hyoscyamine__acute_liver_injury,False,,0,,walk-forward
+PRR,hyoscyamine__acute_mi,False,,0,,walk-forward
+PRR,hyoscyamine__acute_renal_failure,False,,0,,walk-forward
+PRR,hyoscyamine__upper_gi_bleed,False,,0,,walk-forward
+PRR,lamivudine__upper_gi_bleed,False,,0,,walk-forward
+PRR,lipase__acute_liver_injury,False,,0,,walk-forward
+PRR,lipase__acute_mi,False,,0,,walk-forward
+PRR,lipase__acute_renal_failure,False,,0,,walk-forward
+PRR,lipase__upper_gi_bleed,False,,0,,walk-forward
+PRR,loratadine__acute_mi,False,,0,,walk-forward
+PRR,loratadine__acute_renal_failure,False,,0,,walk-forward
+PRR,loratadine__upper_gi_bleed,False,,0,,walk-forward
+PRR,methocarbamol__acute_mi,False,2006-02,14,,walk-forward
+PRR,methocarbamol__acute_renal_failure,False,,0,,walk-forward
+PRR,methocarbamol__upper_gi_bleed,False,,0,,walk-forward
+PRR,miconazole__acute_liver_injury,False,,0,,walk-forward
+PRR,miconazole__acute_mi,False,,0,,walk-forward
+PRR,miconazole__acute_renal_failure,False,,0,,walk-forward
+PRR,miconazole__upper_gi_bleed,False,,0,,walk-forward
+PRR,neostigmine__acute_liver_injury,False,2005-01,103,,walk-forward
+PRR,neostigmine__acute_renal_failure,False,,0,,walk-forward
+PRR,neostigmine__upper_gi_bleed,False,,0,,walk-forward
+PRR,nortriptyline__acute_renal_failure,False,,0,,walk-forward
+PRR,oxybutynin__acute_liver_injury,False,,0,,walk-forward
+PRR,oxybutynin__acute_mi,False,,0,,walk-forward
+PRR,oxybutynin__upper_gi_bleed,False,,0,,walk-forward
+PRR,paromomycin__acute_liver_injury,False,,0,,walk-forward
+PRR,paromomycin__acute_mi,False,,0,,walk-forward
+PRR,paromomycin__acute_renal_failure,False,,0,,walk-forward
+PRR,paromomycin__upper_gi_bleed,False,,0,,walk-forward
+PRR,phentolamine__acute_liver_injury,False,,0,,walk-forward
+PRR,phentolamine__acute_renal_failure,False,,0,,walk-forward
+PRR,phentolamine__upper_gi_bleed,False,,0,,walk-forward
+PRR,primidone__acute_liver_injury,False,,0,,walk-forward
+PRR,primidone__acute_mi,False,,0,,walk-forward
+PRR,primidone__acute_renal_failure,False,,0,,walk-forward
+PRR,propantheline__acute_liver_injury,False,,0,,walk-forward
+PRR,propantheline__acute_mi,False,,0,,walk-forward
+PRR,propantheline__upper_gi_bleed,False,,0,,walk-forward
+PRR,rizatriptan__acute_renal_failure,False,,0,,walk-forward
+PRR,rosiglitazone__upper_gi_bleed,False,,0,,walk-forward
+PRR,salmeterol__acute_liver_injury,False,,0,,walk-forward
+PRR,salmeterol__acute_mi,False,,0,,walk-forward
+PRR,salmeterol__upper_gi_bleed,False,,0,,walk-forward
+PRR,simethicone__acute_mi,False,,0,,walk-forward
+PRR,simethicone__acute_renal_failure,False,2018-04,21,,walk-forward
+PRR,simethicone__upper_gi_bleed,False,,0,,walk-forward
+PRR,sucralfate__acute_liver_injury,False,2005-03,6,,walk-forward
+PRR,sucralfate__acute_mi,False,,0,,walk-forward
+PRR,sucralfate__upper_gi_bleed,False,2005-01,180,,walk-forward
+PRR,terbinafine__acute_mi,False,,0,,walk-forward
+PRR,terbinafine__upper_gi_bleed,False,,0,,walk-forward
+PRR,tetrahydrocannabinol__acute_liver_injury,False,,0,,walk-forward
+PRR,tetrahydrocannabinol__acute_mi,False,,0,,walk-forward
+PRR,tetrahydrocannabinol__acute_renal_failure,False,,0,,walk-forward
+PRR,tetrahydrocannabinol__upper_gi_bleed,False,,0,,walk-forward
+PRR,thiothixene__acute_mi,False,,0,,walk-forward
+PRR,thiothixene__acute_renal_failure,False,,0,,walk-forward
+PRR,thiothixene__upper_gi_bleed,False,,0,,walk-forward
+PRR,tinidazole__acute_liver_injury,False,,0,,walk-forward
+PRR,tinidazole__acute_mi,False,,0,,walk-forward
+PRR,tinidazole__acute_renal_failure,False,,0,,walk-forward
+PRR,tinidazole__upper_gi_bleed,False,,0,,walk-forward
+PRR,tipranavir__acute_mi,False,,0,,walk-forward
+PRR,urea__acute_mi,False,,0,,walk-forward
+PRR,urea__acute_renal_failure,False,,0,,walk-forward
+PRR,urea__upper_gi_bleed,False,,0,,walk-forward
+PRR,zafirlukast__acute_mi,False,,0,,walk-forward
+PRR,zafirlukast__acute_renal_failure,False,,0,,walk-forward
+PRR,rosiglitazone__acute_mi,True,2009-03,130,-22.37,walk-forward
+PRR,rofecoxib__acute_mi,True,2005-01,180,-4.07,walk-forward
+PRR,tegaserod__ischaemic_cv_event,True,,0,,walk-forward
+PRR,pergolide__cardiac_valve_disease,True,2005-01,180,25.82,walk-forward
+PRR,exenatide__pancreatitis,True,2005-11,129,22.47,walk-forward
+PRR,varenicline__suicidality,True,2007-12,145,-1.38,walk-forward
+PRR,sitagliptin__pancreatitis,True,2007-01,124,31.77,walk-forward
+PRR,dronedarone__acute_liver_injury,True,2011-02,107,-1.51,walk-forward
+PRR,dabigatran__haemorrhage,True,2007-04,152,55.23,walk-forward
+PRR,fingolimod__bradyarrhythmia,True,2011-01,108,10.58,walk-forward
+PRR,dalfampridine__seizure,True,2010-04,68,26.74,walk-forward
+PRR,telaprevir__severe_cutaneous_reaction,True,2011-10,81,13.6,walk-forward
+PRR,ezogabine__pigmentation,True,2013-05,80,-1.18,walk-forward
+PRR,ponatinib__vascular_occlusion,True,,0,,walk-forward
+PRR,saxagliptin__heart_failure,True,2018-04,21,-50.6,walk-forward
+PRR,canagliflozin__ketoacidosis,True,2013-06,79,22.44,walk-forward
+PRR,dolutegravir__neural_tube_defect,True,2018-08,17,-3.48,walk-forward
+PRR,canagliflozin__fournier_gangrene,True,2018-08,17,-0.1,walk-forward
+PRR,tofacitinib__venous_thromboembolism,True,,0,,walk-forward
+PRR,telithromycin__acute_liver_injury,True,2006-07,162,-6.34,walk-forward
+PRR,exenatide__acute_renal_failure,True,,0,,walk-forward
+PRR,varenicline__ischaemic_cv_event,True,,0,,walk-forward
+PRR,asenapine__hypersensitivity,True,,0,,walk-forward
+PRR,dasatinib__pulmonary_hypertension,True,2007-04,109,53.36,walk-forward
+PRR,aliskiren__renal_or_hyperkalaemia,True,2010-10,110,17.61,walk-forward
+PRR,peginesatide__hypersensitivity,True,2012-10,87,3.75,walk-forward
+PRR,tolvaptan__acute_liver_injury,True,2015-11,50,-31.05,walk-forward
+PRR,regadenoson__acute_mi,True,,0,,walk-forward
+PRR,dimethyl_fumarate__pml,True,,0,,walk-forward
+PRR,varenicline__seizure,True,,0,,walk-forward
+PRR,sofosbuvir__bradyarrhythmia,True,,0,,walk-forward
+PRR,ferumoxytol__hypersensitivity,True,2010-02,119,60.94,walk-forward
+PRR,sitagliptin__arthralgia,True,,0,,walk-forward
+PRR,ombitasvir__acute_liver_injury,True,2015-02,1,7.72,walk-forward
+PRR,canagliflozin__amputation,True,2016-06,43,-1.45,walk-forward
+PRR,canagliflozin__acute_renal_failure,True,2013-10,51,31.41,walk-forward
+PRR,obeticholic_acid__acute_liver_injury,True,,0,,walk-forward
+PRR,febuxostat__cardiac_death,True,,0,,walk-forward
+PRR,glecaprevir__acute_liver_injury,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",acarbose__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",acarbose__acute_renal_failure,False,2006-08,62,,walk-forward
+"HMM (Baum-Welch, level)",acarbose__upper_gi_bleed,False,2005-01,1,,walk-forward
+"HMM (Baum-Welch, level)",acetazolamide__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",adenosine__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",adenosine__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",adenosine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",almotriptan__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",almotriptan__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",benzonatate__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",benzonatate__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",benzonatate__acute_renal_failure,False,2018-06,19,,walk-forward
+"HMM (Baum-Welch, level)",benzonatate__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",bromfenac__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",bromfenac__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",bromfenac__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",chlorazepate__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",chlorazepate__acute_renal_failure,False,2005-01,5,,walk-forward
+"HMM (Baum-Welch, level)",chlorazepate__upper_gi_bleed,False,2005-01,8,,walk-forward
+"HMM (Baum-Welch, level)",clozapine__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",darifenacin__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",darifenacin__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",darifenacin__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",dicyclomine__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",dicyclomine__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",dicyclomine__acute_renal_failure,False,2019-01,11,,walk-forward
+"HMM (Baum-Welch, level)",dicyclomine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",didanosine__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",droperidol__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",droperidol__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",droperidol__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",eletriptan__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",ergotamine__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",ergotamine__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",ergotamine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",flavoxate__acute_liver_injury,False,2006-06,58,,walk-forward
+"HMM (Baum-Welch, level)",flavoxate__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",flavoxate__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",flutamide__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",flutamide__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",fluticasone__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",fluticasone__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",fluticasone__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",frovatriptan__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",gatifloxacin__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",gatifloxacin__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",gatifloxacin__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",hyoscyamine__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",hyoscyamine__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",hyoscyamine__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",hyoscyamine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",lamivudine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",lipase__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",lipase__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",lipase__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",lipase__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",loratadine__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",loratadine__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",loratadine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",methocarbamol__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",methocarbamol__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",methocarbamol__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",miconazole__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",miconazole__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",miconazole__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",miconazole__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",neostigmine__acute_liver_injury,False,2005-01,49,,walk-forward
+"HMM (Baum-Welch, level)",neostigmine__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",neostigmine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",nortriptyline__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",oxybutynin__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",oxybutynin__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",oxybutynin__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",paromomycin__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",paromomycin__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",paromomycin__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",paromomycin__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",phentolamine__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",phentolamine__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",phentolamine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",primidone__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",primidone__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",primidone__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",propantheline__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",propantheline__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",propantheline__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",rizatriptan__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",rosiglitazone__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",salmeterol__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",salmeterol__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",salmeterol__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",simethicone__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",simethicone__acute_renal_failure,False,2019-03,10,,walk-forward
+"HMM (Baum-Welch, level)",simethicone__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",sucralfate__acute_liver_injury,False,2005-03,6,,walk-forward
+"HMM (Baum-Welch, level)",sucralfate__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",sucralfate__upper_gi_bleed,False,2005-01,89,,walk-forward
+"HMM (Baum-Welch, level)",terbinafine__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",terbinafine__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",thiothixene__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",thiothixene__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",thiothixene__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tinidazole__acute_liver_injury,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tinidazole__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tinidazole__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tinidazole__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",tipranavir__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",urea__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",urea__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",urea__upper_gi_bleed,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",zafirlukast__acute_mi,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",zafirlukast__acute_renal_failure,False,,0,,walk-forward
+"HMM (Baum-Welch, level)",rosiglitazone__acute_mi,True,2007-10,141,-5.39,walk-forward
+"HMM (Baum-Welch, level)",rofecoxib__acute_mi,True,2005-01,180,-4.07,walk-forward
+"HMM (Baum-Welch, level)",tegaserod__ischaemic_cv_event,True,2007-09,52,-6.08,walk-forward
+"HMM (Baum-Welch, level)",pergolide__cardiac_valve_disease,True,2005-01,180,25.82,walk-forward
+"HMM (Baum-Welch, level)",exenatide__pancreatitis,True,2005-11,153,22.47,walk-forward
+"HMM (Baum-Welch, level)",varenicline__suicidality,True,2007-12,145,-1.38,walk-forward
+"HMM (Baum-Welch, level)",sitagliptin__pancreatitis,True,2008-03,142,17.81,walk-forward
+"HMM (Baum-Welch, level)",dronedarone__acute_liver_injury,True,2011-01,31,-0.59,walk-forward
+"HMM (Baum-Welch, level)",dabigatran__haemorrhage,True,2007-04,153,55.23,walk-forward
+"HMM (Baum-Welch, level)",fingolimod__bradyarrhythmia,True,2011-01,108,10.58,walk-forward
+"HMM (Baum-Welch, level)",dalfampridine__seizure,True,2010-04,117,26.74,walk-forward
+"HMM (Baum-Welch, level)",telaprevir__severe_cutaneous_reaction,True,2011-09,100,14.62,walk-forward
+"HMM (Baum-Welch, level)",ezogabine__pigmentation,True,2013-05,80,-1.18,walk-forward
+"HMM (Baum-Welch, level)",ponatinib__vascular_occlusion,True,2013-01,2,8.28,walk-forward
+"HMM (Baum-Welch, level)",saxagliptin__heart_failure,True,2016-04,45,-26.61,walk-forward
+"HMM (Baum-Welch, level)",canagliflozin__ketoacidosis,True,2013-06,79,22.44,walk-forward
+"HMM (Baum-Welch, level)",dolutegravir__neural_tube_defect,True,2018-06,19,-1.45,walk-forward
+"HMM (Baum-Welch, level)",canagliflozin__fournier_gangrene,True,2018-04,21,3.94,walk-forward
+"HMM (Baum-Welch, level)",tofacitinib__venous_thromboembolism,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",telithromycin__acute_liver_injury,True,2006-06,163,-5.32,walk-forward
+"HMM (Baum-Welch, level)",exenatide__acute_renal_failure,True,2011-11,14,-24.94,walk-forward
+"HMM (Baum-Welch, level)",varenicline__ischaemic_cv_event,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",asenapine__hypersensitivity,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",dasatinib__pulmonary_hypertension,True,2007-04,109,53.36,walk-forward
+"HMM (Baum-Welch, level)",aliskiren__renal_or_hyperkalaemia,True,2013-12,38,-20.4,walk-forward
+"HMM (Baum-Welch, level)",peginesatide__hypersensitivity,True,2012-10,87,3.75,walk-forward
+"HMM (Baum-Welch, level)",tolvaptan__acute_liver_injury,True,2015-11,29,-31.05,walk-forward
+"HMM (Baum-Welch, level)",regadenoson__acute_mi,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",dimethyl_fumarate__pml,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",varenicline__seizure,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",sofosbuvir__bradyarrhythmia,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",ferumoxytol__hypersensitivity,True,2010-02,119,60.94,walk-forward
+"HMM (Baum-Welch, level)",sitagliptin__arthralgia,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",ombitasvir__acute_liver_injury,True,2015-02,38,7.72,walk-forward
+"HMM (Baum-Welch, level)",canagliflozin__amputation,True,2016-05,44,-0.46,walk-forward
+"HMM (Baum-Welch, level)",canagliflozin__acute_renal_failure,True,2013-10,51,31.41,walk-forward
+"HMM (Baum-Welch, level)",obeticholic_acid__acute_liver_injury,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",febuxostat__cardiac_death,True,2010-05,1,89.49,walk-forward
+"HMM (Baum-Welch, level)",glecaprevir__acute_liver_injury,True,,0,,walk-forward
+GPS,acarbose__acute_mi,False,,0,,walk-forward
+GPS,acarbose__acute_renal_failure,False,2007-01,139,,walk-forward
+GPS,acarbose__upper_gi_bleed,False,,0,,walk-forward
+GPS,acetazolamide__acute_mi,False,,0,,walk-forward
+GPS,adenosine__acute_liver_injury,False,,0,,walk-forward
+GPS,adenosine__acute_renal_failure,False,,0,,walk-forward
+GPS,adenosine__upper_gi_bleed,False,,0,,walk-forward
+GPS,almotriptan__acute_liver_injury,False,,0,,walk-forward
+GPS,almotriptan__acute_renal_failure,False,,0,,walk-forward
+GPS,benzonatate__acute_liver_injury,False,,0,,walk-forward
+GPS,benzonatate__acute_mi,False,,0,,walk-forward
+GPS,benzonatate__acute_renal_failure,False,2018-06,19,,walk-forward
+GPS,benzonatate__upper_gi_bleed,False,,0,,walk-forward
+GPS,bromfenac__acute_mi,False,,0,,walk-forward
+GPS,bromfenac__acute_renal_failure,False,,0,,walk-forward
+GPS,bromfenac__upper_gi_bleed,False,,0,,walk-forward
+GPS,chlorazepate__acute_mi,False,,0,,walk-forward
+GPS,chlorazepate__acute_renal_failure,False,2005-01,9,,walk-forward
+GPS,chlorazepate__upper_gi_bleed,False,2005-01,18,,walk-forward
+GPS,clozapine__acute_renal_failure,False,,0,,walk-forward
+GPS,darifenacin__acute_mi,False,,0,,walk-forward
+GPS,darifenacin__acute_renal_failure,False,,0,,walk-forward
+GPS,darifenacin__upper_gi_bleed,False,,0,,walk-forward
+GPS,dicyclomine__acute_liver_injury,False,,0,,walk-forward
+GPS,dicyclomine__acute_mi,False,,0,,walk-forward
+GPS,dicyclomine__acute_renal_failure,False,2019-04,9,,walk-forward
+GPS,dicyclomine__upper_gi_bleed,False,,0,,walk-forward
+GPS,didanosine__acute_mi,False,,0,,walk-forward
+GPS,droperidol__acute_liver_injury,False,,0,,walk-forward
+GPS,droperidol__acute_mi,False,,0,,walk-forward
+GPS,droperidol__upper_gi_bleed,False,,0,,walk-forward
+GPS,eletriptan__acute_renal_failure,False,,0,,walk-forward
+GPS,ergotamine__acute_liver_injury,False,,0,,walk-forward
+GPS,ergotamine__acute_renal_failure,False,,0,,walk-forward
+GPS,ergotamine__upper_gi_bleed,False,,0,,walk-forward
+GPS,flavoxate__acute_liver_injury,False,,0,,walk-forward
+GPS,flavoxate__acute_mi,False,,0,,walk-forward
+GPS,flavoxate__acute_renal_failure,False,,0,,walk-forward
+GPS,flutamide__acute_mi,False,,0,,walk-forward
+GPS,flutamide__acute_renal_failure,False,,0,,walk-forward
+GPS,fluticasone__acute_liver_injury,False,,0,,walk-forward
+GPS,fluticasone__acute_mi,False,,0,,walk-forward
+GPS,fluticasone__upper_gi_bleed,False,,0,,walk-forward
+GPS,frovatriptan__acute_renal_failure,False,,0,,walk-forward
+GPS,gatifloxacin__acute_liver_injury,False,,0,,walk-forward
+GPS,gatifloxacin__acute_mi,False,,0,,walk-forward
+GPS,gatifloxacin__acute_renal_failure,False,,0,,walk-forward
+GPS,hyoscyamine__acute_liver_injury,False,,0,,walk-forward
+GPS,hyoscyamine__acute_mi,False,,0,,walk-forward
+GPS,hyoscyamine__acute_renal_failure,False,,0,,walk-forward
+GPS,hyoscyamine__upper_gi_bleed,False,,0,,walk-forward
+GPS,lamivudine__upper_gi_bleed,False,,0,,walk-forward
+GPS,lipase__acute_liver_injury,False,,0,,walk-forward
+GPS,lipase__acute_mi,False,,0,,walk-forward
+GPS,lipase__acute_renal_failure,False,,0,,walk-forward
+GPS,lipase__upper_gi_bleed,False,,0,,walk-forward
+GPS,loratadine__acute_mi,False,,0,,walk-forward
+GPS,loratadine__acute_renal_failure,False,,0,,walk-forward
+GPS,loratadine__upper_gi_bleed,False,,0,,walk-forward
+GPS,methocarbamol__acute_mi,False,2005-12,19,,walk-forward
+GPS,methocarbamol__acute_renal_failure,False,,0,,walk-forward
+GPS,methocarbamol__upper_gi_bleed,False,,0,,walk-forward
+GPS,miconazole__acute_liver_injury,False,,0,,walk-forward
+GPS,miconazole__acute_mi,False,,0,,walk-forward
+GPS,miconazole__acute_renal_failure,False,,0,,walk-forward
+GPS,miconazole__upper_gi_bleed,False,,0,,walk-forward
+GPS,neostigmine__acute_liver_injury,False,2005-01,86,,walk-forward
+GPS,neostigmine__acute_renal_failure,False,,0,,walk-forward
+GPS,neostigmine__upper_gi_bleed,False,,0,,walk-forward
+GPS,nortriptyline__acute_renal_failure,False,,0,,walk-forward
+GPS,oxybutynin__acute_liver_injury,False,,0,,walk-forward
+GPS,oxybutynin__acute_mi,False,,0,,walk-forward
+GPS,oxybutynin__upper_gi_bleed,False,,0,,walk-forward
+GPS,paromomycin__acute_liver_injury,False,,0,,walk-forward
+GPS,paromomycin__acute_mi,False,,0,,walk-forward
+GPS,paromomycin__acute_renal_failure,False,,0,,walk-forward
+GPS,paromomycin__upper_gi_bleed,False,,0,,walk-forward
+GPS,phentolamine__acute_liver_injury,False,,0,,walk-forward
+GPS,phentolamine__acute_renal_failure,False,,0,,walk-forward
+GPS,phentolamine__upper_gi_bleed,False,,0,,walk-forward
+GPS,primidone__acute_liver_injury,False,,0,,walk-forward
+GPS,primidone__acute_mi,False,,0,,walk-forward
+GPS,primidone__acute_renal_failure,False,,0,,walk-forward
+GPS,propantheline__acute_liver_injury,False,,0,,walk-forward
+GPS,propantheline__acute_mi,False,,0,,walk-forward
+GPS,propantheline__upper_gi_bleed,False,,0,,walk-forward
+GPS,rizatriptan__acute_renal_failure,False,,0,,walk-forward
+GPS,rosiglitazone__upper_gi_bleed,False,,0,,walk-forward
+GPS,salmeterol__acute_liver_injury,False,,0,,walk-forward
+GPS,salmeterol__acute_mi,False,,0,,walk-forward
+GPS,salmeterol__upper_gi_bleed,False,,0,,walk-forward
+GPS,simethicone__acute_mi,False,,0,,walk-forward
+GPS,simethicone__acute_renal_failure,False,2010-12,22,,walk-forward
+GPS,simethicone__upper_gi_bleed,False,,0,,walk-forward
+GPS,sucralfate__acute_liver_injury,False,2005-03,7,,walk-forward
+GPS,sucralfate__acute_mi,False,,0,,walk-forward
+GPS,sucralfate__upper_gi_bleed,False,2005-01,180,,walk-forward
+GPS,terbinafine__acute_mi,False,,0,,walk-forward
+GPS,terbinafine__upper_gi_bleed,False,,0,,walk-forward
+GPS,tetrahydrocannabinol__acute_liver_injury,False,,0,,walk-forward
+GPS,tetrahydrocannabinol__acute_mi,False,,0,,walk-forward
+GPS,tetrahydrocannabinol__acute_renal_failure,False,2009-12,10,,walk-forward
+GPS,tetrahydrocannabinol__upper_gi_bleed,False,,0,,walk-forward
+GPS,thiothixene__acute_mi,False,,0,,walk-forward
+GPS,thiothixene__acute_renal_failure,False,,0,,walk-forward
+GPS,thiothixene__upper_gi_bleed,False,,0,,walk-forward
+GPS,tinidazole__acute_liver_injury,False,,0,,walk-forward
+GPS,tinidazole__acute_mi,False,,0,,walk-forward
+GPS,tinidazole__acute_renal_failure,False,,0,,walk-forward
+GPS,tinidazole__upper_gi_bleed,False,,0,,walk-forward
+GPS,tipranavir__acute_mi,False,,0,,walk-forward
+GPS,urea__acute_mi,False,,0,,walk-forward
+GPS,urea__acute_renal_failure,False,,0,,walk-forward
+GPS,urea__upper_gi_bleed,False,,0,,walk-forward
+GPS,zafirlukast__acute_mi,False,,0,,walk-forward
+GPS,zafirlukast__acute_renal_failure,False,,0,,walk-forward
+GPS,rosiglitazone__acute_mi,True,2009-04,129,-23.36,walk-forward
+GPS,rofecoxib__acute_mi,True,2005-01,180,-4.07,walk-forward
+GPS,tegaserod__ischaemic_cv_event,True,,0,,walk-forward
+GPS,pergolide__cardiac_valve_disease,True,2005-01,180,25.82,walk-forward
+GPS,exenatide__pancreatitis,True,2005-11,128,22.47,walk-forward
+GPS,varenicline__suicidality,True,2007-12,145,-1.38,walk-forward
+GPS,sitagliptin__pancreatitis,True,2009-08,124,0.79,walk-forward
+GPS,dronedarone__acute_liver_injury,True,2011-02,107,-1.51,walk-forward
+GPS,dabigatran__haemorrhage,True,2008-04,141,43.2,walk-forward
+GPS,fingolimod__bradyarrhythmia,True,2011-03,106,8.64,walk-forward
+GPS,dalfampridine__seizure,True,2010-04,68,26.74,walk-forward
+GPS,telaprevir__severe_cutaneous_reaction,True,2011-10,84,13.6,walk-forward
+GPS,ezogabine__pigmentation,True,2013-05,80,-1.18,walk-forward
+GPS,ponatinib__vascular_occlusion,True,,0,,walk-forward
+GPS,saxagliptin__heart_failure,True,2018-04,21,-50.6,walk-forward
+GPS,canagliflozin__ketoacidosis,True,2013-07,78,21.42,walk-forward
+GPS,dolutegravir__neural_tube_defect,True,2018-08,17,-3.48,walk-forward
+GPS,canagliflozin__fournier_gangrene,True,2018-08,17,-0.1,walk-forward
+GPS,tofacitinib__venous_thromboembolism,True,,0,,walk-forward
+GPS,telithromycin__acute_liver_injury,True,2006-06,163,-5.32,walk-forward
+GPS,exenatide__acute_renal_failure,True,,0,,walk-forward
+GPS,varenicline__ischaemic_cv_event,True,,0,,walk-forward
+GPS,asenapine__hypersensitivity,True,,0,,walk-forward
+GPS,dasatinib__pulmonary_hypertension,True,2011-11,98,-1.68,walk-forward
+GPS,aliskiren__renal_or_hyperkalaemia,True,2010-05,116,22.64,walk-forward
+GPS,peginesatide__hypersensitivity,True,2012-10,87,3.75,walk-forward
+GPS,tolvaptan__acute_liver_injury,True,2015-11,50,-31.05,walk-forward
+GPS,regadenoson__acute_mi,True,,0,,walk-forward
+GPS,dimethyl_fumarate__pml,True,,0,,walk-forward
+GPS,varenicline__seizure,True,,0,,walk-forward
+GPS,sofosbuvir__bradyarrhythmia,True,,0,,walk-forward
+GPS,ferumoxytol__hypersensitivity,True,2010-02,119,60.94,walk-forward
+GPS,sitagliptin__arthralgia,True,,0,,walk-forward
+GPS,ombitasvir__acute_liver_injury,True,,0,,walk-forward
+GPS,canagliflozin__amputation,True,2016-06,43,-1.45,walk-forward
+GPS,canagliflozin__acute_renal_failure,True,2013-11,49,30.42,walk-forward
+GPS,obeticholic_acid__acute_liver_injury,True,,0,,walk-forward
+GPS,febuxostat__cardiac_death,True,,0,,walk-forward
+GPS,glecaprevir__acute_liver_injury,True,,0,,walk-forward
+"HMM (Baum-Welch, level)",acarbose__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",acarbose__acute_renal_failure,False,2007-04,54,,whole window
+"HMM (Baum-Welch, level)",acarbose__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",acetazolamide__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",adenosine__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",adenosine__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",adenosine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",almotriptan__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",almotriptan__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",benzonatate__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",benzonatate__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",benzonatate__acute_renal_failure,False,2018-06,19,,whole window
+"HMM (Baum-Welch, level)",benzonatate__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",bromfenac__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",bromfenac__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",bromfenac__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",chlorazepate__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",chlorazepate__acute_renal_failure,False,2014-08,8,,whole window
+"HMM (Baum-Welch, level)",chlorazepate__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",clozapine__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",darifenacin__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",darifenacin__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",darifenacin__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",dicyclomine__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",dicyclomine__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",dicyclomine__acute_renal_failure,False,2018-06,19,,whole window
+"HMM (Baum-Welch, level)",dicyclomine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",didanosine__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",droperidol__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",droperidol__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",droperidol__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",eletriptan__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",ergotamine__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",ergotamine__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",ergotamine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",flavoxate__acute_liver_injury,False,2006-06,29,,whole window
+"HMM (Baum-Welch, level)",flavoxate__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",flavoxate__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",flutamide__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",flutamide__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",fluticasone__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",fluticasone__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",fluticasone__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",frovatriptan__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",gatifloxacin__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",gatifloxacin__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",gatifloxacin__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",hyoscyamine__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",hyoscyamine__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",hyoscyamine__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",hyoscyamine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",lamivudine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",lipase__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",lipase__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",lipase__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",lipase__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",loratadine__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",loratadine__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",loratadine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",methocarbamol__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",methocarbamol__acute_renal_failure,False,2019-05,8,,whole window
+"HMM (Baum-Welch, level)",methocarbamol__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",miconazole__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",miconazole__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",miconazole__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",miconazole__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",neostigmine__acute_liver_injury,False,2005-01,43,,whole window
+"HMM (Baum-Welch, level)",neostigmine__acute_renal_failure,False,2015-12,1,,whole window
+"HMM (Baum-Welch, level)",neostigmine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",nortriptyline__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",oxybutynin__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",oxybutynin__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",oxybutynin__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",paromomycin__acute_liver_injury,False,2018-06,1,,whole window
+"HMM (Baum-Welch, level)",paromomycin__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",paromomycin__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",paromomycin__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",phentolamine__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",phentolamine__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",phentolamine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",primidone__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",primidone__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",primidone__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",propantheline__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",propantheline__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",propantheline__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",rizatriptan__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",rosiglitazone__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",salmeterol__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",salmeterol__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",salmeterol__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",simethicone__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",simethicone__acute_renal_failure,False,2018-05,17,,whole window
+"HMM (Baum-Welch, level)",simethicone__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",sucralfate__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",sucralfate__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",sucralfate__upper_gi_bleed,False,2007-12,112,,whole window
+"HMM (Baum-Welch, level)",terbinafine__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",terbinafine__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",tetrahydrocannabinol__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",thiothixene__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",thiothixene__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",thiothixene__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",tinidazole__acute_liver_injury,False,,0,,whole window
+"HMM (Baum-Welch, level)",tinidazole__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",tinidazole__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",tinidazole__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",tipranavir__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",urea__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",urea__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",urea__upper_gi_bleed,False,,0,,whole window
+"HMM (Baum-Welch, level)",zafirlukast__acute_mi,False,,0,,whole window
+"HMM (Baum-Welch, level)",zafirlukast__acute_renal_failure,False,,0,,whole window
+"HMM (Baum-Welch, level)",rosiglitazone__acute_mi,True,2008-06,138,-13.37,whole window
+"HMM (Baum-Welch, level)",rofecoxib__acute_mi,True,2005-01,180,-4.07,whole window
+"HMM (Baum-Welch, level)",tegaserod__ischaemic_cv_event,True,2007-09,74,-6.08,whole window
+"HMM (Baum-Welch, level)",pergolide__cardiac_valve_disease,True,2005-01,180,25.82,whole window
+"HMM (Baum-Welch, level)",exenatide__pancreatitis,True,2005-11,155,22.47,whole window
+"HMM (Baum-Welch, level)",varenicline__suicidality,True,2007-12,145,-1.38,whole window
+"HMM (Baum-Welch, level)",sitagliptin__pancreatitis,True,2008-03,142,17.81,whole window
+"HMM (Baum-Welch, level)",dronedarone__acute_liver_injury,True,2011-01,40,-0.59,whole window
+"HMM (Baum-Welch, level)",dabigatran__haemorrhage,True,2007-04,149,55.23,whole window
+"HMM (Baum-Welch, level)",fingolimod__bradyarrhythmia,True,2011-01,108,10.58,whole window
+"HMM (Baum-Welch, level)",dalfampridine__seizure,True,2010-04,117,26.74,whole window
+"HMM (Baum-Welch, level)",telaprevir__severe_cutaneous_reaction,True,2011-09,100,14.62,whole window
+"HMM (Baum-Welch, level)",ezogabine__pigmentation,True,2013-05,80,-1.18,whole window
+"HMM (Baum-Welch, level)",ponatinib__vascular_occlusion,True,2013-01,7,8.28,whole window
+"HMM (Baum-Welch, level)",saxagliptin__heart_failure,True,2016-04,45,-26.61,whole window
+"HMM (Baum-Welch, level)",canagliflozin__ketoacidosis,True,2013-06,79,22.44,whole window
+"HMM (Baum-Welch, level)",dolutegravir__neural_tube_defect,True,2018-06,19,-1.45,whole window
+"HMM (Baum-Welch, level)",canagliflozin__fournier_gangrene,True,2018-02,23,5.95,whole window
+"HMM (Baum-Welch, level)",tofacitinib__venous_thromboembolism,True,,0,,whole window
+"HMM (Baum-Welch, level)",telithromycin__acute_liver_injury,True,2006-07,162,-6.34,whole window
+"HMM (Baum-Welch, level)",exenatide__acute_renal_failure,True,2011-11,21,-24.94,whole window
+"HMM (Baum-Welch, level)",varenicline__ischaemic_cv_event,True,,0,,whole window
+"HMM (Baum-Welch, level)",asenapine__hypersensitivity,True,,0,,whole window
+"HMM (Baum-Welch, level)",dasatinib__pulmonary_hypertension,True,2007-04,106,53.36,whole window
+"HMM (Baum-Welch, level)",aliskiren__renal_or_hyperkalaemia,True,2013-01,74,-9.43,whole window
+"HMM (Baum-Welch, level)",peginesatide__hypersensitivity,True,2012-10,87,3.75,whole window
+"HMM (Baum-Welch, level)",tolvaptan__acute_liver_injury,True,2015-08,53,-28.06,whole window
+"HMM (Baum-Welch, level)",regadenoson__acute_mi,True,,0,,whole window
+"HMM (Baum-Welch, level)",dimethyl_fumarate__pml,True,,0,,whole window
+"HMM (Baum-Welch, level)",varenicline__seizure,True,,0,,whole window
+"HMM (Baum-Welch, level)",sofosbuvir__bradyarrhythmia,True,,0,,whole window
+"HMM (Baum-Welch, level)",ferumoxytol__hypersensitivity,True,2010-02,119,60.94,whole window
+"HMM (Baum-Welch, level)",sitagliptin__arthralgia,True,,0,,whole window
+"HMM (Baum-Welch, level)",ombitasvir__acute_liver_injury,True,2015-02,50,7.72,whole window
+"HMM (Baum-Welch, level)",canagliflozin__amputation,True,2016-05,44,-0.46,whole window
+"HMM (Baum-Welch, level)",canagliflozin__acute_renal_failure,True,2013-09,60,32.43,whole window
+"HMM (Baum-Welch, level)",obeticholic_acid__acute_liver_injury,True,2017-12,1,-3.35,whole window
+"HMM (Baum-Welch, level)",febuxostat__cardiac_death,True,,0,,whole window
+"HMM (Baum-Welch, level)",glecaprevir__acute_liver_injury,True,,0,,whole window
+BCPNN,acarbose__acute_mi,False,,0,,whole window
+BCPNN,acarbose__acute_renal_failure,False,2007-04,153,,whole window
+BCPNN,acarbose__upper_gi_bleed,False,,0,,whole window
+BCPNN,acetazolamide__acute_mi,False,,0,,whole window
+BCPNN,adenosine__acute_liver_injury,False,,0,,whole window
+BCPNN,adenosine__acute_renal_failure,False,2015-07,7,,whole window
+BCPNN,adenosine__upper_gi_bleed,False,,0,,whole window
+BCPNN,almotriptan__acute_liver_injury,False,,0,,whole window
+BCPNN,almotriptan__acute_renal_failure,False,,0,,whole window
+BCPNN,benzonatate__acute_liver_injury,False,,0,,whole window
+BCPNN,benzonatate__acute_mi,False,,0,,whole window
+BCPNN,benzonatate__acute_renal_failure,False,2018-04,21,,whole window
+BCPNN,benzonatate__upper_gi_bleed,False,,0,,whole window
+BCPNN,bromfenac__acute_mi,False,,0,,whole window
+BCPNN,bromfenac__acute_renal_failure,False,,0,,whole window
+BCPNN,bromfenac__upper_gi_bleed,False,,0,,whole window
+BCPNN,chlorazepate__acute_mi,False,,0,,whole window
+BCPNN,chlorazepate__acute_renal_failure,False,2014-08,65,,whole window
+BCPNN,chlorazepate__upper_gi_bleed,False,,0,,whole window
+BCPNN,clozapine__acute_renal_failure,False,,0,,whole window
+BCPNN,darifenacin__acute_mi,False,,0,,whole window
+BCPNN,darifenacin__acute_renal_failure,False,,0,,whole window
+BCPNN,darifenacin__upper_gi_bleed,False,,0,,whole window
+BCPNN,dicyclomine__acute_liver_injury,False,,0,,whole window
+BCPNN,dicyclomine__acute_mi,False,,0,,whole window
+BCPNN,dicyclomine__acute_renal_failure,False,2018-10,15,,whole window
+BCPNN,dicyclomine__upper_gi_bleed,False,,0,,whole window
+BCPNN,didanosine__acute_mi,False,,0,,whole window
+BCPNN,droperidol__acute_liver_injury,False,,0,,whole window
+BCPNN,droperidol__acute_mi,False,,0,,whole window
+BCPNN,droperidol__upper_gi_bleed,False,,0,,whole window
+BCPNN,eletriptan__acute_renal_failure,False,,0,,whole window
+BCPNN,ergotamine__acute_liver_injury,False,,0,,whole window
+BCPNN,ergotamine__acute_renal_failure,False,,0,,whole window
+BCPNN,ergotamine__upper_gi_bleed,False,,0,,whole window
+BCPNN,flavoxate__acute_liver_injury,False,,0,,whole window
+BCPNN,flavoxate__acute_mi,False,,0,,whole window
+BCPNN,flavoxate__acute_renal_failure,False,,0,,whole window
+BCPNN,flutamide__acute_mi,False,,0,,whole window
+BCPNN,flutamide__acute_renal_failure,False,,0,,whole window
+BCPNN,fluticasone__acute_liver_injury,False,,0,,whole window
+BCPNN,fluticasone__acute_mi,False,,0,,whole window
+BCPNN,fluticasone__upper_gi_bleed,False,,0,,whole window
+BCPNN,frovatriptan__acute_renal_failure,False,,0,,whole window
+BCPNN,gatifloxacin__acute_liver_injury,False,,0,,whole window
+BCPNN,gatifloxacin__acute_mi,False,,0,,whole window
+BCPNN,gatifloxacin__acute_renal_failure,False,,0,,whole window
+BCPNN,hyoscyamine__acute_liver_injury,False,,0,,whole window
+BCPNN,hyoscyamine__acute_mi,False,,0,,whole window
+BCPNN,hyoscyamine__acute_renal_failure,False,,0,,whole window
+BCPNN,hyoscyamine__upper_gi_bleed,False,,0,,whole window
+BCPNN,lamivudine__upper_gi_bleed,False,,0,,whole window
+BCPNN,lipase__acute_liver_injury,False,,0,,whole window
+BCPNN,lipase__acute_mi,False,,0,,whole window
+BCPNN,lipase__acute_renal_failure,False,,0,,whole window
+BCPNN,lipase__upper_gi_bleed,False,,0,,whole window
+BCPNN,loratadine__acute_mi,False,,0,,whole window
+BCPNN,loratadine__acute_renal_failure,False,,0,,whole window
+BCPNN,loratadine__upper_gi_bleed,False,,0,,whole window
+BCPNN,methocarbamol__acute_mi,False,,0,,whole window
+BCPNN,methocarbamol__acute_renal_failure,False,2019-05,8,,whole window
+BCPNN,methocarbamol__upper_gi_bleed,False,,0,,whole window
+BCPNN,miconazole__acute_liver_injury,False,,0,,whole window
+BCPNN,miconazole__acute_mi,False,,0,,whole window
+BCPNN,miconazole__acute_renal_failure,False,,0,,whole window
+BCPNN,miconazole__upper_gi_bleed,False,2012-10,7,,whole window
+BCPNN,neostigmine__acute_liver_injury,False,2006-12,95,,whole window
+BCPNN,neostigmine__acute_renal_failure,False,,0,,whole window
+BCPNN,neostigmine__upper_gi_bleed,False,,0,,whole window
+BCPNN,nortriptyline__acute_renal_failure,False,,0,,whole window
+BCPNN,oxybutynin__acute_liver_injury,False,,0,,whole window
+BCPNN,oxybutynin__acute_mi,False,,0,,whole window
+BCPNN,oxybutynin__upper_gi_bleed,False,,0,,whole window
+BCPNN,paromomycin__acute_liver_injury,False,,0,,whole window
+BCPNN,paromomycin__acute_mi,False,,0,,whole window
+BCPNN,paromomycin__acute_renal_failure,False,,0,,whole window
+BCPNN,paromomycin__upper_gi_bleed,False,,0,,whole window
+BCPNN,phentolamine__acute_liver_injury,False,,0,,whole window
+BCPNN,phentolamine__acute_renal_failure,False,,0,,whole window
+BCPNN,phentolamine__upper_gi_bleed,False,,0,,whole window
+BCPNN,primidone__acute_liver_injury,False,,0,,whole window
+BCPNN,primidone__acute_mi,False,,0,,whole window
+BCPNN,primidone__acute_renal_failure,False,,0,,whole window
+BCPNN,propantheline__acute_liver_injury,False,,0,,whole window
+BCPNN,propantheline__acute_mi,False,,0,,whole window
+BCPNN,propantheline__upper_gi_bleed,False,,0,,whole window
+BCPNN,rizatriptan__acute_renal_failure,False,,0,,whole window
+BCPNN,rosiglitazone__upper_gi_bleed,False,,0,,whole window
+BCPNN,salmeterol__acute_liver_injury,False,,0,,whole window
+BCPNN,salmeterol__acute_mi,False,,0,,whole window
+BCPNN,salmeterol__upper_gi_bleed,False,,0,,whole window
+BCPNN,simethicone__acute_mi,False,,0,,whole window
+BCPNN,simethicone__acute_renal_failure,False,2011-01,42,,whole window
+BCPNN,simethicone__upper_gi_bleed,False,2011-11,14,,whole window
+BCPNN,sucralfate__acute_liver_injury,False,,0,,whole window
+BCPNN,sucralfate__acute_mi,False,,0,,whole window
+BCPNN,sucralfate__upper_gi_bleed,False,2005-01,180,,whole window
+BCPNN,terbinafine__acute_mi,False,,0,,whole window
+BCPNN,terbinafine__upper_gi_bleed,False,,0,,whole window
+BCPNN,tetrahydrocannabinol__acute_liver_injury,False,,0,,whole window
+BCPNN,tetrahydrocannabinol__acute_mi,False,,0,,whole window
+BCPNN,tetrahydrocannabinol__acute_renal_failure,False,,0,,whole window
+BCPNN,tetrahydrocannabinol__upper_gi_bleed,False,,0,,whole window
+BCPNN,thiothixene__acute_mi,False,,0,,whole window
+BCPNN,thiothixene__acute_renal_failure,False,,0,,whole window
+BCPNN,thiothixene__upper_gi_bleed,False,,0,,whole window
+BCPNN,tinidazole__acute_liver_injury,False,,0,,whole window
+BCPNN,tinidazole__acute_mi,False,,0,,whole window
+BCPNN,tinidazole__acute_renal_failure,False,,0,,whole window
+BCPNN,tinidazole__upper_gi_bleed,False,,0,,whole window
+BCPNN,tipranavir__acute_mi,False,,0,,whole window
+BCPNN,urea__acute_mi,False,,0,,whole window
+BCPNN,urea__acute_renal_failure,False,,0,,whole window
+BCPNN,urea__upper_gi_bleed,False,,0,,whole window
+BCPNN,zafirlukast__acute_mi,False,,0,,whole window
+BCPNN,zafirlukast__acute_renal_failure,False,,0,,whole window
+BCPNN,rosiglitazone__acute_mi,True,2009-04,129,-23.36,whole window
+BCPNN,rofecoxib__acute_mi,True,2005-01,180,-4.07,whole window
+BCPNN,tegaserod__ischaemic_cv_event,True,2016-09,40,-114.1,whole window
+BCPNN,pergolide__cardiac_valve_disease,True,2005-01,180,25.82,whole window
+BCPNN,exenatide__pancreatitis,True,2009-06,127,-20.5,whole window
+BCPNN,varenicline__suicidality,True,2007-12,145,-1.38,whole window
+BCPNN,sitagliptin__pancreatitis,True,2009-11,122,-2.2,whole window
+BCPNN,dronedarone__acute_liver_injury,True,2011-02,107,-1.51,whole window
+BCPNN,dabigatran__haemorrhage,True,2009-07,126,28.19,whole window
+BCPNN,fingolimod__bradyarrhythmia,True,2011-03,106,8.64,whole window
+BCPNN,dalfampridine__seizure,True,2010-08,94,22.7,whole window
+BCPNN,telaprevir__severe_cutaneous_reaction,True,2011-10,96,13.6,whole window
+BCPNN,ezogabine__pigmentation,True,2013-05,80,-1.18,whole window
+BCPNN,ponatinib__vascular_occlusion,True,,0,,whole window
+BCPNN,saxagliptin__heart_failure,True,2018-02,23,-48.59,whole window
+BCPNN,canagliflozin__ketoacidosis,True,2013-07,78,21.42,whole window
+BCPNN,dolutegravir__neural_tube_defect,True,2018-08,17,-3.48,whole window
+BCPNN,canagliflozin__fournier_gangrene,True,2018-05,19,2.92,whole window
+BCPNN,tofacitinib__venous_thromboembolism,True,,0,,whole window
+BCPNN,telithromycin__acute_liver_injury,True,2006-08,161,-7.36,whole window
+BCPNN,exenatide__acute_renal_failure,True,,0,,whole window
+BCPNN,varenicline__ischaemic_cv_event,True,,0,,whole window
+BCPNN,asenapine__hypersensitivity,True,,0,,whole window
+BCPNN,dasatinib__pulmonary_hypertension,True,2011-10,99,-0.69,whole window
+BCPNN,aliskiren__renal_or_hyperkalaemia,True,2010-06,115,21.65,whole window
+BCPNN,peginesatide__hypersensitivity,True,2012-10,87,3.75,whole window
+BCPNN,tolvaptan__acute_liver_injury,True,2015-04,57,-24.02,whole window
+BCPNN,regadenoson__acute_mi,True,,0,,whole window
+BCPNN,dimethyl_fumarate__pml,True,,0,,whole window
+BCPNN,varenicline__seizure,True,,0,,whole window
+BCPNN,sofosbuvir__bradyarrhythmia,True,,0,,whole window
+BCPNN,ferumoxytol__hypersensitivity,True,2010-02,119,60.94,whole window
+BCPNN,sitagliptin__arthralgia,True,,0,,whole window
+BCPNN,ombitasvir__acute_liver_injury,True,2019-07,6,-45.31,whole window
+BCPNN,canagliflozin__amputation,True,2016-06,43,-1.45,whole window
+BCPNN,canagliflozin__acute_renal_failure,True,2013-10,56,31.41,whole window
+BCPNN,obeticholic_acid__acute_liver_injury,True,,0,,whole window
+BCPNN,febuxostat__cardiac_death,True,,0,,whole window
+BCPNN,glecaprevir__acute_liver_injury,True,,0,,whole window
+PRR,acarbose__acute_mi,False,,0,,whole window
+PRR,acarbose__acute_renal_failure,False,2007-04,153,,whole window
+PRR,acarbose__upper_gi_bleed,False,,0,,whole window
+PRR,acetazolamide__acute_mi,False,,0,,whole window
+PRR,adenosine__acute_liver_injury,False,,0,,whole window
+PRR,adenosine__acute_renal_failure,False,,0,,whole window
+PRR,adenosine__upper_gi_bleed,False,,0,,whole window
+PRR,almotriptan__acute_liver_injury,False,,0,,whole window
+PRR,almotriptan__acute_renal_failure,False,,0,,whole window
+PRR,benzonatate__acute_liver_injury,False,,0,,whole window
+PRR,benzonatate__acute_mi,False,,0,,whole window
+PRR,benzonatate__acute_renal_failure,False,2018-04,21,,whole window
+PRR,benzonatate__upper_gi_bleed,False,,0,,whole window
+PRR,bromfenac__acute_mi,False,,0,,whole window
+PRR,bromfenac__acute_renal_failure,False,,0,,whole window
+PRR,bromfenac__upper_gi_bleed,False,,0,,whole window
+PRR,chlorazepate__acute_mi,False,,0,,whole window
+PRR,chlorazepate__acute_renal_failure,False,2015-09,40,,whole window
+PRR,chlorazepate__upper_gi_bleed,False,2005-01,7,,whole window
+PRR,clozapine__acute_renal_failure,False,,0,,whole window
+PRR,darifenacin__acute_mi,False,,0,,whole window
+PRR,darifenacin__acute_renal_failure,False,,0,,whole window
+PRR,darifenacin__upper_gi_bleed,False,,0,,whole window
+PRR,dicyclomine__acute_liver_injury,False,,0,,whole window
+PRR,dicyclomine__acute_mi,False,,0,,whole window
+PRR,dicyclomine__acute_renal_failure,False,2019-02,11,,whole window
+PRR,dicyclomine__upper_gi_bleed,False,,0,,whole window
+PRR,didanosine__acute_mi,False,,0,,whole window
+PRR,droperidol__acute_liver_injury,False,,0,,whole window
+PRR,droperidol__acute_mi,False,,0,,whole window
+PRR,droperidol__upper_gi_bleed,False,,0,,whole window
+PRR,eletriptan__acute_renal_failure,False,,0,,whole window
+PRR,ergotamine__acute_liver_injury,False,,0,,whole window
+PRR,ergotamine__acute_renal_failure,False,,0,,whole window
+PRR,ergotamine__upper_gi_bleed,False,,0,,whole window
+PRR,flavoxate__acute_liver_injury,False,2006-06,48,,whole window
+PRR,flavoxate__acute_mi,False,,0,,whole window
+PRR,flavoxate__acute_renal_failure,False,,0,,whole window
+PRR,flutamide__acute_mi,False,,0,,whole window
+PRR,flutamide__acute_renal_failure,False,,0,,whole window
+PRR,fluticasone__acute_liver_injury,False,,0,,whole window
+PRR,fluticasone__acute_mi,False,,0,,whole window
+PRR,fluticasone__upper_gi_bleed,False,,0,,whole window
+PRR,frovatriptan__acute_renal_failure,False,,0,,whole window
+PRR,gatifloxacin__acute_liver_injury,False,,0,,whole window
+PRR,gatifloxacin__acute_mi,False,,0,,whole window
+PRR,gatifloxacin__acute_renal_failure,False,,0,,whole window
+PRR,hyoscyamine__acute_liver_injury,False,,0,,whole window
+PRR,hyoscyamine__acute_mi,False,,0,,whole window
+PRR,hyoscyamine__acute_renal_failure,False,,0,,whole window
+PRR,hyoscyamine__upper_gi_bleed,False,,0,,whole window
+PRR,lamivudine__upper_gi_bleed,False,,0,,whole window
+PRR,lipase__acute_liver_injury,False,,0,,whole window
+PRR,lipase__acute_mi,False,,0,,whole window
+PRR,lipase__acute_renal_failure,False,,0,,whole window
+PRR,lipase__upper_gi_bleed,False,,0,,whole window
+PRR,loratadine__acute_mi,False,,0,,whole window
+PRR,loratadine__acute_renal_failure,False,,0,,whole window
+PRR,loratadine__upper_gi_bleed,False,,0,,whole window
+PRR,methocarbamol__acute_mi,False,,0,,whole window
+PRR,methocarbamol__acute_renal_failure,False,2019-08,5,,whole window
+PRR,methocarbamol__upper_gi_bleed,False,,0,,whole window
+PRR,miconazole__acute_liver_injury,False,,0,,whole window
+PRR,miconazole__acute_mi,False,,0,,whole window
+PRR,miconazole__acute_renal_failure,False,,0,,whole window
+PRR,miconazole__upper_gi_bleed,False,,0,,whole window
+PRR,neostigmine__acute_liver_injury,False,2005-01,107,,whole window
+PRR,neostigmine__acute_renal_failure,False,,0,,whole window
+PRR,neostigmine__upper_gi_bleed,False,,0,,whole window
+PRR,nortriptyline__acute_renal_failure,False,,0,,whole window
+PRR,oxybutynin__acute_liver_injury,False,,0,,whole window
+PRR,oxybutynin__acute_mi,False,,0,,whole window
+PRR,oxybutynin__upper_gi_bleed,False,,0,,whole window
+PRR,paromomycin__acute_liver_injury,False,,0,,whole window
+PRR,paromomycin__acute_mi,False,,0,,whole window
+PRR,paromomycin__acute_renal_failure,False,,0,,whole window
+PRR,paromomycin__upper_gi_bleed,False,,0,,whole window
+PRR,phentolamine__acute_liver_injury,False,,0,,whole window
+PRR,phentolamine__acute_renal_failure,False,,0,,whole window
+PRR,phentolamine__upper_gi_bleed,False,,0,,whole window
+PRR,primidone__acute_liver_injury,False,,0,,whole window
+PRR,primidone__acute_mi,False,,0,,whole window
+PRR,primidone__acute_renal_failure,False,,0,,whole window
+PRR,propantheline__acute_liver_injury,False,,0,,whole window
+PRR,propantheline__acute_mi,False,,0,,whole window
+PRR,propantheline__upper_gi_bleed,False,,0,,whole window
+PRR,rizatriptan__acute_renal_failure,False,,0,,whole window
+PRR,rosiglitazone__upper_gi_bleed,False,,0,,whole window
+PRR,salmeterol__acute_liver_injury,False,,0,,whole window
+PRR,salmeterol__acute_mi,False,,0,,whole window
+PRR,salmeterol__upper_gi_bleed,False,,0,,whole window
+PRR,simethicone__acute_mi,False,,0,,whole window
+PRR,simethicone__acute_renal_failure,False,2018-04,21,,whole window
+PRR,simethicone__upper_gi_bleed,False,2012-04,2,,whole window
+PRR,sucralfate__acute_liver_injury,False,,0,,whole window
+PRR,sucralfate__acute_mi,False,,0,,whole window
+PRR,sucralfate__upper_gi_bleed,False,2005-01,180,,whole window
+PRR,terbinafine__acute_mi,False,,0,,whole window
+PRR,terbinafine__upper_gi_bleed,False,,0,,whole window
+PRR,tetrahydrocannabinol__acute_liver_injury,False,,0,,whole window
+PRR,tetrahydrocannabinol__acute_mi,False,,0,,whole window
+PRR,tetrahydrocannabinol__acute_renal_failure,False,,0,,whole window
+PRR,tetrahydrocannabinol__upper_gi_bleed,False,,0,,whole window
+PRR,thiothixene__acute_mi,False,,0,,whole window
+PRR,thiothixene__acute_renal_failure,False,,0,,whole window
+PRR,thiothixene__upper_gi_bleed,False,,0,,whole window
+PRR,tinidazole__acute_liver_injury,False,,0,,whole window
+PRR,tinidazole__acute_mi,False,,0,,whole window
+PRR,tinidazole__acute_renal_failure,False,,0,,whole window
+PRR,tinidazole__upper_gi_bleed,False,,0,,whole window
+PRR,tipranavir__acute_mi,False,,0,,whole window
+PRR,urea__acute_mi,False,,0,,whole window
+PRR,urea__acute_renal_failure,False,,0,,whole window
+PRR,urea__upper_gi_bleed,False,,0,,whole window
+PRR,zafirlukast__acute_mi,False,,0,,whole window
+PRR,zafirlukast__acute_renal_failure,False,,0,,whole window
+PRR,rosiglitazone__acute_mi,True,2009-05,128,-24.38,whole window
+PRR,rofecoxib__acute_mi,True,2005-01,180,-4.07,whole window
+PRR,tegaserod__ischaemic_cv_event,True,2018-03,22,-132.07,whole window
+PRR,pergolide__cardiac_valve_disease,True,2005-01,180,25.82,whole window
+PRR,exenatide__pancreatitis,True,2005-11,124,22.47,whole window
+PRR,varenicline__suicidality,True,2007-12,145,-1.38,whole window
+PRR,sitagliptin__pancreatitis,True,2009-11,122,-2.2,whole window
+PRR,dronedarone__acute_liver_injury,True,2011-02,107,-1.51,whole window
+PRR,dabigatran__haemorrhage,True,2007-04,148,55.23,whole window
+PRR,fingolimod__bradyarrhythmia,True,2011-01,108,10.58,whole window
+PRR,dalfampridine__seizure,True,2010-04,75,26.74,whole window
+PRR,telaprevir__severe_cutaneous_reaction,True,2011-09,96,14.62,whole window
+PRR,ezogabine__pigmentation,True,2013-05,80,-1.18,whole window
+PRR,ponatinib__vascular_occlusion,True,,0,,whole window
+PRR,saxagliptin__heart_failure,True,2018-04,21,-50.6,whole window
+PRR,canagliflozin__ketoacidosis,True,2013-06,79,22.44,whole window
+PRR,dolutegravir__neural_tube_defect,True,2018-08,17,-3.48,whole window
+PRR,canagliflozin__fournier_gangrene,True,2018-05,20,2.92,whole window
+PRR,tofacitinib__venous_thromboembolism,True,,0,,whole window
+PRR,telithromycin__acute_liver_injury,True,2006-09,160,-8.34,whole window
+PRR,exenatide__acute_renal_failure,True,,0,,whole window
+PRR,varenicline__ischaemic_cv_event,True,,0,,whole window
+PRR,asenapine__hypersensitivity,True,,0,,whole window
+PRR,dasatinib__pulmonary_hypertension,True,2007-04,104,53.36,whole window
+PRR,aliskiren__renal_or_hyperkalaemia,True,2010-11,110,16.62,whole window
+PRR,peginesatide__hypersensitivity,True,2012-10,87,3.75,whole window
+PRR,tolvaptan__acute_liver_injury,True,2015-08,53,-28.06,whole window
+PRR,regadenoson__acute_mi,True,,0,,whole window
+PRR,dimethyl_fumarate__pml,True,,0,,whole window
+PRR,varenicline__seizure,True,,0,,whole window
+PRR,sofosbuvir__bradyarrhythmia,True,,0,,whole window
+PRR,ferumoxytol__hypersensitivity,True,2010-02,119,60.94,whole window
+PRR,sitagliptin__arthralgia,True,,0,,whole window
+PRR,ombitasvir__acute_liver_injury,True,2015-02,1,7.72,whole window
+PRR,canagliflozin__amputation,True,2016-06,43,-1.45,whole window
+PRR,canagliflozin__acute_renal_failure,True,2013-07,58,34.43,whole window
+PRR,obeticholic_acid__acute_liver_injury,True,,0,,whole window
+PRR,febuxostat__cardiac_death,True,,0,,whole window
+PRR,glecaprevir__acute_liver_injury,True,,0,,whole window
+GPS,acarbose__acute_mi,False,,0,,whole window
+GPS,acarbose__acute_renal_failure,False,2007-10,147,,whole window
+GPS,acarbose__upper_gi_bleed,False,,0,,whole window
+GPS,acetazolamide__acute_mi,False,,0,,whole window
+GPS,adenosine__acute_liver_injury,False,,0,,whole window
+GPS,adenosine__acute_renal_failure,False,,0,,whole window
+GPS,adenosine__upper_gi_bleed,False,,0,,whole window
+GPS,almotriptan__acute_liver_injury,False,,0,,whole window
+GPS,almotriptan__acute_renal_failure,False,,0,,whole window
+GPS,benzonatate__acute_liver_injury,False,,0,,whole window
+GPS,benzonatate__acute_mi,False,,0,,whole window
+GPS,benzonatate__acute_renal_failure,False,2018-04,21,,whole window
+GPS,benzonatate__upper_gi_bleed,False,,0,,whole window
+GPS,bromfenac__acute_mi,False,,0,,whole window
+GPS,bromfenac__acute_renal_failure,False,,0,,whole window
+GPS,bromfenac__upper_gi_bleed,False,,0,,whole window
+GPS,chlorazepate__acute_mi,False,,0,,whole window
+GPS,chlorazepate__acute_renal_failure,False,2015-01,49,,whole window
+GPS,chlorazepate__upper_gi_bleed,False,,0,,whole window
+GPS,clozapine__acute_renal_failure,False,,0,,whole window
+GPS,darifenacin__acute_mi,False,,0,,whole window
+GPS,darifenacin__acute_renal_failure,False,,0,,whole window
+GPS,darifenacin__upper_gi_bleed,False,,0,,whole window
+GPS,dicyclomine__acute_liver_injury,False,,0,,whole window
+GPS,dicyclomine__acute_mi,False,,0,,whole window
+GPS,dicyclomine__acute_renal_failure,False,2019-02,11,,whole window
+GPS,dicyclomine__upper_gi_bleed,False,,0,,whole window
+GPS,didanosine__acute_mi,False,,0,,whole window
+GPS,droperidol__acute_liver_injury,False,,0,,whole window
+GPS,droperidol__acute_mi,False,,0,,whole window
+GPS,droperidol__upper_gi_bleed,False,,0,,whole window
+GPS,eletriptan__acute_renal_failure,False,,0,,whole window
+GPS,ergotamine__acute_liver_injury,False,,0,,whole window
+GPS,ergotamine__acute_renal_failure,False,,0,,whole window
+GPS,ergotamine__upper_gi_bleed,False,,0,,whole window
+GPS,flavoxate__acute_liver_injury,False,,0,,whole window
+GPS,flavoxate__acute_mi,False,,0,,whole window
+GPS,flavoxate__acute_renal_failure,False,,0,,whole window
+GPS,flutamide__acute_mi,False,,0,,whole window
+GPS,flutamide__acute_renal_failure,False,,0,,whole window
+GPS,fluticasone__acute_liver_injury,False,,0,,whole window
+GPS,fluticasone__acute_mi,False,,0,,whole window
+GPS,fluticasone__upper_gi_bleed,False,,0,,whole window
+GPS,frovatriptan__acute_renal_failure,False,,0,,whole window
+GPS,gatifloxacin__acute_liver_injury,False,,0,,whole window
+GPS,gatifloxacin__acute_mi,False,,0,,whole window
+GPS,gatifloxacin__acute_renal_failure,False,,0,,whole window
+GPS,hyoscyamine__acute_liver_injury,False,,0,,whole window
+GPS,hyoscyamine__acute_mi,False,,0,,whole window
+GPS,hyoscyamine__acute_renal_failure,False,,0,,whole window
+GPS,hyoscyamine__upper_gi_bleed,False,,0,,whole window
+GPS,lamivudine__upper_gi_bleed,False,,0,,whole window
+GPS,lipase__acute_liver_injury,False,,0,,whole window
+GPS,lipase__acute_mi,False,,0,,whole window
+GPS,lipase__acute_renal_failure,False,,0,,whole window
+GPS,lipase__upper_gi_bleed,False,,0,,whole window
+GPS,loratadine__acute_mi,False,,0,,whole window
+GPS,loratadine__acute_renal_failure,False,,0,,whole window
+GPS,loratadine__upper_gi_bleed,False,,0,,whole window
+GPS,methocarbamol__acute_mi,False,,0,,whole window
+GPS,methocarbamol__acute_renal_failure,False,2019-08,5,,whole window
+GPS,methocarbamol__upper_gi_bleed,False,,0,,whole window
+GPS,miconazole__acute_liver_injury,False,,0,,whole window
+GPS,miconazole__acute_mi,False,,0,,whole window
+GPS,miconazole__acute_renal_failure,False,,0,,whole window
+GPS,miconazole__upper_gi_bleed,False,,0,,whole window
+GPS,neostigmine__acute_liver_injury,False,2006-12,95,,whole window
+GPS,neostigmine__acute_renal_failure,False,,0,,whole window
+GPS,neostigmine__upper_gi_bleed,False,,0,,whole window
+GPS,nortriptyline__acute_renal_failure,False,,0,,whole window
+GPS,oxybutynin__acute_liver_injury,False,,0,,whole window
+GPS,oxybutynin__acute_mi,False,,0,,whole window
+GPS,oxybutynin__upper_gi_bleed,False,,0,,whole window
+GPS,paromomycin__acute_liver_injury,False,,0,,whole window
+GPS,paromomycin__acute_mi,False,,0,,whole window
+GPS,paromomycin__acute_renal_failure,False,,0,,whole window
+GPS,paromomycin__upper_gi_bleed,False,,0,,whole window
+GPS,phentolamine__acute_liver_injury,False,,0,,whole window
+GPS,phentolamine__acute_renal_failure,False,,0,,whole window
+GPS,phentolamine__upper_gi_bleed,False,,0,,whole window
+GPS,primidone__acute_liver_injury,False,,0,,whole window
+GPS,primidone__acute_mi,False,,0,,whole window
+GPS,primidone__acute_renal_failure,False,,0,,whole window
+GPS,propantheline__acute_liver_injury,False,,0,,whole window
+GPS,propantheline__acute_mi,False,,0,,whole window
+GPS,propantheline__upper_gi_bleed,False,,0,,whole window
+GPS,rizatriptan__acute_renal_failure,False,,0,,whole window
+GPS,rosiglitazone__upper_gi_bleed,False,,0,,whole window
+GPS,salmeterol__acute_liver_injury,False,,0,,whole window
+GPS,salmeterol__acute_mi,False,,0,,whole window
+GPS,salmeterol__upper_gi_bleed,False,,0,,whole window
+GPS,simethicone__acute_mi,False,,0,,whole window
+GPS,simethicone__acute_renal_failure,False,2018-04,21,,whole window
+GPS,simethicone__upper_gi_bleed,False,2012-04,2,,whole window
+GPS,sucralfate__acute_liver_injury,False,,0,,whole window
+GPS,sucralfate__acute_mi,False,,0,,whole window
+GPS,sucralfate__upper_gi_bleed,False,2005-03,178,,whole window
+GPS,terbinafine__acute_mi,False,,0,,whole window
+GPS,terbinafine__upper_gi_bleed,False,,0,,whole window
+GPS,tetrahydrocannabinol__acute_liver_injury,False,,0,,whole window
+GPS,tetrahydrocannabinol__acute_mi,False,,0,,whole window
+GPS,tetrahydrocannabinol__acute_renal_failure,False,,0,,whole window
+GPS,tetrahydrocannabinol__upper_gi_bleed,False,,0,,whole window
+GPS,thiothixene__acute_mi,False,,0,,whole window
+GPS,thiothixene__acute_renal_failure,False,,0,,whole window
+GPS,thiothixene__upper_gi_bleed,False,,0,,whole window
+GPS,tinidazole__acute_liver_injury,False,,0,,whole window
+GPS,tinidazole__acute_mi,False,,0,,whole window
+GPS,tinidazole__acute_renal_failure,False,,0,,whole window
+GPS,tinidazole__upper_gi_bleed,False,,0,,whole window
+GPS,tipranavir__acute_mi,False,,0,,whole window
+GPS,urea__acute_mi,False,,0,,whole window
+GPS,urea__acute_renal_failure,False,,0,,whole window
+GPS,urea__upper_gi_bleed,False,,0,,whole window
+GPS,zafirlukast__acute_mi,False,,0,,whole window
+GPS,zafirlukast__acute_renal_failure,False,,0,,whole window
+GPS,rosiglitazone__acute_mi,True,2009-06,127,-25.36,whole window
+GPS,rofecoxib__acute_mi,True,2005-01,180,-4.07,whole window
+GPS,tegaserod__ischaemic_cv_event,True,2018-02,23,-131.06,whole window
+GPS,pergolide__cardiac_valve_disease,True,2005-01,180,25.82,whole window
+GPS,exenatide__pancreatitis,True,2009-12,121,-26.55,whole window
+GPS,varenicline__suicidality,True,2007-12,145,-1.38,whole window
+GPS,sitagliptin__pancreatitis,True,2009-11,122,-2.2,whole window
+GPS,dronedarone__acute_liver_injury,True,2011-02,107,-1.51,whole window
+GPS,dabigatran__haemorrhage,True,2008-05,140,42.18,whole window
+GPS,fingolimod__bradyarrhythmia,True,2011-03,106,8.64,whole window
+GPS,dalfampridine__seizure,True,2010-08,72,22.7,whole window
+GPS,telaprevir__severe_cutaneous_reaction,True,2011-10,95,13.6,whole window
+GPS,ezogabine__pigmentation,True,2013-05,80,-1.18,whole window
+GPS,ponatinib__vascular_occlusion,True,,0,,whole window
+GPS,saxagliptin__heart_failure,True,2018-04,21,-50.6,whole window
+GPS,canagliflozin__ketoacidosis,True,2013-07,78,21.42,whole window
+GPS,dolutegravir__neural_tube_defect,True,2018-08,17,-3.48,whole window
+GPS,canagliflozin__fournier_gangrene,True,2018-05,20,2.92,whole window
+GPS,tofacitinib__venous_thromboembolism,True,,0,,whole window
+GPS,telithromycin__acute_liver_injury,True,2006-09,160,-8.34,whole window
+GPS,exenatide__acute_renal_failure,True,,0,,whole window
+GPS,varenicline__ischaemic_cv_event,True,,0,,whole window
+GPS,asenapine__hypersensitivity,True,,0,,whole window
+GPS,dasatinib__pulmonary_hypertension,True,2011-10,99,-0.69,whole window
+GPS,aliskiren__renal_or_hyperkalaemia,True,2010-12,109,15.61,whole window
+GPS,peginesatide__hypersensitivity,True,2012-10,87,3.75,whole window
+GPS,tolvaptan__acute_liver_injury,True,2015-08,53,-28.06,whole window
+GPS,regadenoson__acute_mi,True,,0,,whole window
+GPS,dimethyl_fumarate__pml,True,,0,,whole window
+GPS,varenicline__seizure,True,,0,,whole window
+GPS,sofosbuvir__bradyarrhythmia,True,,0,,whole window
+GPS,ferumoxytol__hypersensitivity,True,2010-02,119,60.94,whole window
+GPS,sitagliptin__arthralgia,True,,0,,whole window
+GPS,ombitasvir__acute_liver_injury,True,,0,,whole window
+GPS,canagliflozin__amputation,True,2016-06,43,-1.45,whole window
+GPS,canagliflozin__acute_renal_failure,True,2013-09,56,32.43,whole window
+GPS,obeticholic_acid__acute_liver_injury,True,,0,,whole window
+GPS,febuxostat__cardiac_death,True,,0,,whole window
+GPS,glecaprevir__acute_liver_injury,True,,0,,whole window

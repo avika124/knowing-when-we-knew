@@ -57,3 +57,37 @@ The timing claim:
   and not a fresh test.
 
 Whatever the outcome, it is reported.
+
+## Result
+
+The timing claim holds. The sweep gave the published walk-forward run at a
+target of 10%. With 11 false alarms of 116 for each method, walk-forward:
+
+| HMM (Baum-Welch, level) against | Both alarm | Earlier | Tied | Later | Median gap | p |
+|---|---|---|---|---|---|---|
+| BCPNN | 24 | 16 | 7 | 1 | 1.5 months | 0.0003 |
+| GPS | 24 | 13 | 10 | 1 | 1.0 months | 0.002 |
+| PRR | 25 | 8 | 15 | 2 | 0 months | 0.11 |
+
+Against BCPNN the HMM was earlier more often than later at every N from 6 to
+23, with p below 0.05 each time. Over all 39 cases it was earlier in 21
+and later in 1. The interval for earlier minus later cases is 5 to 24. With
+settings fitted on the whole window it was earlier in 18 and later in 2.
+
+Against PRR the lead is not clear. The interval is -2 to 13. Over all 39 cases
+the HMM was earlier in 12 and later in 2 (p = 0.01).
+
+## Added after the run
+
+The median false alarm of the HMM fell in 2005-03 and that of BCPNN in
+2005-12, so I checked whether the HMM is simply quicker to alarm on every
+pair. These checks were not planned. They use `speed_pairs.csv`, at N = 11 in
+the walk-forward replay.
+
+- On the 9 harmless pairs where both alarm, the HMM was earlier in 2, tied in 6
+  and later in 1. That is a small number, but it shows no general head start.
+- Its false alarms were shorter: 318 months in alarm over all harmless pairs,
+  against 483 for BCPNN.
+- Not every lead was useful. Of the 16 cases where the HMM was earlier, its
+  alarm came before the FDA action in 10. In 11 of the 16 the lead was five
+  months or less.

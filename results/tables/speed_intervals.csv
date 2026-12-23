@@ -1,0 +1,7 @@
+settings,rival,net_low,net_high
+walk-forward,BCPNN,5.0,24.0
+walk-forward,PRR,-2.0,13.024999999999864
+walk-forward,GPS,2.0,22.0
+whole window,BCPNN,7.0,26.0
+whole window,PRR,-1.0,15.0
+whole window,GPS,5.0,22.024999999999864

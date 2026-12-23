@@ -48,6 +48,8 @@ It fits the tuning pool better than the plain HMM and finds more of the small pl
 
 The reason is the one in point 3. A constant baseline makes "safe" too narrow in a new way: the reporting ratio of a harmless pair drifts over 16 years, and the model reads the drift as a switch to risky. Left at a belief of one half it alarms on 88% of the held out negative controls, and matching 10% false alarms needs log odds of 17. A check added after the first run supports this. The 20 negative controls with the highest scores had ratios that moved by a median factor of 2.6 between the two halves of the window, against 1.4 for the rest. The learned settings are also unstable. The risky rate came out at 2.6 times the baseline on one half of the reference set and 1.3 on the other, where the plain HMM learns 3.4 and 3.9.
 
+**Speed at equal false alarms.** A method that alarms more often also alarms sooner, so I lined the methods up at the same number of false alarms, with every setting learned from past data only ([`data/reference/SPEED_PLAN.md`](data/reference/SPEED_PLAN.md)). With 11 false alarms of 116 for each, the HMM is earlier than BCPNN in 16 of 24 cases and later in 1, by a median of 1.5 months (p = 0.0003). It stays ahead at every level from 5% to 20%. Against PRR, the simplest method, the lead is not clear: 8 earlier, 15 tied and 2 later (p = 0.11).
+
 **Comparing within the same illness.** Patients with one illness may report an event more often whatever they take, so I also compared each drug with other drugs used for the same illness ([`src/kwwk/illness.py`](src/kwwk/illness.py)), with the plan fixed before the download ([`data/reference/ILLNESS_PLAN.md`](data/reference/ILLNESS_PLAN.md)). It did not help. The HMM had an alarm standing in 9 of 39 cases, against 11 with the usual comparison. It found more of the small planted signals (31% against 20% for a rise of 2 in the ratio) and fewer of the large ones (60% against 68% for a rise of 4). Drugs for one illness often share a side effect: dabigatran's bleeding ratio fell from 14.7 to 1.3 once it was compared with other drugs for atrial fibrillation. My rule for finding a drug's illness was also wrong for some drugs that treat common illnesses, so this tests one version of the idea.
 
 ## How it works
@@ -71,6 +73,7 @@ python scripts/run_crossfit.py       # cross fitted error rates
 python scripts/run_sensitivity.py    # robustness checks
 python scripts/run_prospective.py    # settings refit every month, about 30 minutes
 python scripts/run_baseline.py       # a baseline for each pair, about 10 minutes
+python scripts/run_speed.py          # timing at equal false alarms, about 1 minute
 python scripts/run_illness.py        # same-illness comparison, about 1 minute
 python report/make_figures.py        # figures for the paper
 ```
@@ -80,7 +83,7 @@ The counts are committed in `data/processed`. `scripts/fetch_data.py` downloads 
 ## Limitations
 
 1. The cases are not a random sample of FDA actions. Several share a drug, and the exact tests treat them as independent.
-2. In the main replay the learned parameters and matched thresholds were fit on tuning controls over the whole window. Only the scores are free of hindsight. A walk forward replay refits both every month from earlier data alone, after a 12 month burn in. The timing result holds: the HMM is first in 17 of 24 cases and later in 1, by a median of 1.5 months. But the false alarm rates drift apart. The HMM alarms on 20 of 116 held out negative controls and BCPNN on 13, so part of the lead may be bought with false alarms. The plan was written before the run, in [`data/reference/PROSPECTIVE_PLAN.md`](data/reference/PROSPECTIVE_PLAN.md).
+2. In the main replay the learned parameters and matched thresholds were fit on tuning controls over the whole window. Only the scores are free of hindsight. A walk forward replay refits both every month from earlier data alone, after a 12 month burn in. The timing result holds: the HMM is first in 17 of 24 cases and later in 1, by a median of 1.5 months. But the false alarm rates drift apart. The HMM alarms on 20 of 116 held out negative controls and BCPNN on 13, so on its own that comparison is not fair. The plan was written before the run, in [`data/reference/PROSPECTIVE_PLAN.md`](data/reference/PROSPECTIVE_PLAN.md). The check at equal false alarms above settles it.
 3. openFDA starts in 2004, so older signals are cut off.
 4. Drugs are matched by name and events by hand picked term lists. Whether the FDA cited reports or a trial is a reading of its announcements.
 

@@ -14,7 +14,7 @@ import pandas as pd
 from .alarm import tune_threshold
 from .stats import sign_test
 
-TARGETS = np.arange(0.0025, 0.4001, 0.0025)
+TARGETS = np.round(np.arange(1, 161) * 0.0025, 4)
 
 
 def threshold_table(peaks, targets=TARGETS):
@@ -23,8 +23,8 @@ def threshold_table(peaks, targets=TARGETS):
     ``peaks[t]`` holds the highest score each tuning negative had reached
     before period t, under the settings of period t.
     """
-    return np.array([[tune_threshold(pd.DataFrame({"peak": p}), q) for p in peaks]
-                     for q in targets])
+    frames = [pd.DataFrame({"peak": p}) for p in peaks]
+    return np.array([[tune_threshold(f, q) for f in frames] for q in targets])
 
 
 def first_alarms(scores, thresholds):
