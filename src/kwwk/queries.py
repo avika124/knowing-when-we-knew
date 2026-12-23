@@ -46,8 +46,13 @@ def both_clause(terms, event):
 
 
 def illness_clause(terms):
-    """Reports in which any drug was taken for one of the given indications."""
-    return "(" + " OR ".join(f"{INDICATION_FIELD}:{_quote(t)}" for t in terms) + ")"
+    """Reports in which any drug was taken for one of the given indications.
+
+    openFDA lists "Crohn's disease" with a caret for the apostrophe, but only
+    accepts the apostrophe in a search.
+    """
+    return "(" + " OR ".join(
+        f"{INDICATION_FIELD}:{_quote(t.replace('^', chr(39)))}" for t in terms) + ")"
 
 
 def received_between(first, last):

@@ -1,0 +1,21 @@
+outcome,first_is,second_is,n,first,second,only_first,only_second,p_value,median_gap_months
+alarm standing at FDA action,"same illness, HMM (Baum-Welch, level)","all drugs, HMM (Baum-Welch, level)",39,9,11,0.0,2.0,0.5,
+earlier alarm where both alarm,"same illness, HMM (Baum-Welch, level)","all drugs, HMM (Baum-Welch, level)",22,3,11,,,0.0574,-0.5
+held-out negative controls that alarm,"same illness, HMM (Baum-Welch, level)","all drugs, HMM (Baum-Welch, level)",116,7,8,4.0,5.0,1.0,
+held-out positive controls found,"same illness, HMM (Baum-Welch, level)","all drugs, HMM (Baum-Welch, level)",86,17,21,4.0,8.0,0.3877,
+alarm standing at FDA action,"same illness, BCPNN","all drugs, BCPNN",39,8,10,1.0,3.0,0.625,
+earlier alarm where both alarm,"same illness, BCPNN","all drugs, BCPNN",18,3,6,,,0.5078,0.0
+held-out negative controls that alarm,"same illness, BCPNN","all drugs, BCPNN",116,5,6,4.0,5.0,1.0,
+held-out positive controls found,"same illness, BCPNN","all drugs, BCPNN",86,20,28,6.0,14.0,0.1153,
+alarm standing at FDA action,"same illness, PRR","all drugs, PRR",39,7,10,0.0,3.0,0.25,
+earlier alarm where both alarm,"same illness, PRR","all drugs, PRR",17,2,9,,,0.0654,-1.0
+held-out negative controls that alarm,"same illness, PRR","all drugs, PRR",116,7,8,3.0,4.0,1.0,
+held-out positive controls found,"same illness, PRR","all drugs, PRR",86,17,31,3.0,17.0,0.0026,
+alarm standing at FDA action,"same illness, GPS","all drugs, GPS",39,7,10,0.0,3.0,0.25,
+earlier alarm where both alarm,"same illness, GPS","all drugs, GPS",18,1,11,,,0.0063,-1.0
+held-out negative controls that alarm,"same illness, GPS","all drugs, GPS",116,4,6,3.0,5.0,0.7266,
+held-out positive controls found,"same illness, GPS","all drugs, GPS",86,20,29,5.0,14.0,0.0636,
+alarm standing at FDA action,"same illness, HMM (Baum-Welch, level)","same illness, BCPNN",39,9,8,2.0,1.0,1.0,
+earlier alarm where both alarm,"same illness, HMM (Baum-Welch, level)","same illness, BCPNN",20,13,4,,,0.049,1.95
+held-out negative controls that alarm,"same illness, HMM (Baum-Welch, level)","same illness, BCPNN",116,7,5,5.0,3.0,0.7266,
+held-out positive controls found,"same illness, HMM (Baum-Welch, level)","same illness, BCPNN",86,17,20,2.0,5.0,0.4531,

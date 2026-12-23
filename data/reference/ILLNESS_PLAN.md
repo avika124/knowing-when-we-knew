@@ -84,3 +84,38 @@ held-out false alarms do not rise with it.
 - These 39 cases have been analysed before, so this is not a fresh test.
 
 Whatever the outcome, it is reported.
+
+## Result
+
+By the rule above it is not an improvement. The old comparison reproduced the
+published tables. At matched false alarms, for the HMM (Baum-Welch, level):
+
+| | All drugs | Same illness | p |
+|---|---|---|---|
+| Alarm standing when the FDA acted, of 39 | 11 | 9 | 0.50 |
+| Held-out positive controls found, of 86 | 21 | 17 | 0.39 |
+| Held-out negative controls that alarm, of 116 | 8 | 7 | 1.00 |
+
+Where both alarm, the new comparison was earlier in 3 cases and later in 11
+(p = 0.06). PRR, BCPNN and GPS also had fewer standing alarms with it. With
+the new comparison for both, the HMM was earlier than BCPNN in 13 cases and
+later in 4 (p = 0.05), against 20 and 2 with the old one.
+
+Planted signals moved both ways. The HMM found more small ones: 16% against
+11% for a rise of 1 in the ratio, and 31% against 20% for a rise of 2 (gap 10
+points, interval 3 to 19). It found fewer large ones: 60% against 68% for a
+rise of 4, and 86% against 92% for a rise of 9.
+
+## Added after the run
+
+These checks were not planned. They use `results/tables/illness_ratios.csv`
+and were made to explain the result. No other version of the method was tried.
+
+- Harmless pairs were not calmed overall. Of 214 with a joint report, 30 fell
+  below a ratio of 2 and 23 rose to 2 or more. Benzonatate with renal failure
+  went from 6.3 to 1.4, imipramine with renal failure from 1.4 to 8.8.
+- Real signals shrank. The median ratio went from 5.6 to 2.9 for the cases and
+  from 2.2 to 1.3 for the positive controls. Dabigatran with haemorrhage went
+  from 14.7 to 1.3, because the other drugs for atrial fibrillation include
+  anticoagulants that also cause bleeding. It is one of the two lost cases;
+  the other is sitagliptin with pancreatitis.

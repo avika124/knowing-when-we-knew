@@ -92,3 +92,4 @@ def test_pairs_without_a_group_keep_the_old_background():
 
 def test_illness_query():
     assert illness_clause(["GLAUCOMA"]) == '(patient.drug.drugindication.exact:"GLAUCOMA")'
+    assert "\"CROHN'S DISEASE\"" in illness_clause(["CROHN^S DISEASE"])

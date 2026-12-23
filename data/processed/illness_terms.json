@@ -1,0 +1,1297 @@
+{
+ "source": "openFDA drug adverse event API (FAERS)",
+ "fetched_on": "2026-12-23",
+ "window": [
+  "2004-01",
+  "2019-12"
+ ],
+ "illnesses": {
+  "abacavir": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV infection"
+  ],
+  "acarbose": [
+   "CORONARY ARTERY DISEASE",
+   "DIABETES MELLITUS",
+   "DIABETES MELLITUS NON-INSULIN-DEPENDENT",
+   "DYSLIPIDAEMIA",
+   "Diabetes mellitus",
+   "TYPE 2 DIABETES MELLITUS"
+  ],
+  "acetazolamide": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "GLAUCOMA",
+   "IDIOPATHIC INTRACRANIAL HYPERTENSION",
+   "INTRAOCULAR PRESSURE INCREASED",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "acyclovir": [
+   "ANTIVIRAL PROPHYLAXIS",
+   "CHRONIC LYMPHOCYTIC LEUKAEMIA",
+   "INFECTION PROPHYLAXIS",
+   "NAUSEA",
+   "PLASMA CELL MYELOMA"
+  ],
+  "adenosine": [
+   "CARDIAC STRESS TEST",
+   "SUPRAVENTRICULAR TACHYCARDIA",
+   "TACHYCARDIA"
+  ],
+  "aliskiren": [
+   "CARDIAC FAILURE",
+   "CARDIOVASCULAR DISORDER",
+   "HYPERTENSION",
+   "Hypertension"
+  ],
+  "allopurinol": [
+   "ACUTE MYELOID LEUKAEMIA",
+   "CHRONIC LYMPHOCYTIC LEUKAEMIA",
+   "GOUT",
+   "HYPERURICAEMIA"
+  ],
+  "almotriptan": [
+   "HEADACHE",
+   "Headache",
+   "MIGRAINE",
+   "MIGRAINE PROPHYLAXIS",
+   "Migraine",
+   "NARCOLEPSY",
+   "NAUSEA"
+  ],
+  "amlodipine": [],
+  "amoxapine": [
+   "DEPRESSION",
+   "MAJOR DEPRESSION"
+  ],
+  "asenapine": [
+   "BIPOLAR DISORDER",
+   "BIPOLAR I DISORDER",
+   "PSYCHOTIC DISORDER",
+   "SCHIZOAFFECTIVE DISORDER",
+   "SCHIZOPHRENIA",
+   "Schizophrenia"
+  ],
+  "benzocaine": [
+   "ANAESTHESIA",
+   "COUGH",
+   "LOCAL ANAESTHESIA",
+   "OROPHARYNGEAL PAIN"
+  ],
+  "benzonatate": [
+   "COUGH",
+   "Cough",
+   "GASTROOESOPHAGEAL REFLUX DISEASE",
+   "Gastrooesophageal reflux disease",
+   "IDIOPATHIC PULMONARY FIBROSIS",
+   "INFECTION",
+   "NAUSEA"
+  ],
+  "bortezomib": [
+   "MULTIPLE MYELOMA",
+   "PLASMA CELL MYELOMA",
+   "Plasma cell myeloma"
+  ],
+  "bosentan": [
+   "COR PULMONALE CHRONIC",
+   "PULMONARY ARTERIAL HYPERTENSION",
+   "PULMONARY HYPERTENSION",
+   "Pulmonary arterial hypertension",
+   "Pulmonary hypertension"
+  ],
+  "bromfenac": [
+   "CATARACT OPERATION",
+   "DRY EYE",
+   "GLAUCOMA",
+   "POSTOPERATIVE CARE",
+   "PREOPERATIVE CARE"
+  ],
+  "bromocriptine": [
+   "ACROMEGALY",
+   "Acromegaly",
+   "HYPERPROLACTINAEMIA",
+   "PARKINSON'S DISEASE",
+   "PROLACTIN-PRODUCING PITUITARY TUMOUR",
+   "PROLACTINOMA"
+  ],
+  "busulfan": [
+   "ACUTE MYELOID LEUKAEMIA",
+   "Acute myeloid leukaemia",
+   "BONE MARROW CONDITIONING REGIMEN",
+   "Bone marrow conditioning regimen",
+   "GRAFT VERSUS HOST DISEASE",
+   "Graft versus host disease",
+   "PROPHYLAXIS AGAINST GRAFT VERSUS HOST DISEASE",
+   "Prophylaxis against graft versus host disease",
+   "STEM CELL TRANSPLANT",
+   "Stem cell transplant"
+  ],
+  "canagliflozin": [
+   "TYPE 2 DIABETES MELLITUS",
+   "Type 2 diabetes mellitus"
+  ],
+  "candesartan": [],
+  "capreomycin": [
+   "ANTIRETROVIRAL THERAPY",
+   "PULMONARY TUBERCULOSIS",
+   "Pulmonary tuberculosis",
+   "TUBERCULOSIS",
+   "Tuberculosis"
+  ],
+  "captopril": [],
+  "carbamazepine": [
+   "CONVULSION",
+   "EPILEPSY",
+   "SEIZURE",
+   "TRIGEMINAL NEURALGIA"
+  ],
+  "caspofungin": [
+   "ACUTE MYELOID LEUKAEMIA",
+   "ANTIFUNGAL PROPHYLAXIS",
+   "Antifungal prophylaxis",
+   "BRONCHOPULMONARY ASPERGILLOSIS",
+   "FUNGAL INFECTION",
+   "Fungal infection",
+   "INFECTION PROPHYLAXIS"
+  ],
+  "celecoxib": [
+   "ARTHRALGIA",
+   "ARTHRITIS",
+   "OSTEOARTHRITIS"
+  ],
+  "cerivastatin": [
+   "ARTHRITIS",
+   "BLOOD CHOLESTEROL INCREASED",
+   "BLOOD PRESSURE ABNORMAL",
+   "HYPERCHOLESTEROLAEMIA",
+   "HYPERLIPIDAEMIA"
+  ],
+  "chlorambucil": [
+   "B-CELL LYMPHOMA",
+   "CHRONIC LYMPHOCYTIC LEUKAEMIA",
+   "Chronic lymphocytic leukaemia",
+   "HODGKIN^S DISEASE",
+   "NON-HODGKIN^S LYMPHOMA"
+  ],
+  "chlorazepate": [
+   "SEIZURE"
+  ],
+  "chlorothiazide": [
+   "DIURETIC THERAPY",
+   "PULMONARY ARTERIAL HYPERTENSION",
+   "PULMONARY HYPERTENSION"
+  ],
+  "ciprofloxacin": [
+   "INFECTION",
+   "URINARY TRACT INFECTION"
+  ],
+  "citalopram": [
+   "DEPRESSION"
+  ],
+  "clindamycin": [
+   "CELLULITIS",
+   "INFECTION"
+  ],
+  "clopidogrel": [
+   "ANTICOAGULANT THERAPY",
+   "CARDIAC DISORDER",
+   "CORONARY ARTERY DISEASE",
+   "MYOCARDIAL INFARCTION",
+   "STENT PLACEMENT"
+  ],
+  "clozapine": [
+   "PSYCHOTIC DISORDER",
+   "SCHIZOAFFECTIVE DISORDER",
+   "SCHIZOPHRENIA",
+   "SCHIZOPHRENIA, PARANOID TYPE",
+   "Schizophrenia"
+  ],
+  "cosyntropin": [
+   "ACTH STIMULATION TEST",
+   "ADRENAL INSUFFICIENCY",
+   "HYPEREMESIS GRAVIDARUM",
+   "HYPOTENSION",
+   "INFECTION"
+  ],
+  "cyclosporine": [
+   "DRY EYE",
+   "IMMUNOSUPPRESSANT DRUG THERAPY",
+   "IMMUNOSUPPRESSION",
+   "Immunosuppressant drug therapy",
+   "PROPHYLAXIS AGAINST GRAFT VERSUS HOST DISEASE",
+   "Prophylaxis against graft versus host disease",
+   "RENAL TRANSPLANT"
+  ],
+  "dabigatran": [
+   "ANTICOAGULANT THERAPY",
+   "ATRIAL FIBRILLATION",
+   "CEREBROVASCULAR ACCIDENT PROPHYLAXIS"
+  ],
+  "dacarbazine": [
+   "CHEMOTHERAPY",
+   "HODGKIN'S DISEASE",
+   "HODGKIN^S DISEASE",
+   "Hodgkin^s disease",
+   "MALIGNANT MELANOMA",
+   "METASTATIC MALIGNANT MELANOMA"
+  ],
+  "dalfampridine": [
+   "GAIT DISTURBANCE",
+   "Gait disturbance",
+   "MULTIPLE SCLEROSIS",
+   "Multiple sclerosis"
+  ],
+  "darbepoetin alfa": [
+   "ANAEMIA",
+   "CHRONIC KIDNEY DISEASE",
+   "MYELODYSPLASTIC SYNDROME",
+   "NEPHROGENIC ANAEMIA",
+   "RENAL FAILURE CHRONIC"
+  ],
+  "darifenacin": [
+   "BLADDER DISORDER",
+   "GAIT DISTURBANCE",
+   "HYPERTONIC BLADDER",
+   "URINARY INCONTINENCE",
+   "WOUND TREATMENT",
+   "Wound treatment"
+  ],
+  "darunavir": [
+   "ANTIRETROVIRAL THERAPY",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV infection"
+  ],
+  "dasatinib": [
+   "ACUTE LYMPHOCYTIC LEUKAEMIA",
+   "Acute lymphocytic leukaemia",
+   "CHRONIC MYELOID LEUKAEMIA",
+   "Chronic myeloid leukaemia",
+   "LEUKAEMIA"
+  ],
+  "desipramine": [
+   "CATAPLEXY",
+   "NARCOLEPSY"
+  ],
+  "dicyclomine": [
+   "GASTROOESOPHAGEAL REFLUX DISEASE",
+   "Gastrooesophageal reflux disease",
+   "IRRITABLE BOWEL SYNDROME",
+   "MUSCLE SPASMS",
+   "NARCOLEPSY",
+   "NAUSEA",
+   "Narcolepsy"
+  ],
+  "didanosine": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV infection"
+  ],
+  "diflunisal": [
+   "ARTHRITIS",
+   "Arthritis",
+   "URINARY TRACT INFECTION"
+  ],
+  "diltiazem": [],
+  "dimethyl fumarate": [
+   "GAIT DISTURBANCE",
+   "Gait disturbance",
+   "MULTIPLE SCLEROSIS",
+   "Multiple sclerosis",
+   "RELAPSING-REMITTING MULTIPLE SCLEROSIS",
+   "Relapsing-remitting multiple sclerosis"
+  ],
+  "dipyridamole": [
+   "ANTICOAGULANT THERAPY",
+   "ANTIPLATELET THERAPY",
+   "CARDIAC STRESS TEST",
+   "CEREBROVASCULAR ACCIDENT",
+   "Cerebrovascular accident",
+   "TRANSIENT ISCHAEMIC ATTACK"
+  ],
+  "disulfiram": [
+   "ALCOHOL ABUSE",
+   "ALCOHOLISM",
+   "Alcoholism",
+   "DYSPEPSIA",
+   "LOWER RESPIRATORY TRACT INFECTION",
+   "MUSCULOSKELETAL DISCOMFORT"
+  ],
+  "dolutegravir": [
+   "HIV INFECTION",
+   "HIV infection"
+  ],
+  "dronedarone": [
+   "ANTICOAGULANT THERAPY",
+   "ARRHYTHMIA",
+   "ATRIAL FIBRILLATION",
+   "ATRIAL FLUTTER",
+   "CEREBROVASCULAR ACCIDENT PROPHYLAXIS"
+  ],
+  "droperidol": [
+   "ANAESTHESIA",
+   "ANTIBIOTIC PROPHYLAXIS",
+   "Anaesthesia",
+   "GENERAL ANAESTHESIA",
+   "INDUCTION OF ANAESTHESIA",
+   "NAUSEA"
+  ],
+  "efavirenz": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV infection",
+   "PROPHYLAXIS AGAINST HIV INFECTION",
+   "TUBERCULOSIS"
+  ],
+  "eletriptan": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "HEADACHE",
+   "Headache",
+   "MIGRAINE",
+   "MIGRAINE PROPHYLAXIS",
+   "Migraine",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "enalaprilat": [],
+  "entecavir": [
+   "CHRONIC HEPATITIS B",
+   "HEPATIC CIRRHOSIS",
+   "HEPATITIS B",
+   "HEPATOCELLULAR CARCINOMA",
+   "Hepatitis B"
+  ],
+  "epoetin alfa": [
+   "ANAEMIA",
+   "DIALYSIS",
+   "HYPERPARATHYROIDISM SECONDARY",
+   "NEPHROGENIC ANAEMIA",
+   "RENAL FAILURE CHRONIC"
+  ],
+  "ergotamine": [
+   "HEADACHE",
+   "HIV INFECTION",
+   "MIGRAINE",
+   "Migraine",
+   "RESTLESS LEGS SYNDROME"
+  ],
+  "erythromycin": [
+   "INFECTION"
+  ],
+  "escitalopram": [
+   "ANXIETY",
+   "DEPRESSION"
+  ],
+  "estradiol": [
+   "CONTRACEPTION",
+   "HORMONE REPLACEMENT THERAPY",
+   "ORAL CONTRACEPTION",
+   "PREMENSTRUAL SYNDROME"
+  ],
+  "estrogens, conjugated (usp)": [
+   "HORMONE REPLACEMENT THERAPY",
+   "HOT FLUSH",
+   "MENOPAUSAL SYMPTOMS",
+   "MENOPAUSE"
+  ],
+  "estropipate": [
+   "HORMONE REPLACEMENT THERAPY",
+   "MENOPAUSAL SYMPTOMS",
+   "MENOPAUSE"
+  ],
+  "etodolac": [],
+  "exenatide": [
+   "DIABETES MELLITUS NON-INSULIN-DEPENDENT",
+   "TYPE 2 DIABETES MELLITUS"
+  ],
+  "ezogabine": [
+   "COMPLEX PARTIAL SEIZURES",
+   "CONVULSION",
+   "EPILEPSY",
+   "PARTIAL SEIZURES",
+   "Partial seizures",
+   "SEIZURE"
+  ],
+  "factor viia": [
+   "ACQUIRED HAEMOPHILIA",
+   "Acquired haemophilia",
+   "FACTOR VIII DEFICIENCY",
+   "HAEMOPHILIA A WITH ANTI FACTOR VIII",
+   "HAEMORRHAGE",
+   "Haemorrhage",
+   "POST PROCEDURAL HAEMORRHAGE"
+  ],
+  "febuxostat": [
+   "BLOOD URIC ACID INCREASED",
+   "GOUT",
+   "HYPERURICAEMIA",
+   "Hyperuricaemia"
+  ],
+  "felbamate": [
+   "COMPLEX PARTIAL SEIZURES",
+   "CONVULSION",
+   "EPILEPSY",
+   "Epilepsy",
+   "LENNOX-GASTAUT SYNDROME",
+   "SEIZURE",
+   "Seizure"
+  ],
+  "ferrous gluconate": [
+   "ANAEMIA",
+   "MINERAL SUPPLEMENTATION"
+  ],
+  "ferumoxytol": [
+   "ANAEMIA",
+   "IMAGING PROCEDURE",
+   "IRON DEFICIENCY",
+   "IRON DEFICIENCY ANAEMIA",
+   "RENAL FAILURE CHRONIC"
+  ],
+  "fingolimod": [
+   "MULTIPLE SCLEROSIS",
+   "Multiple sclerosis",
+   "RELAPSING-REMITTING MULTIPLE SCLEROSIS",
+   "Relapsing-remitting multiple sclerosis"
+  ],
+  "flavoxate": [
+   "BENIGN PROSTATIC HYPERPLASIA",
+   "BLADDER DISORDER",
+   "CATAPLEXY",
+   "NARCOLEPSY",
+   "POLLAKIURIA"
+  ],
+  "fluconazole": [
+   "ACUTE MYELOID LEUKAEMIA",
+   "ANTIFUNGAL PROPHYLAXIS",
+   "FUNGAL INFECTION",
+   "INFECTION PROPHYLAXIS",
+   "NAUSEA"
+  ],
+  "fluoxetine": [
+   "DEPRESSION"
+  ],
+  "flurbiprofen": [
+   "ANALGESIC THERAPY",
+   "CANCER PAIN",
+   "INFECTION PROPHYLAXIS",
+   "PYREXIA"
+  ],
+  "flutamide": [
+   "HORMONE-REFRACTORY PROSTATE CANCER",
+   "Hormone-refractory prostate cancer",
+   "METASTASES TO BONE",
+   "PROSTATE CANCER",
+   "PROSTATE CANCER METASTATIC",
+   "PROSTATE CANCER STAGE IV",
+   "Prostate cancer"
+  ],
+  "fluticasone": [
+   "ASTHMA",
+   "Asthma",
+   "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+   "DYSPNOEA",
+   "HYPERSENSITIVITY"
+  ],
+  "frovatriptan": [
+   "DYSPEPSIA",
+   "Dyspepsia",
+   "HEADACHE",
+   "Headache",
+   "MIGRAINE",
+   "MIGRAINE PROPHYLAXIS",
+   "MIGRAINE WITHOUT AURA",
+   "Migraine",
+   "Migraine without aura"
+  ],
+  "gatifloxacin": [
+   "CATARACT OPERATION",
+   "MACULAR DEGENERATION",
+   "PNEUMONIA",
+   "POSTOPERATIVE CARE",
+   "URINARY TRACT INFECTION"
+  ],
+  "gemcitabine": [
+   "ADENOCARCINOMA PANCREAS",
+   "BLADDER CANCER",
+   "NON-SMALL CELL LUNG CANCER",
+   "PANCREATIC CARCINOMA",
+   "PANCREATIC CARCINOMA METASTATIC"
+  ],
+  "glecaprevir": [
+   "CHRONIC HEPATITIS C",
+   "Chronic hepatitis C",
+   "HEPATITIS C"
+  ],
+  "griseofulvin": [
+   "FUNGAL INFECTION",
+   "ONYCHOMYCOSIS",
+   "TINEA CAPITIS",
+   "TINEA INFECTION",
+   "TRICHOPHYTOSIS"
+  ],
+  "hydrochlorothiazide": [],
+  "hyoscyamine": [
+   "GASTROOESOPHAGEAL REFLUX DISEASE",
+   "Gastrooesophageal reflux disease",
+   "IRRITABLE BOWEL SYNDROME",
+   "MUSCLE SPASMS",
+   "NARCOLEPSY",
+   "NAUSEA",
+   "Narcolepsy"
+  ],
+  "ibuprofen": [
+   "HEADACHE",
+   "PYREXIA"
+  ],
+  "imatinib": [
+   "ACUTE LYMPHOCYTIC LEUKAEMIA",
+   "Acute lymphocytic leukaemia",
+   "CHRONIC MYELOID LEUKAEMIA",
+   "Chronic myeloid leukaemia",
+   "GASTROINTESTINAL STROMAL TUMOUR"
+  ],
+  "imipramine": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "indomethacin": [
+   "ANKYLOSING SPONDYLITIS",
+   "Ankylosing spondylitis",
+   "GOUT",
+   "PATENT DUCTUS ARTERIOSUS"
+  ],
+  "infliximab": [
+   "COLITIS ULCERATIVE",
+   "CROHN'S DISEASE",
+   "CROHN^S DISEASE",
+   "Colitis ulcerative",
+   "Crohn^s disease",
+   "INFLAMMATORY BOWEL DISEASE"
+  ],
+  "interferon beta-1a": [
+   "MULTIPLE SCLEROSIS",
+   "Multiple sclerosis",
+   "RELAPSING-REMITTING MULTIPLE SCLEROSIS"
+  ],
+  "isoniazid": [
+   "ANTIBIOTIC PROPHYLAXIS",
+   "HIV INFECTION",
+   "LATENT TUBERCULOSIS",
+   "PULMONARY TUBERCULOSIS",
+   "TUBERCULOSIS",
+   "Tuberculosis"
+  ],
+  "itraconazole": [
+   "ANTIFUNGAL PROPHYLAXIS",
+   "BRONCHOPULMONARY ASPERGILLOSIS",
+   "FUNGAL INFECTION",
+   "INFECTION PROPHYLAXIS",
+   "PROPHYLAXIS AGAINST GRAFT VERSUS HOST DISEASE"
+  ],
+  "ketoconazole": [
+   "CATAPLEXY",
+   "FUNGAL INFECTION",
+   "NARCOLEPSY",
+   "Narcolepsy",
+   "PRURITUS",
+   "RASH"
+  ],
+  "ketoprofen": [
+   "BACK PAIN"
+  ],
+  "ketorolac": [
+   "ANALGESIC THERAPY",
+   "CATAPLEXY",
+   "CATARACT OPERATION",
+   "Cataplexy",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "ketotifen": [
+   "DRY EYE",
+   "EYE ALLERGY",
+   "EYE PRURITUS",
+   "HYPERSENSITIVITY",
+   "SEASONAL ALLERGY"
+  ],
+  "lactulose": [
+   "CONSTIPATION",
+   "HEPATIC CIRRHOSIS",
+   "HEPATIC ENCEPHALOPATHY",
+   "NAUSEA"
+  ],
+  "lamivudine": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "ANTIVIRAL PROPHYLAXIS",
+   "Antiretroviral therapy",
+   "HEPATITIS B",
+   "HIV INFECTION",
+   "HIV infection"
+  ],
+  "lamotrigine": [
+   "BIPOLAR DISORDER",
+   "CONVULSION",
+   "EPILEPSY",
+   "SEIZURE"
+  ],
+  "levofloxacin": [
+   "BRONCHITIS",
+   "INFECTION",
+   "PNEUMONIA",
+   "SINUSITIS",
+   "URINARY TRACT INFECTION"
+  ],
+  "lipase": [
+   "CYSTIC FIBROSIS",
+   "DIARRHOEA",
+   "PANCREATIC CARCINOMA",
+   "PANCREATIC FAILURE",
+   "PANCREATIC INSUFFICIENCY"
+  ],
+  "lisinopril": [
+   "BLOOD PRESSURE ABNORMAL"
+  ],
+  "lithium citrate": [
+   "BIPOLAR DISORDER",
+   "BIPOLAR I DISORDER",
+   "Bipolar disorder",
+   "PSYCHOTIC DISORDER",
+   "SCHIZOAFFECTIVE DISORDER",
+   "SCHIZOPHRENIA"
+  ],
+  "loratadine": [
+   "HYPERSENSITIVITY",
+   "MULTIPLE ALLERGIES",
+   "NASOPHARYNGITIS",
+   "RHINORRHOEA",
+   "SEASONAL ALLERGY"
+  ],
+  "mebendazole": [
+   "ECHINOCOCCIASIS",
+   "ENTEROBIASIS",
+   "HELMINTHIC INFECTION",
+   "HEPATIC ECHINOCOCCIASIS",
+   "INFECTION PARASITIC"
+  ],
+  "mefenamate": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "meloxicam": [
+   "ARTHRITIS",
+   "NARCOLEPSY",
+   "Narcolepsy",
+   "OSTEOARTHRITIS"
+  ],
+  "metaxalone": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "MUSCLE RELAXANT THERAPY",
+   "MUSCLE SPASMS",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "methenamine": [
+   "BLADDER DISORDER",
+   "GAIT DISTURBANCE",
+   "NARCOLEPSY",
+   "Narcolepsy",
+   "URINARY TRACT INFECTION"
+  ],
+  "methimazole": [
+   "BASEDOW'S DISEASE",
+   "BASEDOW^S DISEASE",
+   "HYPERTHYROIDISM",
+   "Hyperthyroidism",
+   "THYROID DISORDER"
+  ],
+  "methocarbamol": [
+   "BACK PAIN",
+   "FIBROMYALGIA",
+   "MUSCLE RELAXANT THERAPY",
+   "MUSCLE SPASMS",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "methotrexate": [
+   "ACUTE LYMPHOCYTIC LEUKAEMIA",
+   "RHEUMATOID ARTHRITIS",
+   "Rheumatoid arthritis"
+  ],
+  "methyldopa": [
+   "HYPERTENSION",
+   "Hypertension",
+   "MATERNAL THERAPY TO ENHANCE FOETAL LUNG MATURITY",
+   "PRE-ECLAMPSIA",
+   "PROPHYLAXIS OF NEURAL TUBE DEFECT"
+  ],
+  "miconazole": [
+   "FUNGAL INFECTION",
+   "ORAL CANDIDIASIS",
+   "VULVOVAGINAL MYCOTIC INFECTION",
+   "VULVOVAGINAL PRURITUS"
+  ],
+  "moexipril": [
+   "CARDIAC DISORDER"
+  ],
+  "nabumetone": [
+   "ARTHRITIS",
+   "CATAPLEXY",
+   "Cataplexy",
+   "INFLAMMATION",
+   "NARCOLEPSY",
+   "Narcolepsy",
+   "OSTEOARTHRITIS"
+  ],
+  "naproxen": [
+   "ANALGESIC THERAPY",
+   "ARTHRALGIA",
+   "ARTHRITIS",
+   "HEADACHE",
+   "IMMUNODEFICIENCY COMMON VARIABLE"
+  ],
+  "naratriptan": [
+   "HEADACHE",
+   "MIGRAINE",
+   "MIGRAINE PROPHYLAXIS",
+   "Migraine",
+   "NARCOLEPSY",
+   "NAUSEA",
+   "Narcolepsy",
+   "Nausea"
+  ],
+  "nefazodone": [
+   "DEPRESSION"
+  ],
+  "nelfinavir": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "ANTIVIRAL PROPHYLAXIS",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV TEST POSITIVE",
+   "HIV infection"
+  ],
+  "neostigmine": [
+   "ANAESTHESIA",
+   "GENERAL ANAESTHESIA",
+   "INDUCTION OF ANAESTHESIA",
+   "MAINTENANCE OF ANAESTHESIA",
+   "NEUROMUSCULAR BLOCKADE REVERSAL"
+  ],
+  "nevirapine": [
+   "ANTIRETROVIRAL THERAPY",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV infection",
+   "HUMAN IMMUNODEFICIENCY VIRUS TRANSMISSION",
+   "PROPHYLAXIS AGAINST HIV INFECTION",
+   "TUBERCULOSIS"
+  ],
+  "niacin": [
+   "SUPPLEMENTATION THERAPY",
+   "VITAMIN SUPPLEMENTATION"
+  ],
+  "nifedipine": [],
+  "nitrofurantoin": [
+   "CYSTITIS",
+   "URINARY TRACT INFECTION"
+  ],
+  "norfloxacin": [
+   "BONE MARROW CONDITIONING REGIMEN",
+   "CYSTITIS",
+   "DIARRHOEA",
+   "INFECTION PROPHYLAXIS",
+   "URINARY TRACT INFECTION"
+  ],
+  "nortriptyline": [
+   "MIGRAINE",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "obeticholic acid": [
+   "BILIARY CIRRHOSIS",
+   "BILIARY CIRRHOSIS PRIMARY",
+   "PRIMARY BILIARY CHOLANGITIS",
+   "Primary biliary cholangitis"
+  ],
+  "ofloxacin": [
+   "INFECTION",
+   "TUBERCULOSIS",
+   "URINARY TRACT INFECTION"
+  ],
+  "olmesartan medoxomil": [
+   "HYPERTENSION",
+   "Hypertension"
+  ],
+  "ombitasvir": [
+   "CHRONIC HEPATITIS C",
+   "Chronic hepatitis C",
+   "HEPATITIS C",
+   "Hepatitis C"
+  ],
+  "orlistat": [
+   "OBESITY",
+   "WEIGHT CONTROL",
+   "WEIGHT DECREASED",
+   "WEIGHT LOSS DIET"
+  ],
+  "oxaprozin": [
+   "ARTHRITIS",
+   "GASTROOESOPHAGEAL REFLUX DISEASE",
+   "Gastrooesophageal reflux disease",
+   "INFECTION",
+   "INFLAMMATION",
+   "MUSCLE SPASMS"
+  ],
+  "oxybutynin": [
+   "BLADDER DISORDER",
+   "GAIT DISTURBANCE",
+   "HYPERTONIC BLADDER",
+   "POLLAKIURIA",
+   "URINARY INCONTINENCE"
+  ],
+  "paromomycin": [
+   "CHRONIC HEPATITIS C",
+   "DEVICE RELATED SEPSIS",
+   "HIV INFECTION",
+   "INFECTION PROPHYLAXIS",
+   "PNEUMOCYSTIS JIROVECII PNEUMONIA"
+  ],
+  "peginesatide": [
+   "ANAEMIA",
+   "APLASIA PURE RED CELL",
+   "NEPHROGENIC ANAEMIA",
+   "RENAL FAILURE CHRONIC"
+  ],
+  "penicillamine": [
+   "HEPATO-LENTICULAR DEGENERATION",
+   "Hepato-lenticular degeneration",
+   "SCLERODERMA",
+   "SYSTEMIC SCLEROSIS"
+  ],
+  "penicillin v": [
+   "INFECTION PROPHYLAXIS",
+   "PAROXYSMAL NOCTURNAL HAEMOGLOBINURIA",
+   "TONSILLITIS"
+  ],
+  "pergolide": [
+   "PARKINSON'S DISEASE",
+   "PARKINSON^S DISEASE",
+   "Parkinson^s disease",
+   "RESTLESS LEGS SYNDROME"
+  ],
+  "phentermine": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "NARCOLEPSY",
+   "Narcolepsy",
+   "OBESITY",
+   "WEIGHT CONTROL",
+   "WEIGHT DECREASED"
+  ],
+  "phentolamine": [
+   "ANAESTHESIA REVERSAL",
+   "ERECTILE DYSFUNCTION",
+   "INFECTION PROPHYLAXIS",
+   "POLYURIA",
+   "RENAL TRANSPLANT"
+  ],
+  "pioglitazone": [
+   "DIABETES MELLITUS NON-INSULIN-DEPENDENT",
+   "TYPE 2 DIABETES MELLITUS"
+  ],
+  "piroxicam": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "NARCOLEPSY",
+   "Narcolepsy",
+   "OSTEOARTHRITIS"
+  ],
+  "ponatinib": [
+   "ACUTE LYMPHOCYTIC LEUKAEMIA",
+   "ACUTE MYELOID LEUKAEMIA",
+   "Acute lymphocytic leukaemia",
+   "CHRONIC MYELOID LEUKAEMIA",
+   "Chronic myeloid leukaemia"
+  ],
+  "posaconazole": [
+   "ACUTE MYELOID LEUKAEMIA",
+   "ANTIFUNGAL PROPHYLAXIS",
+   "ANTIVIRAL PROPHYLAXIS",
+   "Antifungal prophylaxis",
+   "FUNGAL INFECTION",
+   "INFECTION PROPHYLAXIS"
+  ],
+  "potassium chloride": [
+   "HYPOKALAEMIA",
+   "NAUSEA"
+  ],
+  "prilocaine": [
+   "ANAESTHESIA",
+   "IMMUNODEFICIENCY COMMON VARIABLE",
+   "Immunodeficiency common variable",
+   "LOCAL ANAESTHESIA",
+   "NAUSEA"
+  ],
+  "primidone": [
+   "CONVULSION",
+   "EPILEPSY",
+   "ESSENTIAL TREMOR",
+   "SEIZURE",
+   "TREMOR"
+  ],
+  "prochlorperazine": [
+   "CONSTIPATION",
+   "DIARRHOEA",
+   "NAUSEA",
+   "PLASMA CELL MYELOMA",
+   "VOMITING"
+  ],
+  "propantheline": [
+   "CELLULITIS",
+   "GAIT DISTURBANCE",
+   "HYPERHIDROSIS",
+   "MYASTHENIA GRAVIS",
+   "NAUSEA"
+  ],
+  "propylthiouracil": [
+   "BASEDOW'S DISEASE",
+   "BASEDOW^S DISEASE",
+   "HYPERTHYROIDISM",
+   "Hyperthyroidism",
+   "THYROTOXIC CRISIS"
+  ],
+  "quinapril": [],
+  "ramelteon": [
+   "INITIAL INSOMNIA",
+   "INSOMNIA",
+   "Insomnia",
+   "SLEEP DISORDER"
+  ],
+  "ramipril": [
+   "CARDIAC FAILURE"
+  ],
+  "regadenoson": [
+   "CARDIAC STRESS TEST",
+   "CHEST PAIN",
+   "SCAN MYOCARDIAL PERFUSION"
+  ],
+  "rifampin": [
+   "DISSEMINATED TUBERCULOSIS",
+   "HIV INFECTION",
+   "PULMONARY TUBERCULOSIS",
+   "STAPHYLOCOCCAL INFECTION",
+   "TUBERCULOSIS",
+   "Tuberculosis"
+  ],
+  "rizatriptan": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "HEADACHE",
+   "MIGRAINE",
+   "Migraine",
+   "NARCOLEPSY",
+   "NAUSEA",
+   "Narcolepsy"
+  ],
+  "rofecoxib": [
+   "ARTHRALGIA",
+   "ARTHRITIS",
+   "BACK PAIN",
+   "OSTEOARTHRITIS"
+  ],
+  "rosiglitazone": [
+   "DIABETES MELLITUS",
+   "DIABETES MELLITUS NON-INSULIN-DEPENDENT"
+  ],
+  "salmeterol": [
+   "ASTHMA",
+   "Asthma",
+   "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+   "DYSPNOEA",
+   "EMPHYSEMA"
+  ],
+  "salsalate": [
+   "ARTHRALGIA",
+   "ARTHRITIS",
+   "OSTEOARTHRITIS"
+  ],
+  "saxagliptin": [
+   "DIABETES MELLITUS",
+   "Diabetes mellitus",
+   "TYPE 2 DIABETES MELLITUS"
+  ],
+  "scopolamine": [
+   "MOTION SICKNESS",
+   "NAUSEA",
+   "PROPHYLAXIS OF NAUSEA AND VOMITING",
+   "VERTIGO",
+   "VOMITING"
+  ],
+  "sertraline": [
+   "DEPRESSION",
+   "Depression"
+  ],
+  "simethicone": [
+   "CONSTIPATION",
+   "DYSPEPSIA",
+   "FLATULENCE",
+   "GASTROOESOPHAGEAL REFLUX DISEASE",
+   "Gastrooesophageal reflux disease",
+   "NAUSEA"
+  ],
+  "sitagliptin": [
+   "DIABETES MELLITUS",
+   "Diabetes mellitus",
+   "TYPE 2 DIABETES MELLITUS"
+  ],
+  "sofosbuvir": [
+   "CHRONIC HEPATITIS C",
+   "Chronic hepatitis C",
+   "HEPATIC CIRRHOSIS",
+   "HEPATITIS C",
+   "Hepatitis C"
+  ],
+  "stavudine": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV infection",
+   "PROPHYLAXIS AGAINST HIV INFECTION",
+   "TUBERCULOSIS"
+  ],
+  "sucralfate": [
+   "GASTROOESOPHAGEAL REFLUX DISEASE",
+   "Gastrooesophageal reflux disease",
+   "NAUSEA",
+   "ULCER"
+  ],
+  "sulfasalazine": [
+   "RHEUMATOID ARTHRITIS",
+   "Rheumatoid arthritis"
+  ],
+  "sulindac": [
+   "ARTHRITIS",
+   "INFLAMMATION",
+   "OSTEOARTHRITIS"
+  ],
+  "sumatriptan": [
+   "CATAPLEXY",
+   "Cataplexy",
+   "HEADACHE",
+   "MIGRAINE",
+   "Migraine",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ],
+  "tamoxifen": [
+   "BREAST CANCER",
+   "BREAST CANCER FEMALE",
+   "BREAST CANCER METASTATIC",
+   "Breast cancer",
+   "Breast cancer female",
+   "Breast cancer metastatic",
+   "CHEMOTHERAPY",
+   "Chemotherapy",
+   "METASTASES TO BONE"
+  ],
+  "tegaserod": [
+   "CONSTIPATION",
+   "IRRITABLE BOWEL SYNDROME"
+  ],
+  "telaprevir": [
+   "CHRONIC HEPATITIS C",
+   "Chronic hepatitis C",
+   "HEPATITIS C",
+   "Hepatitis C"
+  ],
+  "telithromycin": [
+   "BRONCHITIS",
+   "BRONCHITIS ACUTE",
+   "PNEUMONIA",
+   "SINUSITIS",
+   "UPPER RESPIRATORY TRACT INFECTION"
+  ],
+  "telmisartan": [
+   "DYSLIPIDAEMIA",
+   "HYPERTENSION",
+   "Hypertension"
+  ],
+  "temazepam": [
+   "INSOMNIA",
+   "SLEEP DISORDER"
+  ],
+  "tenofovir": [
+   "ANTIRETROVIRAL THERAPY",
+   "Antiretroviral therapy",
+   "CHRONIC HEPATITIS B",
+   "HEPATITIS B",
+   "HIV INFECTION",
+   "HIV infection",
+   "PROPHYLAXIS AGAINST HIV INFECTION"
+  ],
+  "terbinafine": [
+   "FUNGAL INFECTION",
+   "FUNGAL SKIN INFECTION",
+   "NAIL INFECTION",
+   "ONYCHOMYCOSIS",
+   "TINEA PEDIS"
+  ],
+  "tetrahydrocannabinol": [
+   "DECREASED APPETITE",
+   "NAUSEA",
+   "RENAL CANCER",
+   "VOMITING"
+  ],
+  "thioguanine": [
+   "ACUTE LYMPHOCYTIC LEUKAEMIA",
+   "ACUTE MYELOID LEUKAEMIA",
+   "Acute lymphocytic leukaemia",
+   "Acute myeloid leukaemia",
+   "NON-HODGKIN^S LYMPHOMA",
+   "PERIPHERAL BLOOD STEM CELL APHERESIS",
+   "PRECURSOR T-LYMPHOBLASTIC LYMPHOMA/LEUKAEMIA"
+  ],
+  "thiothixene": [
+   "BIPOLAR DISORDER",
+   "PSYCHOTIC DISORDER",
+   "SCHIZOAFFECTIVE DISORDER",
+   "SCHIZOPHRENIA",
+   "TARDIVE DYSKINESIA"
+  ],
+  "tinidazole": [
+   "DIARRHOEA",
+   "HELICOBACTER INFECTION",
+   "LYME DISEASE",
+   "NARCOLEPSY",
+   "Narcolepsy",
+   "VAGINITIS BACTERIAL"
+  ],
+  "tipranavir": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIBIOTIC PROPHYLAXIS",
+   "ANTIFUNGAL PROPHYLAXIS",
+   "GESTATIONAL DIABETES",
+   "Gestational diabetes",
+   "HIV INFECTION",
+   "HIV infection"
+  ],
+  "tofacitinib": [
+   "RHEUMATOID ARTHRITIS",
+   "Rheumatoid arthritis"
+  ],
+  "tolcapone": [
+   "DEMENTIA",
+   "Dementia",
+   "PARKINSON'S DISEASE",
+   "PARKINSONISM",
+   "PARKINSON^S DISEASE",
+   "Parkinson^s disease"
+  ],
+  "tolmetin": [
+   "ARTHRALGIA",
+   "CATAPLEXY",
+   "JUVENILE ARTHRITIS",
+   "JUVENILE IDIOPATHIC ARTHRITIS",
+   "MUSCLE RELAXANT THERAPY",
+   "Muscle relaxant therapy"
+  ],
+  "tolvaptan": [
+   "CARDIAC FAILURE",
+   "CONGENITAL CYSTIC KIDNEY DISEASE",
+   "Congenital cystic kidney disease",
+   "FLUID RETENTION",
+   "HYPONATRAEMIA",
+   "INAPPROPRIATE ANTIDIURETIC HORMONE SECRETION"
+  ],
+  "trandolapril": [],
+  "urea": [
+   "CONSTIPATION",
+   "Constipation",
+   "DIARRHOEA",
+   "DRY SKIN",
+   "INFECTION PROPHYLAXIS",
+   "NAUSEA"
+  ],
+  "valdecoxib": [
+   "ARTHRITIS",
+   "CONTUSION",
+   "LIGAMENT SPRAIN",
+   "OSTEOARTHRITIS",
+   "OSTEOPENIA"
+  ],
+  "valproate": [
+   "BIPOLAR DISORDER",
+   "CONVULSION",
+   "EPILEPSY",
+   "Epilepsy",
+   "SCHIZOPHRENIA",
+   "SEIZURE"
+  ],
+  "varenicline": [
+   "SMOKING CESSATION THERAPY"
+  ],
+  "vitamin a": [
+   "SUPPLEMENTATION THERAPY",
+   "VITAMIN SUPPLEMENTATION"
+  ],
+  "voriconazole": [
+   "ACUTE MYELOID LEUKAEMIA",
+   "ANTIFUNGAL PROPHYLAXIS",
+   "ASPERGILLUS INFECTION",
+   "Antifungal prophylaxis",
+   "Aspergillus infection",
+   "BRONCHOPULMONARY ASPERGILLOSIS",
+   "Bronchopulmonary aspergillosis",
+   "FUNGAL INFECTION"
+  ],
+  "zafirlukast": [
+   "ASTHMA",
+   "CATAPLEXY",
+   "IMMUNODEFICIENCY COMMON VARIABLE",
+   "NARCOLEPSY"
+  ],
+  "zalcitabine": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "ANTIVIRAL TREATMENT",
+   "Antiretroviral therapy",
+   "HERPES SIMPLEX",
+   "HIV INFECTION",
+   "HIV infection"
+  ],
+  "zidovudine": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME",
+   "ANTIRETROVIRAL THERAPY",
+   "ANTIVIRAL PROPHYLAXIS",
+   "Antiretroviral therapy",
+   "HIV INFECTION",
+   "HIV infection",
+   "PROPHYLAXIS AGAINST HIV INFECTION"
+  ],
+  "zolmitriptan": [
+   "HEADACHE",
+   "MIGRAINE",
+   "MIGRAINE PROPHYLAXIS",
+   "Migraine",
+   "NARCOLEPSY",
+   "Narcolepsy"
+  ]
+ }
+}

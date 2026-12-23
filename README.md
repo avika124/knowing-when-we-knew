@@ -48,6 +48,8 @@ It fits the tuning pool better than the plain HMM and finds more of the small pl
 
 The reason is the one in point 3. A constant baseline makes "safe" too narrow in a new way: the reporting ratio of a harmless pair drifts over 16 years, and the model reads the drift as a switch to risky. Left at a belief of one half it alarms on 88% of the held out negative controls, and matching 10% false alarms needs log odds of 17. A check added after the first run supports this. The 20 negative controls with the highest scores had ratios that moved by a median factor of 2.6 between the two halves of the window, against 1.4 for the rest. The learned settings are also unstable. The risky rate came out at 2.6 times the baseline on one half of the reference set and 1.3 on the other, where the plain HMM learns 3.4 and 3.9.
 
+**Comparing within the same illness.** Patients with one illness may report an event more often whatever they take, so I also compared each drug with other drugs used for the same illness ([`src/kwwk/illness.py`](src/kwwk/illness.py)), with the plan fixed before the download ([`data/reference/ILLNESS_PLAN.md`](data/reference/ILLNESS_PLAN.md)). It did not help. The HMM had an alarm standing in 9 of 39 cases, against 11 with the usual comparison. It found more of the small planted signals (31% against 20% for a rise of 2 in the ratio) and fewer of the large ones (60% against 68% for a rise of 4). Drugs for one illness often share a side effect: dabigatran's bleeding ratio fell from 14.7 to 1.3 once it was compared with other drugs for atrial fibrillation.
+
 ## How it works
 
 1. **Data.** Quarterly and monthly report counts from the openFDA drug adverse event API, 2004 onward.
@@ -69,10 +71,11 @@ python scripts/run_crossfit.py       # cross fitted error rates
 python scripts/run_sensitivity.py    # robustness checks
 python scripts/run_prospective.py    # settings refit every month, about 30 minutes
 python scripts/run_baseline.py       # a baseline for each pair, about 10 minutes
+python scripts/run_illness.py        # same-illness comparison, about 1 minute
 python report/make_figures.py        # figures for the paper
 ```
 
-The counts are committed in `data/processed`. `scripts/fetch_data.py` downloads them again from openFDA in about 30 minutes with no key. It gets the current openFDA release, so new counts may differ from the committed ones.
+The counts are committed in `data/processed`. `scripts/fetch_data.py` downloads them again from openFDA in about 30 minutes with no key. It gets the current openFDA release, so new counts may differ from the committed ones. `scripts/fetch_illness.py` does the same for the same-illness counts.
 
 ## Limitations
 
