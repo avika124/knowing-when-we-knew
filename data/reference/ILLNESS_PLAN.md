@@ -119,3 +119,10 @@ and were made to explain the result. No other version of the method was tried.
   from 14.7 to 1.3, because the other drugs for atrial fibrillation include
   anticoagulants that also cause bleeding. It is one of the two lost cases;
   the other is sitagliptin with pancreatitis.
+- The rule for choosing illnesses fails for drugs that treat a common illness.
+  Depression and hypertension are so frequent in the database that they rarely
+  reach 10 times the usual share. Imipramine, an antidepressant, was given
+  cataplexy and narcolepsy, probably from drugs taken alongside it. The ten
+  drugs left without a group are nearly all for blood pressure. The result is
+  about this version of the idea. A better rule would need cases that have not
+  been looked at yet.
