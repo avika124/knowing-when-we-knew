@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" width="760" height="394" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Share of planted signals found, by size</title>
+<style>.ink{fill:#191919}.muted{fill:#5f5f5f}.hmm{fill:#257de0}.after{fill:#b6d5f8}.other{fill:#8a8a8a}.tied{fill:#c6c6c6}.later{fill:#ec4647}.track{fill:#f1f1f1}.grid{stroke:#e2e2e2;stroke-width:1}.axis{stroke:#8a8a8a;stroke-width:1}.fda{stroke:#5f5f5f;stroke-width:1.5;stroke-dasharray:6 4}.lead{stroke:#5f5f5f;stroke-width:1}.act{fill:#191919;stroke:#ffffff;stroke-width:1}.hmm-line{fill:none;stroke:#257de0;stroke-width:2;stroke-linejoin:round}.other-line{fill:none;stroke:#8a8a8a;stroke-width:2;stroke-linejoin:round}.dot{stroke:#ffffff;stroke-width:2}</style>
+<rect width="760" height="394" rx="8" fill="#ffffff"/>
+<text x="24.0" y="36.0" class="ink" font-size="19" font-weight="600" text-anchor="start">How many planted signals does each method find?</text>
+<text x="24.0" y="60.0" class="muted" font-size="15" font-weight="400" text-anchor="start">Extra reports added to 187 harmless pairs, from a random date on.</text>
+<line x1="72.0" y1="270.5" x2="560.0" y2="270.5" class="grid"/>
+<text x="62.0" y="275.5" class="muted" font-size="14" font-weight="400" text-anchor="end">25%</text>
+<line x1="72.0" y1="211.0" x2="560.0" y2="211.0" class="grid"/>
+<text x="62.0" y="216.0" class="muted" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<line x1="72.0" y1="151.5" x2="560.0" y2="151.5" class="grid"/>
+<text x="62.0" y="156.5" class="muted" font-size="14" font-weight="400" text-anchor="end">75%</text>
+<line x1="72.0" y1="92.0" x2="560.0" y2="92.0" class="grid"/>
+<text x="62.0" y="97.0" class="muted" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<line x1="72.0" y1="330.0" x2="560.0" y2="330.0" class="axis"/>
+<text x="62.0" y="335.0" class="muted" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<text x="96.0" y="352.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">+1</text>
+<text x="212.9" y="352.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">+2</text>
+<text x="360.2" y="352.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">+4</text>
+<text x="560.0" y="352.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">+9</text>
+<text x="316.0" y="376.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">Rise planted in the reporting ratio</text>
+<polygon points="96.0,313.5 212.9,293.1 360.2,179.6 560.0,119.2 560.0,102.9 360.2,156.4 212.9,270.7 96.0,295.4" class="hmm" opacity="0.14"/>
+<polyline points="96.0,309.9 212.9,299.7 360.2,236.8 560.0,135.0" class="other-line"/>
+<circle cx="96.0" cy="309.9" r="4.5" class="other dot"/>
+<circle cx="212.9" cy="299.7" r="4.5" class="other dot"/>
+<circle cx="360.2" cy="236.8" r="4.5" class="other dot"/>
+<circle cx="560.0" cy="135.0" r="4.5" class="other dot"/>
+<polyline points="96.0,309.4 212.9,297.7 360.2,231.2 560.0,136.3" class="other-line"/>
+<circle cx="96.0" cy="309.4" r="4.5" class="other dot"/>
+<circle cx="212.9" cy="297.7" r="4.5" class="other dot"/>
+<circle cx="360.2" cy="231.2" r="4.5" class="other dot"/>
+<circle cx="560.0" cy="136.3" r="4.5" class="other dot"/>
+<polyline points="96.0,309.4 212.9,293.6 360.2,226.1 560.0,140.1" class="other-line"/>
+<circle cx="96.0" cy="309.4" r="4.5" class="other dot"/>
+<circle cx="212.9" cy="293.6" r="4.5" class="other dot"/>
+<circle cx="360.2" cy="226.1" r="4.5" class="other dot"/>
+<circle cx="560.0" cy="140.1" r="4.5" class="other dot"/>
+<polyline points="96.0,304.8 212.9,281.9 360.2,168.1 560.0,110.6" class="hmm-line"/>
+<circle cx="96.0" cy="304.8" r="4.5" class="hmm dot"/>
+<circle cx="212.9" cy="281.9" r="4.5" class="hmm dot"/>
+<circle cx="360.2" cy="168.1" r="4.5" class="hmm dot"/>
+<circle cx="560.0" cy="110.6" r="4.5" class="hmm dot"/>
+<text x="350.2" y="156.1" class="ink" font-size="15" font-weight="600" text-anchor="end">68%</text>
+<text x="368.2" y="214.1" class="ink" font-size="15" font-weight="400" text-anchor="end">44%</text>
+<text x="574.0" y="111.6" class="ink" font-size="15" font-weight="600" text-anchor="start">HMM, 92%</text>
+<text x="574.0" y="149.1" class="ink" font-size="15" font-weight="400" text-anchor="start">BCPNN, 80%</text>
+<text x="574.0" y="168.1" class="muted" font-size="14" font-weight="400" text-anchor="start">PRR and GPS overlap it</text>
+</svg>

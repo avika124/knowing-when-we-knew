@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" width="760" height="404" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>The hidden Markov model: safe and risky</title>
+<style>.ink{fill:#efefef}.muted{fill:#a6a6a6}.hmm{fill:#338ced}.after{fill:#1c4675}.other{fill:#858585}.tied{fill:#4d535c}.later{fill:#eb6263}.track{fill:#1a1f27}.grid{stroke:#30363d;stroke-width:1}.axis{stroke:#858585;stroke-width:1}.fda{stroke:#a6a6a6;stroke-width:1.5;stroke-dasharray:6 4}.lead{stroke:#a6a6a6;stroke-width:1}.act{fill:#efefef;stroke:#0d1117;stroke-width:1}.arrow{stroke:#a6a6a6;stroke-width:2;fill:none}.state{stroke-width:2.5;fill:#0d1117}.hmm-ring{stroke:#338ced}.other-ring{stroke:#858585}</style>
+<rect width="760" height="404" rx="8" fill="#0d1117"/>
+<text x="24.0" y="36.0" class="ink" font-size="19" font-weight="600" text-anchor="start">Two hidden states</text>
+<text x="24.0" y="60.0" class="muted" font-size="15" font-weight="400" text-anchor="start">The model never sees the state. It only sees how many reports came in each month.</text>
+<path d="M252 136H500" class="arrow" marker-end="url(#tip)"/>
+<text x="380.0" y="124.0" class="ink" font-size="14" font-weight="400" text-anchor="middle">0.2% chance each month</text>
+<text x="380.0" y="158.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">no way back</text>
+<circle cx="200" cy="136" r="44" class="state other-ring"/>
+<text x="200.0" y="142.0" class="ink" font-size="17" font-weight="600" text-anchor="middle">Safe</text>
+<text x="200.0" y="212.0" class="ink" font-size="15" font-weight="400" text-anchor="middle">about 1.1 times the expected reports</text>
+<rect x="66.0" y="288.1" width="6.7" height="55.9" class="other"/>
+<rect x="74.7" y="254.6" width="6.7" height="89.4" class="other"/>
+<rect x="83.4" y="240.7" width="6.7" height="103.3" class="other"/>
+<rect x="92.1" y="240.0" width="6.7" height="104.0" class="other"/>
+<rect x="100.8" y="247.0" width="6.7" height="97.0" class="other"/>
+<rect x="109.5" y="257.8" width="6.7" height="86.2" class="other"/>
+<rect x="118.3" y="269.9" width="6.7" height="74.1" class="other"/>
+<rect x="127.0" y="281.9" width="6.7" height="62.1" class="other"/>
+<rect x="135.7" y="293.0" width="6.7" height="51.0" class="other"/>
+<rect x="144.4" y="302.7" width="6.7" height="41.3" class="other"/>
+<rect x="153.1" y="311.0" width="6.7" height="33.0" class="other"/>
+<rect x="161.8" y="317.8" width="6.7" height="26.2" class="other"/>
+<rect x="170.5" y="323.5" width="6.7" height="20.5" class="other"/>
+<rect x="179.2" y="328.0" width="6.7" height="16.0" class="other"/>
+<rect x="187.9" y="331.6" width="6.7" height="12.4" class="other"/>
+<rect x="196.6" y="334.5" width="6.7" height="9.5" class="other"/>
+<rect x="205.4" y="336.7" width="6.7" height="7.3" class="other"/>
+<rect x="214.1" y="338.4" width="6.7" height="5.6" class="other"/>
+<rect x="222.8" y="339.8" width="6.7" height="4.2" class="other"/>
+<rect x="231.5" y="340.8" width="6.7" height="3.2" class="other"/>
+<rect x="240.2" y="341.6" width="6.7" height="2.4" class="other"/>
+<rect x="248.9" y="342.2" width="6.7" height="1.8" class="other"/>
+<rect x="257.6" y="342.6" width="6.7" height="1.4" class="other"/>
+<rect x="266.3" y="343.0" width="6.7" height="1.0" class="other"/>
+<rect x="275.0" y="343.2" width="6.7" height="0.8" class="other"/>
+<rect x="283.7" y="343.4" width="6.7" height="0.6" class="other"/>
+<rect x="292.5" y="343.6" width="6.7" height="0.4" class="other"/>
+<rect x="301.2" y="343.7" width="6.7" height="0.3" class="other"/>
+<rect x="309.9" y="343.8" width="6.7" height="0.2" class="other"/>
+<rect x="318.6" y="343.8" width="6.7" height="0.2" class="other"/>
+<rect x="327.3" y="343.9" width="6.7" height="0.1" class="other"/>
+<line x1="65.0" y1="344.0" x2="335.0" y2="344.0" class="axis"/>
+<text x="69.4" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="156.5" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">10</text>
+<text x="243.5" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">20</text>
+<text x="330.6" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">30</text>
+<circle cx="560" cy="136" r="44" class="state hmm-ring"/>
+<text x="560.0" y="142.0" class="ink" font-size="17" font-weight="600" text-anchor="middle">Risky</text>
+<text x="560.0" y="212.0" class="ink" font-size="15" font-weight="400" text-anchor="middle">about 3.7 times the expected reports</text>
+<rect x="426.0" y="338.0" width="6.7" height="6.0" class="hmm"/>
+<rect x="434.7" y="331.8" width="6.7" height="12.2" class="hmm"/>
+<rect x="443.4" y="326.2" width="6.7" height="17.8" class="hmm"/>
+<rect x="452.1" y="321.4" width="6.7" height="22.6" class="hmm"/>
+<rect x="460.8" y="317.5" width="6.7" height="26.5" class="hmm"/>
+<rect x="469.5" y="314.4" width="6.7" height="29.6" class="hmm"/>
+<rect x="478.3" y="312.1" width="6.7" height="31.9" class="hmm"/>
+<rect x="487.0" y="310.4" width="6.7" height="33.6" class="hmm"/>
+<rect x="495.7" y="309.3" width="6.7" height="34.7" class="hmm"/>
+<rect x="504.4" y="308.8" width="6.7" height="35.2" class="hmm"/>
+<rect x="513.1" y="308.7" width="6.7" height="35.3" class="hmm"/>
+<rect x="521.8" y="308.9" width="6.7" height="35.1" class="hmm"/>
+<rect x="530.5" y="309.5" width="6.7" height="34.5" class="hmm"/>
+<rect x="539.2" y="310.2" width="6.7" height="33.8" class="hmm"/>
+<rect x="547.9" y="311.2" width="6.7" height="32.8" class="hmm"/>
+<rect x="556.6" y="312.4" width="6.7" height="31.6" class="hmm"/>
+<rect x="565.4" y="313.6" width="6.7" height="30.4" class="hmm"/>
+<rect x="574.1" y="314.9" width="6.7" height="29.1" class="hmm"/>
+<rect x="582.8" y="316.3" width="6.7" height="27.7" class="hmm"/>
+<rect x="591.5" y="317.7" width="6.7" height="26.3" class="hmm"/>
+<rect x="600.2" y="319.1" width="6.7" height="24.9" class="hmm"/>
+<rect x="608.9" y="320.5" width="6.7" height="23.5" class="hmm"/>
+<rect x="617.6" y="321.9" width="6.7" height="22.1" class="hmm"/>
+<rect x="626.3" y="323.2" width="6.7" height="20.8" class="hmm"/>
+<rect x="635.0" y="324.5" width="6.7" height="19.5" class="hmm"/>
+<rect x="643.7" y="325.8" width="6.7" height="18.2" class="hmm"/>
+<rect x="652.5" y="327.0" width="6.7" height="17.0" class="hmm"/>
+<rect x="661.2" y="328.2" width="6.7" height="15.8" class="hmm"/>
+<rect x="669.9" y="329.3" width="6.7" height="14.7" class="hmm"/>
+<rect x="678.6" y="330.3" width="6.7" height="13.7" class="hmm"/>
+<rect x="687.3" y="331.3" width="6.7" height="12.7" class="hmm"/>
+<line x1="425.0" y1="344.0" x2="695.0" y2="344.0" class="axis"/>
+<text x="429.4" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="516.5" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">10</text>
+<text x="603.5" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">20</text>
+<text x="690.6" y="362.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">30</text>
+<text x="380.0" y="386.0" class="muted" font-size="14" font-weight="400" text-anchor="middle">Reports in a month when 5 are expected, and how likely each number is</text>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a6a6a6"/></marker></defs>
+</svg>
