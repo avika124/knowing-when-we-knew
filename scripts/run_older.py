@@ -32,8 +32,8 @@ from kwwk.experiment import cases_for, select_pairs, split_ids  # noqa: E402
 from kwwk.replay import sequences, static_scores  # noqa: E402
 
 
-def main():
-    warnings.filterwarnings("ignore", category=RuntimeWarning)
+def load_everything():
+    """Fill ``data`` and return the tuning counts, control ids, and original and new cases."""
     history = load_contingency(ROOT / "data" / "processed" / "contingency_monthly.csv.gz")
     every_case, new = cases_for(), case_list("cases_older.json")
     original = [c for c in every_case
@@ -41,7 +41,6 @@ def main():
     selected, _ = select_pairs(history, FIRST, LAST, 100, case_ids=[c["pair_id"] for c in every_case])
     controls = split_ids(selected)["test_neg"]
     counts = prospective.window(history, every_case, FIRST, LAST)
-    case_drugs = {c["drug"] for c in every_case}
     controls_drugs = set(counts.loc[~counts["pair_id"].isin(
         [c["pair_id"] for c in every_case]), "drug"])
     assert not {c["drug"] for c in new} & controls_drugs, "a new case drug is also a control"
@@ -52,6 +51,13 @@ def main():
     data.update(periods=sorted(everything["period"].unique()), static=static,
                 seqs=sequences(everything), scored=controls + [c["pair_id"] for c in cases],
                 cum_a=static.pivot(index="pair_id", columns="period", values="cum_a"))
+    return counts, controls, original, new
+
+
+def main():
+    warnings.filterwarnings("ignore", category=RuntimeWarning)
+    counts, controls, original, new = load_everything()
+    cases, case_drugs = original + new, {c["drug"] for c in cases_for()}
     settings = pd.read_csv(TABLES / "prospective_settings.csv").set_index("period")
 
     seen = case_drugs | {c["drug"] for c in case_list("cases_fresh.json")}

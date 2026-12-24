@@ -4,6 +4,10 @@ When did FDA adverse event reports first show a drug safety problem? This repo t
 
 The HMM, Baum Welch learning and value iteration are written from scratch. This was a final project for CS 5100, Foundations of Artificial Intelligence, at Northeastern in Fall 2026. The paper is [`report/report.pdf`](report/report.pdf).
 
+## Web page
+
+[`docs/index.html`](docs/index.html) shows all 64 cases from 2004 to 2019. Pick a drug to see its reports by month, when each method was in alarm, and when the FDA acted. It is one file and opens in any browser.
+
 ## Results
 
 **Real cases.** 39 FDA actions, replayed month by month. Each method sees only the reports that had arrived by each date. Thresholds are matched so that 10% of negative controls ever alarm.
@@ -80,6 +84,8 @@ python scripts/run_baseline.py       # a baseline for each pair, about 10 minute
 python scripts/run_speed.py          # timing at equal false alarms, about 1 minute
 python scripts/run_fresh.py          # fresh cases, 2020 to 2026, about 1 minute
 python scripts/run_older.py          # unused cases, 2010 to 2019, about 2 minutes
+python scripts/export_page.py        # data for the web page, about 1 minute
+python scripts/build_page.py         # writes docs/index.html
 python scripts/run_illness.py        # same-illness comparison, about 1 minute
 python report/make_figures.py        # figures for the paper
 ```
